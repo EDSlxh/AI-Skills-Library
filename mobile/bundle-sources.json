@@ -1,11 +1,11 @@
 {
   "repository": "EDSlxh/AI-Skills-Library",
-  "source_digest": "a87b2cb8f414613e99128dfd21fb3c73d47006c9f29d101156a68c4f7c50845a",
-  "bundle_sha256": "d863c9db160c1e87202cb153e5b5dfa192a4d9f55857b7f86da1dc2454f5d6e4",
+  "source_digest": "194d09161e8b728fa504e05a494b2bc84413cdd12664299ee5acf999ddf565d6",
+  "bundle_sha256": "9e446ab1f87e7624e2cabcffa441451816361874ccfa6b373a2a803e9dffc29f",
   "sources": [
     {
       "path": "SKILLS.md",
-      "sha256": "29b03a2637eeeb2afa8d5f63b78968f1060e5d24221ad997d51563240d8580eb"
+      "sha256": "73f485454e792badac3cb74b6745a8ba9e09f3141937943884a9114e11d80511"
     },
     {
       "path": "ai-skills/01-product/grilling/SKILL.md",
@@ -154,6 +154,18 @@
     {
       "path": "ai-skills/07-geolocation/geo-sleuth/UPSTREAM.md",
       "sha256": "56a6a9d5b188a514a6827353e1c2c1d25a6230e1129efea7e931684592fb6c2d"
+    },
+    {
+      "path": "ai-skills/08-research/reach-research/SKILL.md",
+      "sha256": "42091e9b1aa900b62555d513a739bf0a1616363050fb64ff0a66e9c4966fa6cb"
+    },
+    {
+      "path": "ai-skills/09-operations/codex-remote-recovery/references/workflow.md",
+      "sha256": "c5e6890a88e218c49aa4b09df9be5417a66922e55b41b5ea9925f28bb5967986"
+    },
+    {
+      "path": "ai-skills/09-operations/codex-remote-recovery/SKILL.md",
+      "sha256": "c666d46e24946c71dc21140245e182629997d0586e73e09fa74bccd0a784990b"
     }
   ]
 }

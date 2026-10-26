@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 远程连接修复"
+  short_description: "排查 Windows Codex 手机远程连接、原生服务与代理超时问题"
+  default_prompt: "使用 $codex-remote-recovery 检查 Codex 手机远程连接，先检查现状，再按已有授权进行最小范围修复并验证。"
