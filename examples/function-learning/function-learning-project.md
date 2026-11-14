@@ -2,7 +2,7 @@
 
 课程版本：1.0。仓库：EDSlxh/AI-Skills-Library。
 
-源文件集合 SHA256：`22bebcfa9b3acd17ceba1c91b5bfe6bb0d6302bf0e6864528d906eddafc645ac`。这是资料版本摘要，不是 Git 提交号。
+源文件集合 SHA256：`1d64ffc06534fdd112dbcc6f36c9106b5e5b57d3ab8d42cb5797431c26c3ed8f`。这是资料版本摘要，不是 Git 提交号。
 
 本文件可作为 ChatGPT 项目的 Sources 上传，已合并项目指令、完整科学学习 Skill、必要引用、课程、初始记录与 16 道自编题。包内来源文件已嵌入，可按路径定位，无需再上传通用 Skill 包。项目指令仍需在项目设置中保存。读文件不等于安装原生 Skill，也不启动题卡服务。
 
@@ -27,9 +27,9 @@
 
 ---
 
-<a id="file-d6837ab26b794c18"></a>
+<a id="file-4dcc0465d2a2e0fc"></a>
 
-## 来源文件：ai-skills/06-learning/learn-scientifically/SKILL.md
+## 来源文件：skills/learn-scientifically/SKILL.md
 
 ---
 name: learn-scientifically
@@ -40,7 +40,7 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 
 帮助用户达到可以检验的学习目标。以实际回答、独立操作、延迟保持和应用表现调整教学；区分“接触了材料”与“已经验证的能力”。默认用用户的语言。
 
-通过手机聊天、GitHub 文件或 ChatGPT 项目使用时，先读 [references/mobile-and-cloud.md](#file-4f157cfc69391de1)，核对当前会话实际可读的资料、题卡能力与续学记录。文件读取可以提供本次教学指令，不代表已经安装原生 Skill 或运行了配套服务。
+通过手机聊天、GitHub 文件或 ChatGPT 项目使用时，先读 [references/mobile-and-cloud.md](#file-02dc06d163d612b0)，核对当前会话实际可读的资料、题卡能力与续学记录。文件读取可以提供本次教学指令，不代表已经安装原生 Skill 或运行了配套服务。
 
 ## 明确本次要完成什么
 
@@ -56,7 +56,7 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 
 每个实际学习单元使用稳定 ID，记录先备知识、目标深度（按需解释、推导或实作）、来源定位和过关任务。**在作答前写好少量可观察的判断标准**，让用户知道要求，参考答案在适当时机提供。逐条按标准判定，不在看到答案后临时降低要求。目标或标准确需修订时保留版本与原因，受影响结果标为待复核。
 
-需要保存单元、评分、排期或续学状态时，读取 [references/learning-state.md](#file-8989f8768ed28a5e)，使用其中的字段约定；对话内的简短教学也保留同样的证据区别，无需展示全部表格。
+需要保存单元、评分、排期或续学状态时，读取 [references/learning-state.md](#file-7ce3d7a1964ecd17)，使用其中的字段约定；对话内的简短教学也保留同样的证据区别，无需展示全部表格。
 
 | 任务性质 | 合适的学习与验证方式 |
 | --- | --- |
@@ -92,13 +92,13 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 用户已明确要求：题卡是聊天消息中真实可点选、可提交的内嵌组件，参考形态包含单选按钮、选项说明、可选自述、思考提示和“提交本题答案”；不弹出对话框，题目不设时间限制。带学默认一题一张卡；希望改为开放题、完整讲解或直接答案时沿用其选择。
 
 - 先确认当前环境有允许相应用途、可在聊天内渲染并回传提交的组件，再使用真实单选、提示和提交控件。题卡完整呈现题干、条件、选项和提交方式；点选只更新草稿，用户明确提交后才反馈。
-- 工具列表中可用 `learning-cards` 插件时，优先使用其 `show_learning_card` 呈现题目，收到用户提交后用 `get_learning_card_state` 核对真实记录；接入字段与边界见 [references/interaction-and-visuals.md](#file-ba5d504cf93f33c9)。提示和提交工具由界面响应用户操作，助手不能代替用户调用。
+- 工具列表中可用 `learning-cards` 插件时，优先使用其 `show_learning_card` 呈现题目，收到用户提交后用 `get_learning_card_state` 核对真实记录；接入字段与边界见 [references/interaction-and-visuals.md](#file-3ea14963cae7a38d)。提示和提交工具由界面响应用户操作，助手不能代替用户调用。
 - 没有可用组件时简短说明能力缺口；Skill 指令和 Markdown 排版本身不能增加界面控件。文字题卡只作为明确说明的备用形式，当前请求明确要求可点击交互时，不自动用文字卡、截图、弹窗或独立网页冒充完成。
 - 不设置倒计时、作答截止或超时判错。用户可用的学习时间只用于安排内容范围；未明确作答时保留原题和选项，不因等待而跳题、扣分、展示答案或判为完成。
 - 选项聚焦同一知识点，干扰项对应具体误解，长度与措辞平衡，按需提供“暂不确定”。学习题不把正确项标为推荐，也不靠提示性措辞泄露答案。选项题作答后反馈具体理由；关键单元按目标补解释、计算或操作检验。
 - 选择识别、自由回忆和独立应用分开记录。仅选对一个答案不推断能自行解释、推导或实现；图示、示例和选项属于本题可见支持，评价时保留这些条件。
 - 需要展示过程用流程图，需要比较用表格，需要说明数量关系用数据图，需要说明空间或结构用示意图。交互能帮助观察参数变化时才增加交互，并使用实际可用的能力；确保图文一致、必要条件和标签清楚，构造数据标为示例。
-- 设计题卡、反馈分支或图表时，读取 [references/interaction-and-visuals.md](#file-ba5d504cf93f33c9)。图解服务当前学习点，不要求每题都配图，也不自动生成整套网站、下载工具或发布内容。
+- 设计题卡、反馈分支或图表时，读取 [references/interaction-and-visuals.md](#file-3ea14963cae7a38d)。图解服务当前学习点，不要求每题都配图，也不自动生成整套网站、下载工具或发布内容。
 
 ## 安排复习与评价掌握
 
@@ -127,7 +127,7 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 
 在合适的学习节点，简要留下：本次目标、实际表现、主要错误或待验证点、下一步最小任务及复习建议。规划请求的“下一步”应当能直接开始，而不是只列资源或口号。
 
-默认在对话中提供记录。用户要求保存或跨会话接续时，参考 [assets/learning-record.md](#file-557ff2355267befb)，在用户指定位置或当前项目的独立学习目录创建普通 Markdown 文件。已有文件先读取再更新，保留历史日期和证据；已授权保存时在实际评分后及时更新，不只等到告别。不自动写入产品记忆、外部账户或日历。
+默认在对话中提供记录。用户要求保存或跨会话接续时，参考 [assets/learning-record.md](#file-0608a5a1e8cd35bc)，在用户指定位置或当前项目的独立学习目录创建普通 Markdown 文件。已有文件先读取再更新，保留历史日期和证据；已授权保存时在实际评分后及时更新，不只等到告别。不自动写入产品记忆、外部账户或日历。
 
 中断时留下当前单元与任务、评分标准版本、最后作答引用、尚待回答的问题、已给提示及下一动作。续学先读断点：未作答的题仍是待回答，已完成部分不重复讲授；需要时只检验相关前提。旧记录缺少字段时增补并标为未知，不反推虚构成绩；用户手工标记或自述掌握保留其来源。
 
@@ -135,18 +135,18 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 
 ## 科学依据与适用边界
 
-需要解释方法、引用研究，或处理方法取舍时，读取 [references/evidence.md](#file-394980eb03677308)。对学习效果的事实性主张附上对应研究。
+需要解释方法、引用研究，或处理方法取舍时，读取 [references/evidence.md](#file-267fc83304359de2)。对学习效果的事实性主张附上对应研究。
 
 证据支持优先考虑主动提取和分散学习；示例渐隐、自我解释、反馈与交错需要按基础和材料选择。区分研究结果与本技能的设计决定，不把整套工作流、固定题量、固定分钟数或复习日期说成已经获得统一最优验证。无需在每次教学前重复整段学习科学说明。
 
-修改教学流程或记录规则后，使用 [references/behavior-checks.md](#file-349b05c25578616a) 检查实际对话与状态变化。文件格式通过、写好了用例和实际行为通过是不同结果，应据实报告。
+修改教学流程或记录规则后，使用 [references/behavior-checks.md](#file-4ed2070f48410ec2) 检查实际对话与状态变化。文件格式通过、写好了用例和实际行为通过是不同结果，应据实报告。
 
 
 ---
 
-<a id="file-349b05c25578616a"></a>
+<a id="file-4ed2070f48410ec2"></a>
 
-## 来源文件：ai-skills/06-learning/learn-scientifically/references/behavior-checks.md
+## 来源文件：skills/learn-scientifically/references/behavior-checks.md
 
 # 教学行为验收用例
 
@@ -317,9 +317,9 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 
 ---
 
-<a id="file-394980eb03677308"></a>
+<a id="file-267fc83304359de2"></a>
 
-## 来源文件：ai-skills/06-learning/learn-scientifically/references/evidence.md
+## 来源文件：skills/learn-scientifically/references/evidence.md
 
 # 学习方法的研究依据与边界
 
@@ -400,9 +400,9 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 
 ---
 
-<a id="file-ba5d504cf93f33c9"></a>
+<a id="file-3ea14963cae7a38d"></a>
 
-## 来源文件：ai-skills/06-learning/learn-scientifically/references/interaction-and-visuals.md
+## 来源文件：skills/learn-scientifically/references/interaction-and-visuals.md
 
 # 互动题卡、作答反馈与知识图解
 
@@ -502,13 +502,13 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 
 ---
 
-<a id="file-8989f8768ed28a5e"></a>
+<a id="file-7ce3d7a1964ecd17"></a>
 
-## 来源文件：ai-skills/06-learning/learn-scientifically/references/learning-state.md
+## 来源文件：skills/learn-scientifically/references/learning-state.md
 
 # 单元、证据、复习与续学约定
 
-需要记录学习单元、判定结果、排期或续学时读取。通常在一个主题的普通 Markdown 文件内维护，使用 [学习记录模板](#file-557ff2355267befb)。对话内教学也遵守这些语义，但不必每轮展示完整字段或写文件。
+需要记录学习单元、判定结果、排期或续学时读取。通常在一个主题的普通 Markdown 文件内维护，使用 [学习记录模板](#file-0608a5a1e8cd35bc)。对话内教学也遵守这些语义，但不必每轮展示完整字段或写文件。
 
 ## 单元与评分标准
 
@@ -585,9 +585,9 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 
 ---
 
-<a id="file-4f157cfc69391de1"></a>
+<a id="file-02dc06d163d612b0"></a>
 
-## 来源文件：ai-skills/06-learning/learn-scientifically/references/mobile-and-cloud.md
+## 来源文件：skills/learn-scientifically/references/mobile-and-cloud.md
 
 # 手机、GitHub 与项目资料
 
@@ -630,9 +630,9 @@ description: "基于学习科学辅导用户掌握新知识或技能，结合单
 
 ---
 
-<a id="file-557ff2355267befb"></a>
+<a id="file-0608a5a1e8cd35bc"></a>
 
-## 来源文件：ai-skills/06-learning/learn-scientifically/assets/learning-record.md
+## 来源文件：skills/learn-scientifically/assets/learning-record.md
 
 # 学习记录：主题
 

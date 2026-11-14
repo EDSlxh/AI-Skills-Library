@@ -10,7 +10,7 @@ from urllib.parse import quote, urlsplit
 
 def build(root):
     paths = [root / "SKILLS.md"] + sorted(
-        path for path in (root / "ai-skills").rglob("*.md") if path.name != "README.md"
+        path for path in (root / "skills").rglob("*.md") if path.name != "README.md"
     )
     anchors = {path.resolve(): "source-" + hashlib.sha256(path.relative_to(root).as_posix().encode("utf-8")).hexdigest()[:16] for path in paths}
     sections = []

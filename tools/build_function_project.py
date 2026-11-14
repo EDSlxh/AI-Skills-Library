@@ -10,7 +10,7 @@ from urllib.parse import quote, urlsplit
 
 def build(root):
     example = root / "examples/function-learning"
-    skill = root / "ai-skills/06-learning/learn-scientifically"
+    skill = root / "skills/learn-scientifically"
     paths = [example / "project-instructions.txt", skill / "SKILL.md"]
     paths += sorted((skill / "references").glob("*.md"))
     paths += [skill / "assets/learning-record.md", example / "course.md", example / "initial-state.md"]

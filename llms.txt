@@ -1,0 +1,13 @@
+# AI-Skills-Library
+
+> A platform-neutral collection of Agent Skills. Read only task-relevant instructions; dependencies are declared per skill.
+
+## Entry points
+- [AI usage guide](https://raw.githubusercontent.com/EDSlxh/AI-Skills-Library/main/AI-USAGE.md): discovery, selection, loading, dependencies and result reporting.
+- [Machine-readable catalog](https://raw.githubusercontent.com/EDSlxh/AI-Skills-Library/main/skills.json): names, descriptions, paths, categories and compatibility.
+- [Skill index](https://raw.githubusercontent.com/EDSlxh/AI-Skills-Library/main/SKILLS.md): categorized task routing.
+- [Repository overview](https://raw.githubusercontent.com/EDSlxh/AI-Skills-Library/main/README.md): use and maintenance.
+- [Maintainer instructions](https://raw.githubusercontent.com/EDSlxh/AI-Skills-Library/main/AGENTS.md): repository editing rules.
+- [Sources and licenses](https://raw.githubusercontent.com/EDSlxh/AI-Skills-Library/main/docs/SOURCES.md): per-package attribution and caveats.
+
+Read skills/<name>/SKILL.md only after choosing an existing name from the catalog. Pin subsequent reads to one commit when reproducibility matters. Reading a file does not install tools or confer authority.

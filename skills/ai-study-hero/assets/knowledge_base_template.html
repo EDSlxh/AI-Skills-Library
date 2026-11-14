@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>知识库模板</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: #F0F8FF; min-height: 100vh; padding: 20px; color: #2C3E50; }
+.container { max-width: 900px; margin: 0 auto; }
+
+/* Header */
+.header { background: linear-gradient(135deg, #3498DB, #2ECC71); color: white; border-radius: 20px; padding: 30px; margin-bottom: 20px; text-align: center; box-shadow: 0 4px 15px rgba(52,152,219,0.3); }
+.header h1 { font-size: 2em; margin-bottom: 8px; }
+.header .subtitle { font-size: 1.1em; opacity: 0.9; }
+.header .tag { display: inline-block; background: rgba(255,255,255,0.25); padding: 4px 16px; border-radius: 15px; font-size: 0.85em; margin-top: 8px; }
+
+/* Back link */
+.back-link { display: inline-block; color: #3498DB; text-decoration: none; font-size: 0.95em; margin-bottom: 16px; padding: 6px 16px; background: white; border-radius: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.2s; }
+.back-link:hover { background: #EBF5FB; transform: translateX(-3px); }
+
+/* Grade tabs */
+.grade-tabs { display: flex; gap: 12px; margin-bottom: 16px; justify-content: center; }
+.grade-tab { flex: 1; max-width: 200px; padding: 16px 20px; text-align: center; background: white; border-radius: 16px; cursor: pointer; transition: all 0.3s; box-shadow: 0 2px 10px rgba(0,0,0,0.06); border: 3px solid transparent; }
+.grade-tab.active { border-color: #3498DB; background: #EBF5FB; transform: translateY(-3px); box-shadow: 0 6px 20px rgba(52,152,219,0.2); }
+.grade-tab .grade-icon { font-size: 2em; margin-bottom: 6px; }
+.grade-tab .grade-name { font-size: 1.1em; font-weight: bold; color: #2C3E50; }
+.grade-tab .grade-desc { font-size: 0.8em; color: #888; margin-top: 4px; }
+
+/* Semester toggle */
+.semester-toggle { display: flex; gap: 10px; justify-content: center; margin-bottom: 20px; }
+.sem-btn { padding: 10px 30px; border: none; border-radius: 20px; font-size: 1em; cursor: pointer; transition: all 0.3s; background: white; color: #888; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.sem-btn.active { color: white; transform: scale(1.05); }
+
+/* Chapters */
+.chapters { display: none; }
+.chapters.active { display: block; }
+.chapter-card { background: white; border-radius: 16px; padding: 20px; margin-bottom: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); transition: all 0.3s; border-left: 5px solid #3498DB; display: flex; align-items: center; gap: 16px; }
+.chapter-card:hover { transform: translateX(4px); box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+.chapter-icon { font-size: 2em; min-width: 50px; text-align: center; }
+.chapter-info { flex: 1; }
+.chapter-info .ch-num { display: inline-block; padding: 2px 10px; border-radius: 10px; font-size: 0.8em; font-weight: bold; margin-bottom: 6px; }
+.chapter-info .ch-title { font-size: 1.15em; font-weight: bold; color: #2C3E50; }
+.chapter-info .ch-key { font-size: 0.9em; color: #7F8C8D; margin-top: 4px; }
+.chapter-info .ch-detail { font-size: 0.85em; color: #95A5A6; margin-top: 2px; }
+.chapter-status { text-align: center; min-width: 60px; }
+
+/* Maturity badges */
+.maturity-badge { display: inline-block; padding: 4px 12px; border-radius: 12px; font-size: 0.8em; font-weight: bold; }
+.maturity-L0 { background: #ECF0F1; color: #BDC3C7; }
+.maturity-L1 { background: #FFF3CD; color: #856404; }
+.maturity-L2 { background: #D1ECF1; color: #0C5460; }
+.maturity-L3 { background: #D4EDDA; color: #155724; }
+.maturity-L4 { background: #F8D7DA; color: #721C24; }
+
+/* Stats bar */
+.stats-bar { display: flex; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+.stat-item { flex: 1; min-width: 120px; background: white; border-radius: 12px; padding: 12px 16px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.stat-item .stat-num { font-size: 1.8em; font-weight: bold; }
+.stat-item .stat-label { font-size: 0.8em; color: #888; margin-top: 2px; }
+
+/* Footer */
+.footer { text-align: center; margin-top: 30px; padding: 20px; color: #95A5A6; font-size: 0.85em; }
+
+/* Original text collapsible section */
+.lesson-text-section { margin-top: 12px; border: 1px solid #d5dbdb; border-radius: 8px; overflow: hidden; }
+.lesson-text-section summary { padding: 8px 14px; background: #EBF5FB; color: #2980B9; font-weight: bold; font-size: 0.9em; cursor: pointer; list-style: none; display: flex; align-items: center; gap: 6px; }
+.lesson-text-section summary::before { content: '📖'; font-size: 1.1em; }
+.lesson-text-section[open] summary { border-bottom: 1px solid #d5dbdb; }
+.lesson-text-section summary::-webkit-details-marker { display: none; }
+.lesson-text-body { padding: 12px 16px; max-height: 400px; overflow-y: auto; font-size: 0.88em; line-height: 1.8; color: #2C3E50; }
+.lesson-text-body .lt-title { font-weight: bold; font-size: 1em; color: #1a5276; margin-bottom: 4px; }
+.lesson-text-body .lt-author { font-size: 0.85em; color: #7F8C8D; margin-bottom: 8px; font-style: italic; }
+.lesson-text-body .lt-content { white-space: pre-wrap; }
+.lesson-text-body .lt-divider { border: none; border-top: 1px dashed #d5dbdb; margin: 12px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+  <a href="index.html" class="back-link">← 返回知识库首页</a>
+  
+  <div class="header">
+    <h1>📐 知识宝库</h1>
+    <div class="subtitle">出版社 · 年级范围</div>
+    <div class="tag">📚 版本标签</div>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stat-item"><div class="stat-num" style="color:#3498DB">0</div><div class="stat-label">知识章节</div></div>
+    <div class="stat-item"><div class="stat-num" style="color:#2ECC71">0</div><div class="stat-label">知识笔记</div></div>
+    <div class="stat-item"><div class="stat-num" style="color:#E67E22">0</div><div class="stat-label">概念索引</div></div>
+    <div class="stat-item"><div class="stat-num" style="color:#E74C3C">0</div><div class="stat-label">已掌握(L3+)</div></div>
+  </div>
+
+  <div class="grade-tabs">
+    <div class="grade-tab active" onclick="selectGrade('G4')">
+      <div class="grade-icon">📘</div>
+      <div class="grade-name">四年级</div>
+      <div class="grade-desc">XX章</div>
+    </div>
+    <!-- More grade tabs as needed -->
+  </div>
+
+  <div class="semester-toggle">
+    <button class="sem-btn active" id="sem-S1" onclick="selectSemester('S1')">上册</button>
+    <button class="sem-btn" id="sem-S2" onclick="selectSemester('S2')">下册</button>
+  </div>
+
+  <!-- Chapter sections generated by script -->
+  <div class="chapters active" id="G4S1">
+    <div class="chapter-card" style="border-left-color:#3498DB;">
+      <div class="chapter-icon">📐</div>
+      <div class="chapter-info">
+        <span class="ch-num" style="background:#EBF5FB;color:#3498DB;">第1单元</span>
+        <div class="ch-title">章节标题</div>
+        <div class="ch-key">关键知识点</div>
+        <div class="ch-detail">详细描述</div>
+        <!-- Collapsible lesson reference (for Chinese only; 仅目录级信息，不含受版权原文) -->
+        <details class="lesson-text-section">
+          <summary>课文索引 · 点击展开</summary>
+          <div class="lesson-text-body">
+            <div class="lt-title">《观潮》</div>
+            <div class="lt-author">作者：赵宗成、朱明元</div>
+            <div class="lt-content">[课文名称/作者/页码索引，请使用实体课本或官方授权电子课本查阅全文]</div>
+            <hr class="lt-divider">
+            <div class="lt-title">《走月亮》</div>
+            <div class="lt-author">作者：吴然</div>
+            <div class="lt-content">[课文名称/作者/页码索引，请使用实体课本或官方授权电子课本查阅全文]</div>
+          </div>
+        </details>
+      </div>
+      <div class="chapter-status">
+        <span class="maturity-badge maturity-L0">L0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>知识库 · 使用wiki知识成熟度引擎管理</p>
+    <p>所有概念初始maturity=L0，学习后由用户手动升级</p>
+  </div>
+</div>
+
+<script>
+let currentGrade='G4'; let currentSemester='S1';
+const gc={G4:{a:'#3498DB',l:'#EBF5FB'},G5:{a:'#9B59B6',l:'#F5EEF8'},G6:{a:'#E74C3C',l:'#FDEDEC'}};
+function selectGrade(g){currentGrade=g;document.querySelectorAll('.grade-tab').forEach(t=>t.classList.remove('active'));event.currentTarget.classList.add('active');document.querySelectorAll('.grade-tab.active').forEach(t=>{t.style.borderColor=gc[g].a;t.style.background=gc[g].l;});updateView();}
+function selectSemester(s){currentSemester=s;document.querySelectorAll('.sem-btn').forEach(b=>b.classList.remove('active'));document.getElementById('sem-'+s).classList.add('active');document.getElementById('sem-'+s).style.background=gc[currentGrade].a;document.getElementById('sem-'+s).style.color='white';document.getElementById('sem-'+(s==='S1'?'S2':'S1')).style.background='white';document.getElementById('sem-'+(s==='S1'?'S2':'S1')).style.color='#888';updateView();}
+function updateView(){document.querySelectorAll('.chapters').forEach(c=>c.classList.remove('active'));const el=document.getElementById(currentGrade+currentSemester);if(el)el.classList.add('active');}
+selectSemester('S1');
+</script>
+</body>
+</html>

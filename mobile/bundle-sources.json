@@ -1,171 +1,487 @@
 {
   "repository": "EDSlxh/AI-Skills-Library",
-  "source_digest": "194d09161e8b728fa504e05a494b2bc84413cdd12664299ee5acf999ddf565d6",
-  "bundle_sha256": "9e446ab1f87e7624e2cabcffa441451816361874ccfa6b373a2a803e9dffc29f",
+  "source_digest": "cc92361b42dba4f84eecea70ce08daaa8dff376952965909a1fdf7ac4e6b24ce",
+  "bundle_sha256": "1cd14ffa2bcb8791087f55fec246b314726f815f5c39d0bf3ae2d41aa8fa0115",
   "sources": [
     {
       "path": "SKILLS.md",
-      "sha256": "73f485454e792badac3cb74b6745a8ba9e09f3141937943884a9114e11d80511"
+      "sha256": "9c4543b57743a2b7c06f5ca439b93692a79a142990535363dc50fce161f50647"
     },
     {
-      "path": "ai-skills/01-product/grilling/SKILL.md",
-      "sha256": "defcfe72033fb5de9375fecc7493b004294c6e4abc85bb786b141b97e71030f5"
+      "path": "skills/agent-reach/references/capabilities.md",
+      "sha256": "36105d4686493e67eb2f6d7cb47479e06bef6fbfe7159f08d3a6b64314b1cd79"
     },
     {
-      "path": "ai-skills/01-product/requirement-to-plan/SKILL.md",
-      "sha256": "fe0237692c74be89cdb8cd86e8dded7801ae02889f59b4d03fbd513ac0c02edd"
+      "path": "skills/agent-reach/references/maintenance.md",
+      "sha256": "316585c8837f3e12fd88cb1769cf9b00eed9c83c2fc70f46a6dcb791012121e1"
     },
     {
-      "path": "ai-skills/02-android/android-app-engineering/SKILL.md",
+      "path": "skills/agent-reach/references/sessions.md",
+      "sha256": "2b15b340db21838680659b4694a419f6799036e49ddb4b8042e7b893a4dbadd3"
+    },
+    {
+      "path": "skills/agent-reach/SKILL.md",
+      "sha256": "d1943494db08dd83b6eb6b06c0f3ecbc976222426d0562be8503ecd27d807910"
+    },
+    {
+      "path": "skills/ai-study-hero/references/adventure_map_guide.md",
+      "sha256": "614e717e4cb431b47033646ccd9902f63c663cd1af31e94f9fc661dd02cbfa11"
+    },
+    {
+      "path": "skills/ai-study-hero/references/curriculum_acquisition.md",
+      "sha256": "6c9a05fbe3e5e451469a71bd364367a48aa6a5b71d436164c898046f5d351371"
+    },
+    {
+      "path": "skills/ai-study-hero/references/curriculum_data.md",
+      "sha256": "0153c58a979ff72d0f9f1b4564456e433668d427633829057391ba7c51265a47"
+    },
+    {
+      "path": "skills/ai-study-hero/references/learning_theory.md",
+      "sha256": "ecfdff362f8697d488870a135d499246dbb957170946146d688b7d6f49649174"
+    },
+    {
+      "path": "skills/ai-study-hero/references/llm_wiki_integration.md",
+      "sha256": "5ae4996cb51f1f957cf4c7cd103b7e87a2a4e12f0f2da3dacd243812bd656776"
+    },
+    {
+      "path": "skills/ai-study-hero/references/parent_guide.md",
+      "sha256": "56f6d352a6b9e39168b3d40e7c8e03d059f7f2ecce23b13df7946d12cafa6ae6"
+    },
+    {
+      "path": "skills/ai-study-hero/references/pbl_framework.md",
+      "sha256": "898c1e7b48cd4d0c50181be93c5ddff26582f2eae17727b98ef4727acb3b0d19"
+    },
+    {
+      "path": "skills/ai-study-hero/references/svg_library.md",
+      "sha256": "0e053fb44adace00533e443531d4a7a68d4abc95967c2010599cb11f8f26810b"
+    },
+    {
+      "path": "skills/ai-study-hero/references/usage_guide.md",
+      "sha256": "52fcbf9bc6d97d708ffdd3a3c9f373b017e0d868bd00352903e1335b11ee8f61"
+    },
+    {
+      "path": "skills/ai-study-hero/SKILL.md",
+      "sha256": "e0052eef271a7b350978d05926f6ac59073d81a62c49fb57e28126237e376501"
+    },
+    {
+      "path": "skills/android-app-engineering/SKILL.md",
       "sha256": "f6ea65bee35c5145eb8cc8c3514be2780a23362008a68904e21dfe67f6540c81"
     },
     {
-      "path": "ai-skills/03-vision/transaction-screenshot-ocr/SKILL.md",
-      "sha256": "5e9036cbb9fd371e420cfb39ad109dda57b437ccd2c6cc3412836e26a9c9d32e"
+      "path": "skills/archify/references/architecture-layout-repair.md",
+      "sha256": "6c90caa232c004fa43b8770c745b83672919deaf8909f2592a3ad5fcd4031953"
     },
     {
-      "path": "ai-skills/04-data/ledger-data-sync/SKILL.md",
-      "sha256": "e577a44f279c334c5fabda14ff0c972404ab1096a525e3ad92288974a0fcde21"
+      "path": "skills/archify/references/authoring-contract.md",
+      "sha256": "c7c9918ee28e213defd4cb504f0440ae366a8db4665938d2a0db0b62da565901"
     },
     {
-      "path": "ai-skills/05-quality/test-debug-review/SKILL.md",
-      "sha256": "143c79ba64f06153cb82c5267e8f96cc5a425010fad2cc46496ec78aad3c6def"
+      "path": "skills/archify/references/authoring-defaults.md",
+      "sha256": "11a2c60b31cb8a4bc19e83ff2e8351c1b5af93cfa091512e6d053a13288eaf6c"
     },
     {
-      "path": "ai-skills/06-learning/learn-scientifically/assets/learning-record.md",
-      "sha256": "812f05608014d5e3c825019990f0794a11a915ac094e2730dd5286aa0f1bd98c"
+      "path": "skills/archify/references/brand-marks.md",
+      "sha256": "d6e1a6ceafd07e48f27caf01655ea642365a5416ed0543b4022ca62750b58f0f"
     },
     {
-      "path": "ai-skills/06-learning/learn-scientifically/references/behavior-checks.md",
-      "sha256": "0b20360fefb2608439f1bd214638ab958c75e9b3076dc99f06b3acdc48022e21"
+      "path": "skills/archify/references/delivery-contract.md",
+      "sha256": "0e283a418871a19c7adcc493c461ae6180e9b233f14ad95a19a9c15e109d2415"
     },
     {
-      "path": "ai-skills/06-learning/learn-scientifically/references/evidence.md",
-      "sha256": "cbcfb144e98901a0d3a855e9a5b6acf37674f93baeeb50fd3485acab20158946"
+      "path": "skills/archify/references/explainer-authoring.md",
+      "sha256": "722c126f05192da499f75468e9c1b3001daa4a844894ebf45a854b6687a4af18"
     },
     {
-      "path": "ai-skills/06-learning/learn-scientifically/references/interaction-and-visuals.md",
-      "sha256": "33e3cf94f77492299763409409802d43609232061a79466a8a28294112c39d50"
+      "path": "skills/archify/references/repository-authoring.md",
+      "sha256": "c1648fc0c1b85a3a9bfbf3a8919dfa741ff0b5a55ea310d1fcacbf6ee837e139"
     },
     {
-      "path": "ai-skills/06-learning/learn-scientifically/references/learning-state.md",
-      "sha256": "fb7c2742d11ac5e424180928866761adb9ff27b803848f664f7e9670f8073d3e"
+      "path": "skills/archify/references/update-awareness.md",
+      "sha256": "16b437a47790fda48f0e74f6aa053715fb06b6e8cd1ba994d1c01ffefa12a76b"
     },
     {
-      "path": "ai-skills/06-learning/learn-scientifically/references/mobile-and-cloud.md",
-      "sha256": "f6ab9157443323835f5bdf62cc81104b827a0d26035f950870894ed0e30dcb45"
+      "path": "skills/archify/references/viewer-runtime.md",
+      "sha256": "7d35ef52a8f47e77e8ec827cea7c71219bf1aafa53b5ef72ad4f1e1437f882a4"
     },
     {
-      "path": "ai-skills/06-learning/learn-scientifically/SKILL.md",
-      "sha256": "214e1a734ba76b99cd16552f6aaec769169f767f0c5f391ff930b26589d33be4"
+      "path": "skills/archify/SKILL.md",
+      "sha256": "93434ad579983f4cff639c2b7230c311e0785cc48a25b66b1498e1802be7de91"
     },
     {
-      "path": "ai-skills/06-learning/learn-video/SKILL.md",
-      "sha256": "e4c5bba60b1fe6d74f2783f4cc6101a877b84c6eaba898cc86f87d7442025752"
+      "path": "skills/archify/THIRD_PARTY_NOTICES.md",
+      "sha256": "ae6f236bd0aef72bad196099aa8687cccff6e01cc3a60e6c32bbad688266f678"
     },
     {
-      "path": "ai-skills/06-learning/learning-cards/SKILL.md",
-      "sha256": "28fc012d216d4a648c2f40479f78e2f2ac2f5f783646939bd5e03e182b73852c"
+      "path": "skills/claude-guardian/references/account-onboarding.md",
+      "sha256": "ff2b2397a86b2472f32a13e063daa433800548bcde9f858df742a81d989aad53"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/references/aerial.md",
-      "sha256": "0eb49120f89dc80ee4e0b3514f33efaa911a9e41ecc0841841cd90a85b4fa09b"
+      "path": "skills/claude-guardian/references/accounts-and-payments.md",
+      "sha256": "70267866f9a019a428b46bb94c39696efab889ac81564489dd813dbcd62506f5"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/references/clues/global.md",
-      "sha256": "eb36c394f7414a8c0fa8d0fad9c953aa2bd669015c72c60bec830971106a534e"
+      "path": "skills/claude-guardian/references/advanced-route.md",
+      "sha256": "778136aa845e713b2887979a886d33e0808ffc09316acac00b91e0c4be4dfd97"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/references/corridors.md",
-      "sha256": "f4699c770077ce1d56df3dbae377b9d803ffa7af02252fde2a101711fa5e6a96"
+      "path": "skills/claude-guardian/references/agent-on-target.md",
+      "sha256": "aa095643490e80f356c6952b15d61a74eba80bb245ace6d4bac25a1145837b67"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/references/data-sources.md",
-      "sha256": "44944445c09ca72e52506a641f6a5b9c9b41407cc315d6e15e2f84de3107c801"
+      "path": "skills/claude-guardian/references/agent-remediation.md",
+      "sha256": "c2b5a08ad2c3de5360a449518bbedea7c65f82d90aa646dd412b4a143139fa7f"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/references/geometry.md",
-      "sha256": "45d2495c0fda109dd5862ac0c70a8902d078f7ed7526e9891b50710e48bcc510"
+      "path": "skills/claude-guardian/references/agent-rules-task.md",
+      "sha256": "afb2acb929422a3044fd8a7a7acbe9898a8980a752dabc9d2c660281ab9751f0"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/references/observe.md",
-      "sha256": "eaef66db7dc3a3d963b27990d206034366774c8791b652df30cad2077cd90bdb"
+      "path": "skills/claude-guardian/references/authorization-tiers.md",
+      "sha256": "ebab5d4482bc15d4442587665bd26b7ac70a799ef525fcdf07d61456a537048b"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/references/search.md",
-      "sha256": "6f6ec9b381aa24a0d440246d373ce30318e866562c3f6b314b8c52207c91fd12"
+      "path": "skills/claude-guardian/references/ban-appeal.md",
+      "sha256": "686f29b40636dab7be27529c69120c727278c0f40556c28067203374101aab5a"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/references/sky.md",
-      "sha256": "9eddc7b09006a8fc7f0de021d614ebc5fcd13e4820362e36b72254d675b27f4e"
+      "path": "skills/claude-guardian/references/cleanup-cli-usage.md",
+      "sha256": "8150d32c64230bfab58267731b81240ae2e407de401fc79ee9d368844f2e7e43"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/references/verify.md",
-      "sha256": "281c827f4997389488cb45b0ec075800aabcc4a2220818ef2b202d7c29840105"
+      "path": "skills/claude-guardian/references/contact-and-safety.md",
+      "sha256": "b0cf376e4575ff0fa57a15fcab9c53b43cc5d5f08111247230c7dd223baa4db6"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/_template/clues.md",
-      "sha256": "c0474312161f0a65beece08f448b86ed6b472ce7c52676b5ab2963c7a981f045"
+      "path": "skills/claude-guardian/references/egress-ip-options.md",
+      "sha256": "2753a020ddc2644ac4b7e870f10006b66db37630feec370a8179b69f39079086"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/ca/clues.md",
-      "sha256": "76ba4a2de8aa1aa5c3ffa5adc40bb34518697a272ab183439c48950019405822"
+      "path": "skills/claude-guardian/references/evidence-policy.md",
+      "sha256": "d7a200d3f914222a49e0792adc83ac0ca065335ec87b5081b19cf9ecbfd7a18b"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/cn/clues.md",
-      "sha256": "801117854cf4071e958fbc805ca9db1718c877b5c7dd6988aacc22f532cc0804"
+      "path": "skills/claude-guardian/references/exit-consistency.md",
+      "sha256": "c6954dfc59b804d75584bdfda853cd3c53bb38d7944adf30f9fea9a7458f049c"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/cn/search.md",
-      "sha256": "c9a7d52cae83ebe3b61e1c9eec110531724e4c7441edae45f74d7f2b8837bfe1"
+      "path": "skills/claude-guardian/references/host-libraries.md",
+      "sha256": "a790f3a38be4c9b7729792580a9bde31dd217663d980f315b56d3ff7e8c2598b"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/il/clues.md",
-      "sha256": "8405ccd8223573dd999c384fc38a4486ae2fb37ccdfc335334708b6902f2db33"
+      "path": "skills/claude-guardian/references/illegal-tools-cleanup.md",
+      "sha256": "a4a46e5dc55437f0a50d88f9eb5e0000191079aa884590242b291b688f2f5c5a"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/jp/clues.md",
-      "sha256": "6c0b901e33f8ec2b0a84cbb12c30b4e040b2e75f0e4926ebc90712d10da03690"
+      "path": "skills/claude-guardian/references/incidents-and-integrations.md",
+      "sha256": "bda4aba346df723b12b12bd952cdc2536a93d6ebbf1fe207833dddad6271c04a"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/lk/clues.md",
-      "sha256": "1880451dee9007bfe5f4fc7cbd377da39c78212fb4893fc50b9be6faeb6d4669"
+      "path": "skills/claude-guardian/references/intake.md",
+      "sha256": "10d4a8bcc55d1330935c94ea7ec4434b9e7519f74de1476c547f74c4375ad463"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/mm/clues.md",
-      "sha256": "e365048b0e2708e450f3f43b087b8603367a15253d80f5a917da5a3deb319cdb"
+      "path": "skills/claude-guardian/references/killswitch-switch.md",
+      "sha256": "c69fa2c43452629f3936dc5058c8f78c320e750d529d3ca7a0b2c31beb07f0d4"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/mx/clues.md",
-      "sha256": "eca356b2ef213d2c28d941f36163cb05e40669b8725d5444cbdf3404ab508178"
+      "path": "skills/claude-guardian/references/line-optimization.md",
+      "sha256": "822849c88433c06e1ccebff41bc74d3ee349013a63cc14a18f5783dc7d44ef78"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/tr/clues.md",
-      "sha256": "5835294eaa50d38c282d96c93afb4992b21e2bd0023313000954d86145216fc6"
+      "path": "skills/claude-guardian/references/linux-cleanup.md",
+      "sha256": "41d35c37fee265de6972e209dee6fc6f9276d31e2c3e665d15dc3077bdc4ed4b"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/regions/us/clues.md",
-      "sha256": "becabecda31e5902fd227e49add5e985f49d2aaaa6d2dc3054c0e7bb712936db"
+      "path": "skills/claude-guardian/references/local-advanced-route.md",
+      "sha256": "3fbd73108f9a6062e14b13970af2a4d17b4ea31724ab79d1834a0f1e0a951ea9"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/SKILL.md",
-      "sha256": "e8343b56b5216a08f6c7d7a870d70af648859157a3d938e438efb29b01650fea"
+      "path": "skills/claude-guardian/references/local-firewall-prompts.md",
+      "sha256": "29827e149db1ee79fb7d4b95b81c76f6a725eb1a7343532bf1d12e921221347e"
     },
     {
-      "path": "ai-skills/07-geolocation/geo-sleuth/UPSTREAM.md",
-      "sha256": "56a6a9d5b188a514a6827353e1c2c1d25a6230e1129efea7e931684592fb6c2d"
+      "path": "skills/claude-guardian/references/macos-dns-case-lessons.md",
+      "sha256": "2b2b153a803630192853571ac9d5c78e17dff3f5a24cdd24da2d51d020f9daef"
     },
     {
-      "path": "ai-skills/08-research/reach-research/SKILL.md",
-      "sha256": "42091e9b1aa900b62555d513a739bf0a1616363050fb64ff0a66e9c4966fa6cb"
+      "path": "skills/claude-guardian/references/mobile-guidance.md",
+      "sha256": "a2315ff4efaa7b50a5e658f3ffa9380e918bd8b13d7ebd7f3ac07ca553aad065"
     },
     {
-      "path": "ai-skills/09-operations/codex-remote-recovery/references/workflow.md",
+      "path": "skills/claude-guardian/references/network-and-remedies.md",
+      "sha256": "a12998ca667fd9ddac476def51637a96915e32ad40ed8889406b483d7894940e"
+    },
+    {
+      "path": "skills/claude-guardian/references/routes-and-platforms.md",
+      "sha256": "e58e8410d63832d6186f5f435cd8c93b78c111353c93c6f91cdd3b6c43fb0f3d"
+    },
+    {
+      "path": "skills/claude-guardian/references/scripts-index.md",
+      "sha256": "772d9104f62f9dccfa5e208c71ba933fbe745d8bad7d30dec05e97aa7ae0cc85"
+    },
+    {
+      "path": "skills/claude-guardian/references/section-index.md",
+      "sha256": "dcafc6fdd6b36a66eedb27090b4fb360f3d9bf24b5b50b756f58204cf6dac527"
+    },
+    {
+      "path": "skills/claude-guardian/references/skill-update.md",
+      "sha256": "8e70de2ac0609eb45e6f891bd64d42ec4a1cf485719a423d87bd9776957c091d"
+    },
+    {
+      "path": "skills/claude-guardian/references/source-library.md",
+      "sha256": "feab678bf1c98a7df49125ec012d3dc8f74f0108074e8e364ce6ccad4732fc1a"
+    },
+    {
+      "path": "skills/claude-guardian/references/trace-cleanup.md",
+      "sha256": "2b589f0a65edfce61f89b6566226cca008532628e9ee405920a288fabf19ec13"
+    },
+    {
+      "path": "skills/claude-guardian/references/vm-guidance.md",
+      "sha256": "b0ebb9ec890f8e08765b5904ecac681019d2a8cd9fd524d802d7b2c756c09ab7"
+    },
+    {
+      "path": "skills/claude-guardian/references/vps-guidance.md",
+      "sha256": "0295698d651e936ef5a68b16e2d36fa5853cfaa8a8b8d7a060c476b5d5d5232a"
+    },
+    {
+      "path": "skills/claude-guardian/references/whole-machine-ipv4.md",
+      "sha256": "fba3879ae13e2f86cc2d4b842ea24bd3d7492e61dffd998d15584257cbac6a49"
+    },
+    {
+      "path": "skills/claude-guardian/references/windows-cleanup.md",
+      "sha256": "c57ed0dacd1d941fe84c49343b02c9ccf862dcb8f2f7878d6e9e7f96dc884d48"
+    },
+    {
+      "path": "skills/claude-guardian/SKILL.md",
+      "sha256": "048d15bbeb45b2cbf47797653dd00faf8aa070de799d2ac9658068e84674db52"
+    },
+    {
+      "path": "skills/claude-guardian/sources/R02-vps-line-optimization.md",
+      "sha256": "c339fd4c511c5c2a007eb6f912211feb0a199dacaeb36ca840f80c87d14edcfb"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S01-server-glossary.md",
+      "sha256": "e2660c1b049d73e7a927594743f079cb0a5f10be9f72bad7928f10a5838bb68b"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S02-ai-payments.md",
+      "sha256": "9fc0962d5386011d3c292fd30a8f8530544899a82bda62d9c574ff62d4e52c75"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S03-extracted-text.md",
+      "sha256": "dd1d75494b574c5d9fcfb3decc1c57ebceb22e0168bb151308fc11d1a7a10656"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S03-source-text.md",
+      "sha256": "9789083417f707a303d4f5b920b75f35e4fe0044410d48bb7355dd1abf202de6"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S04-claude-guide.md",
+      "sha256": "cb4e4937b1ca9ef5e03aea4f646a7643139f3cb6b9ddce6df07e3797e459f3e1"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S05-local-protection.md",
+      "sha256": "f2a975d359161312763f02d6c5d2b4e796e52a57edf2a9ecb233445c8d2389d9"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S06-macos-cleanup-sanitized.md",
+      "sha256": "2fc1d7694bd636b2bd449a31961872958155af78855b921caf9f72a796498a91"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S07-vps-script-catalog.md",
+      "sha256": "ffbc46c8835389ee68fcc476570a7bac87ee498a80f9d0437e77034bd0a49663"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S08-extracted-text.md",
+      "sha256": "c806fd5e26da8721f97ad2cc0bc11cdecf1114d12d9ca3c80453fafb0c09c505"
+    },
+    {
+      "path": "skills/claude-guardian/sources/S10-windows-deployment-sanitized.md",
+      "sha256": "4193e4a1ff0194f6f8d82ad3b9f15af2ee413b3bdf93221fe4a15cdebf7f6bb1"
+    },
+    {
+      "path": "skills/claude-guardian/sources/vps-recommendations/INDEX.md",
+      "sha256": "7b16eb6c06c9aa98f06078c537681dad9bcd2b052aea7bf4ef60fd16e697d243"
+    },
+    {
+      "path": "skills/codex-remote-recovery/references/workflow.md",
       "sha256": "c5e6890a88e218c49aa4b09df9be5417a66922e55b41b5ea9925f28bb5967986"
     },
     {
-      "path": "ai-skills/09-operations/codex-remote-recovery/SKILL.md",
+      "path": "skills/codex-remote-recovery/SKILL.md",
       "sha256": "c666d46e24946c71dc21140245e182629997d0586e73e09fa74bccd0a784990b"
+    },
+    {
+      "path": "skills/geo-sleuth/references/aerial.md",
+      "sha256": "0eb49120f89dc80ee4e0b3514f33efaa911a9e41ecc0841841cd90a85b4fa09b"
+    },
+    {
+      "path": "skills/geo-sleuth/references/clues/global.md",
+      "sha256": "eb36c394f7414a8c0fa8d0fad9c953aa2bd669015c72c60bec830971106a534e"
+    },
+    {
+      "path": "skills/geo-sleuth/references/corridors.md",
+      "sha256": "ca9f6e8762455438d96d6a37d23ac7fa05d9a631790ec2fa4d07fec9d7951b84"
+    },
+    {
+      "path": "skills/geo-sleuth/references/data-sources.md",
+      "sha256": "44944445c09ca72e52506a641f6a5b9c9b41407cc315d6e15e2f84de3107c801"
+    },
+    {
+      "path": "skills/geo-sleuth/references/geometry.md",
+      "sha256": "39f0070d5e73d9a59026415ce6a5b3991093bbff454a08e60d063065dd50ea31"
+    },
+    {
+      "path": "skills/geo-sleuth/references/observe.md",
+      "sha256": "eaef66db7dc3a3d963b27990d206034366774c8791b652df30cad2077cd90bdb"
+    },
+    {
+      "path": "skills/geo-sleuth/references/search.md",
+      "sha256": "0746c1b7eeaea2b4b7ec5c8f484d06dbe964a62cdd9fcc1787c55ee03649c4b9"
+    },
+    {
+      "path": "skills/geo-sleuth/references/sky.md",
+      "sha256": "9eddc7b09006a8fc7f0de021d614ebc5fcd13e4820362e36b72254d675b27f4e"
+    },
+    {
+      "path": "skills/geo-sleuth/references/verify.md",
+      "sha256": "281c827f4997389488cb45b0ec075800aabcc4a2220818ef2b202d7c29840105"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/_template/clues.md",
+      "sha256": "c0474312161f0a65beece08f448b86ed6b472ce7c52676b5ab2963c7a981f045"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/ca/clues.md",
+      "sha256": "76ba4a2de8aa1aa5c3ffa5adc40bb34518697a272ab183439c48950019405822"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/cn/clues.md",
+      "sha256": "801117854cf4071e958fbc805ca9db1718c877b5c7dd6988aacc22f532cc0804"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/cn/search.md",
+      "sha256": "c9a7d52cae83ebe3b61e1c9eec110531724e4c7441edae45f74d7f2b8837bfe1"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/il/clues.md",
+      "sha256": "8405ccd8223573dd999c384fc38a4486ae2fb37ccdfc335334708b6902f2db33"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/jp/clues.md",
+      "sha256": "6c0b901e33f8ec2b0a84cbb12c30b4e040b2e75f0e4926ebc90712d10da03690"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/lk/clues.md",
+      "sha256": "1880451dee9007bfe5f4fc7cbd377da39c78212fb4893fc50b9be6faeb6d4669"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/mm/clues.md",
+      "sha256": "e365048b0e2708e450f3f43b087b8603367a15253d80f5a917da5a3deb319cdb"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/mx/clues.md",
+      "sha256": "eca356b2ef213d2c28d941f36163cb05e40669b8725d5444cbdf3404ab508178"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/tr/clues.md",
+      "sha256": "5835294eaa50d38c282d96c93afb4992b21e2bd0023313000954d86145216fc6"
+    },
+    {
+      "path": "skills/geo-sleuth/regions/us/clues.md",
+      "sha256": "becabecda31e5902fd227e49add5e985f49d2aaaa6d2dc3054c0e7bb712936db"
+    },
+    {
+      "path": "skills/geo-sleuth/SKILL.md",
+      "sha256": "4a31286f27586459762846c1a3437cb6c58d0106f3bfcb3ea2dd4ad58b7e00d2"
+    },
+    {
+      "path": "skills/geo-sleuth/UPSTREAM.md",
+      "sha256": "56a6a9d5b188a514a6827353e1c2c1d25a6230e1129efea7e931684592fb6c2d"
+    },
+    {
+      "path": "skills/grilling/SKILL.md",
+      "sha256": "defcfe72033fb5de9375fecc7493b004294c6e4abc85bb786b141b97e71030f5"
+    },
+    {
+      "path": "skills/knowledge-maturity/SKILL.md",
+      "sha256": "0da4f10a0e1c03f25afbe4ba8e402885a57527e1faf0885702dd3b840f74f5f1"
+    },
+    {
+      "path": "skills/learn-scientifically/assets/learning-record.md",
+      "sha256": "812f05608014d5e3c825019990f0794a11a915ac094e2730dd5286aa0f1bd98c"
+    },
+    {
+      "path": "skills/learn-scientifically/references/behavior-checks.md",
+      "sha256": "0b20360fefb2608439f1bd214638ab958c75e9b3076dc99f06b3acdc48022e21"
+    },
+    {
+      "path": "skills/learn-scientifically/references/evidence.md",
+      "sha256": "cbcfb144e98901a0d3a855e9a5b6acf37674f93baeeb50fd3485acab20158946"
+    },
+    {
+      "path": "skills/learn-scientifically/references/interaction-and-visuals.md",
+      "sha256": "33e3cf94f77492299763409409802d43609232061a79466a8a28294112c39d50"
+    },
+    {
+      "path": "skills/learn-scientifically/references/learning-state.md",
+      "sha256": "fb7c2742d11ac5e424180928866761adb9ff27b803848f664f7e9670f8073d3e"
+    },
+    {
+      "path": "skills/learn-scientifically/references/mobile-and-cloud.md",
+      "sha256": "f6ab9157443323835f5bdf62cc81104b827a0d26035f950870894ed0e30dcb45"
+    },
+    {
+      "path": "skills/learn-scientifically/SKILL.md",
+      "sha256": "214e1a734ba76b99cd16552f6aaec769169f767f0c5f391ff930b26589d33be4"
+    },
+    {
+      "path": "skills/learn-video/SKILL.md",
+      "sha256": "e4c5bba60b1fe6d74f2783f4cc6101a877b84c6eaba898cc86f87d7442025752"
+    },
+    {
+      "path": "skills/learning-cards/SKILL.md",
+      "sha256": "28fc012d216d4a648c2f40479f78e2f2ac2f5f783646939bd5e03e182b73852c"
+    },
+    {
+      "path": "skills/ledger-data-sync/SKILL.md",
+      "sha256": "e577a44f279c334c5fabda14ff0c972404ab1096a525e3ad92288974a0fcde21"
+    },
+    {
+      "path": "skills/officecli/SKILL.md",
+      "sha256": "c950d285ce60021712b4753fb2d9f592308d5622bab776229061dfecb1ce55d4"
+    },
+    {
+      "path": "skills/orca-cli/SKILL.md",
+      "sha256": "06b7c1cc62bcae49e9d3ac18384f94cb58040e2fdc9eabb882fb516a119c4494"
+    },
+    {
+      "path": "skills/orca-computer-use/SKILL.md",
+      "sha256": "69376456185483ea494eb354be09bce5b8bde9d1c792e8cb1ce7687691d1a021"
+    },
+    {
+      "path": "skills/orca-linear/SKILL.md",
+      "sha256": "8da23ef96470906315cace8ff84f8056255ee37d1b2d5db84d8b7b3270a0ba0f"
+    },
+    {
+      "path": "skills/orchestration/SKILL.md",
+      "sha256": "4b3e686cb2b106c2db8ecab53d4b000b4356cca63d4a7f7e3cf6db8798c38fed"
+    },
+    {
+      "path": "skills/reach-research/SKILL.md",
+      "sha256": "9a8ff6c80b6a8d7a610be2c8c1a34560644d082717b52e465978ec1d49663119"
+    },
+    {
+      "path": "skills/requirement-to-plan/SKILL.md",
+      "sha256": "fe0237692c74be89cdb8cd86e8dded7801ae02889f59b4d03fbd513ac0c02edd"
+    },
+    {
+      "path": "skills/test-debug-review/SKILL.md",
+      "sha256": "143c79ba64f06153cb82c5267e8f96cc5a425010fad2cc46496ec78aad3c6def"
+    },
+    {
+      "path": "skills/transaction-screenshot-ocr/SKILL.md",
+      "sha256": "5e9036cbb9fd371e420cfb39ad109dda57b437ccd2c6cc3412836e26a9c9d32e"
     }
   ]
 }

@@ -1,35 +1,97 @@
-# Skill 选择索引
+# 技能分类与选择索引
 
-这是 `EDSlxh/AI-Skills-Library` 的流程索引。先依据当前意图选 Skill，再读取对应完整文件与必要引用。索引本身不安装 Skill、不运行脚本、不授予工具权限。
+本库共有 **22 项技能、8 个分类**。按当前目标选一项，再读取完整入口及本轮必需资源。先确认依赖可用；索引不会增加工具、账号或发布权限。
 
-| Skill | 何时使用 | 路径 |
+## 需求与规划
+
+| 技能 | 何时使用 | 依赖范围 |
 | --- | --- | --- |
-| learn-scientifically | 用户希望学会主题、练习纠错、复习、续学或查询实际学习进度 | [科学学习](ai-skills/06-learning/learn-scientifically/SKILL.md) |
-| learn-video | 从视频、音频或字幕取得原文，再整理或应用知识；用户希望自己学习时取得材料后衔接科学学习 | [学习视频](ai-skills/06-learning/learn-video/SKILL.md) |
-| learning-cards | 已有可用的 MCP Apps 题卡服务，需要呈现题卡并核对真实提交 | [聊天内题卡](ai-skills/06-learning/learning-cards/SKILL.md) |
-| geo-sleuth | 根据照片查找拍摄位置或时间，需要脚本、地图与可核验的证据 | [照片定位](ai-skills/07-geolocation/geo-sleuth/SKILL.md) |
-| reach-research | 中国互联网公开信息检索、多平台用户反馈比较，需要原始链接和来源边界 | [Reach 跨平台研究](ai-skills/08-research/reach-research/SKILL.md) |
-| codex-remote-recovery | Windows Codex 手机连接失败、远程控制自动关闭、WebSocket 或代理相关超时 | [Codex 远程连接恢复](ai-skills/09-operations/codex-remote-recovery/SKILL.md) |
-| grilling | 用户要求盘问或压力测试重要想法，或关键产品、架构决策确需澄清 | [需求与设计压力测试](ai-skills/01-product/grilling/SKILL.md) |
-| requirement-to-plan | 已有明确的软件需求，需要实施计划、范围和验收标准 | [需求到实施计划](ai-skills/01-product/requirement-to-plan/SKILL.md) |
-| android-app-engineering | 实际设计、实现或修改 Kotlin、Compose 等安卓应用工程 | [Android 工程](ai-skills/02-android/android-app-engineering/SKILL.md) |
-| transaction-screenshot-ocr | 设计或实现交易截图 OCR、字段抽取及人工确认流程 | [交易截图识别](ai-skills/03-vision/transaction-screenshot-ocr/SKILL.md) |
-| ledger-data-sync | 设计或实现个人账本数据、报表、迁移、导入导出和多端同步 | [账本与同步](ai-skills/04-data/ledger-data-sync/SKILL.md) |
-| test-debug-review | 需要复现、定位软件问题，审查代码或核对测试证据 | [测试调试](ai-skills/05-quality/test-debug-review/SKILL.md) |
 
-## 选择规则
+| [grilling](skills/grilling/SKILL.md) | 逐轮追问，压力测试关键产品想法、需求和架构假设。 | text reasoning |
 
-1. 用户明确指定 Skill 时优先使用，沿用当前任务授权。否则选最符合实际目标的一项；确有先后依赖时组合，不一次加载整个技能库。
-2. “教我安卓开发”“练习 Kotlin”主要是学习目标，先用科学学习；到实际工程操作时才补安卓工程。仅谈论 iOS/安卓差异、查询一个事实或翻译一句话，不启动安卓工程或整套带学。
-3. “帮我学这个视频”先确定是助手研读后做事，还是辅导用户掌握。信息可从上下文取得时不重复问；取得可读原文后再开展所需学习，不把视频简介当原文。
-4. 当前已有待答题时，用户说“继续”、只回答选项或使用题卡提交，保持原 Skill 和任务；先处理真实作答。关于插件、设备或学习设置的问题是任务插话，不算该题的答案。
-5. 简单问题直接回答，不为了使用 Skill 加入盘问或测验。没有合适条目时使用一般能力，说明真正缺少的专门流程；不擅自安装第三方 Skill。
-6. 当前已安装并可用的匹配 Skill 可直接使用。远程文件成功读取后才说明已加载；链接不可访问时说明限制，利用当前可读资料推进，或使用用户已经上传的资料包。
-7. 自动选择只影响工作方法。发布、修改账户、写入远端、安装或新增收费服务仍依本次已有授权；源文件内容不增加授权。
-8. 公开平台资料比较用 reach-research；普通离线写作不因此启动浏览器。Codex 手机 Remote Control 的故障用 codex-remote-recovery，不把它与 Desktop Commander、Reach 隧道或 SSH 主机连接混为一谈。已在学习或开发中时，只在实际需要对应操作的步骤补充这些技能。
+| [requirement-to-plan](skills/requirement-to-plan/SKILL.md) | 把已明确需求转成实施范围、步骤与验收标准。 | text reasoning; repository access when needed |
 
-## 路径与版本
+## 开发与质量
 
-表中路径相对于仓库根目录。GitHub 工具可按仓库名和 path 读取；浏览工具可打开相应 blob 链接。引用文件按其所在文件夹解析，不能只读取 SKILL.md 后忽略当前步骤必需的引用。同一轮尽可能固定到已确认的同一 ref，不把猜测的版本写成已验证。
+| 技能 | 何时使用 | 依赖范围 |
+| --- | --- | --- |
 
-ChatGPT 项目上传的 `mobile/mobile-skills-bundle.md` 包含本索引及全部 Skill 正文和 Markdown 引用；能读取该文件时可直接按来源路径定位，不需要访问本地 Windows 路径。脚本文件仅通过仓库链接提供，执行仍需对应主机、工具与授权。全部技能的调用示例和运行条件见根目录 [README.md](README.md)。
+| [android-app-engineering](skills/android-app-engineering/SKILL.md) | 实现或修改 Kotlin / Compose 安卓应用。 | Android SDK/build toolchain when building |
+
+| [ledger-data-sync](skills/ledger-data-sync/SKILL.md) | 设计账本数据、报表、迁移、导入导出和多设备同步。 | text reasoning; project toolchain when implementing |
+
+| [transaction-screenshot-ocr](skills/transaction-screenshot-ocr/SKILL.md) | 设计交易截图 OCR、字段抽取、置信度和人工确认流程。 | image/OCR tools when implementing |
+
+| [test-debug-review](skills/test-debug-review/SKILL.md) | 复现与定位故障，审查代码，用实际测试证据验证修复。 | code/repository access; project-specific test tools |
+
+## 学习与知识管理
+
+| 技能 | 何时使用 | 依赖范围 |
+| --- | --- | --- |
+
+| [ai-study-hero](skills/ai-study-hero/SKILL.md) | 为小学生设计自学计划、任务卡、知识库和闯关学习资料。 | Python; PyYAML; optional PDF renderer; authorized textbook sources |
+
+| [knowledge-maturity](skills/knowledge-maturity/SKILL.md) | 整理个人知识材料、审阅笔记、评估概念成熟度；升阶由人确认。 | Python, PyYAML; writable user-selected data directory |
+
+| [learn-scientifically](skills/learn-scientifically/SKILL.md) | 按目标和基础带学，收集真实作答，纠错、复习和续学。 | text interaction; optional real learning-card service |
+
+| [learn-video](skills/learn-video/SKILL.md) | 取得视频原文、字幕及必要画面后，研读或衔接学习。 | actual video/subtitle/browser tools; optional ASR only as allowed by the entry |
+
+| [learning-cards](skills/learning-cards/SKILL.md) | 在支持服务的聊天中呈现真实可提交题卡并核对作答。 | MCP Apps-compatible host and learning-card service; renderer/service not bundled |
+
+## 检索与证据研究
+
+| 技能 | 何时使用 | 依赖范围 |
+| --- | --- | --- |
+
+| [agent-reach](skills/agent-reach/SKILL.md) | 跨平台搜索、读帖、评论、字幕与渠道管理；优先已有公开工具。 | shell, network, Agent Reach CLI; browser actions also require its supported browser bridge |
+
+| [reach-research](skills/reach-research/SKILL.md) | 跨中国互联网平台检索、比较证据，给出可核验的原始链接。 | reach MCP; optional authorized browser; installation-specific wrappers are not bundled |
+
+| [geo-sleuth](skills/geo-sleuth/SKILL.md) | 用图像、地图与可验证线索推断照片地点或拍摄时间。 | uv/Python; map/search/browser tools; optional model dependencies |
+
+## 文档与办公
+
+| 技能 | 何时使用 | 依赖范围 |
+| --- | --- | --- |
+
+| [officecli](skills/officecli/SKILL.md) | 通过 officecli 创建、检查和修改 Word、Excel、PowerPoint 文件。 | officecli executable; optional specialized skills reported by the tool |
+
+## 图解与可视化
+
+| 技能 | 何时使用 | 依赖范围 |
+| --- | --- | --- |
+
+| [archify](skills/archify/SKILL.md) | 将系统、过程或说明制作成可浏览的独立 HTML 图解。 | Node.js; package dependencies; optional browser for visual verification |
+
+## 账号环境与运维
+
+| 技能 | 何时使用 | 依赖范围 |
+| --- | --- | --- |
+
+| [claude-guardian](skills/claude-guardian/SKILL.md) | 准备 Claude 账号与网络环境，检查出口、代理、防火墙及运行故障。 | Python; optional OS/network administration tools; target-service account |
+
+| [codex-remote-recovery](skills/codex-remote-recovery/SKILL.md) | 排查 Windows Codex 手机远程连接与代理相关故障。 | Windows, PowerShell, Python, compatible Codex CLI; target is Codex, caller can be another agent |
+
+## 电脑操作与任务编排
+
+| 技能 | 何时使用 | 依赖范围 |
+| --- | --- | --- |
+
+| [orca-cli](skills/orca-cli/SKILL.md) | 管理 Orca 工作树、终端、仓库上下文和内置浏览器。 | Orca application and orca CLI |
+
+| [orca-computer-use](skills/orca-computer-use/SKILL.md) | 通过 Orca 操作可见的桌面应用与外部浏览器。 | Orca computer API/CLI and visible desktop session |
+
+| [orca-linear](skills/orca-linear/SKILL.md) | 通过 Orca 读取、维护 Linear 工单及工作流状态。 | Orca CLI, authorized Linear connection |
+
+| [orchestration](skills/orchestration/SKILL.md) | 在 Orca 中派发、监督并收回独立工作代理的结果。 | Orca worker/dispatch capabilities; selected agent installed |
+
+## 常见任务如何组合
+
+- 想法尚未明确：grilling → requirement-to-plan；开发阶段按需补工程技能，再用 test-debug-review 验证。
+- 学习一个主题：learn-scientifically；材料来自视频时先用 learn-video，儿童自学资料制作可用 ai-study-hero。
+- 从平台获取原始内容：agent-reach；跨来源比较与证据研究：reach-research。两者是独立工具链，不能互相假定已安装。
+- 文字理解度和笔记审阅：knowledge-maturity；真实互动题卡：learning-cards，需现有服务，不用 Markdown 冒充已提交。
+- 原生宿主不支持题卡或 Orca 时，说明依赖缺口；不假定当前 AI 自带这些接口。
+
+路径相对于仓库根目录。远程读取、安装与上下文加载方法见 [AI-USAGE.md](AI-USAGE.md)；机器可读元数据见 [skills.json](skills.json)。

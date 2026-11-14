@@ -13,7 +13,7 @@
 
 ## GitHub 版本和更新
 
-仓库入口是 [SKILLS.md](../SKILLS.md)。每个 Skill 的完整正文和引用都在 `ai-skills/` 下。新增 Skill 后更新该索引，并运行 `python tools/build_mobile_bundle.py` 重新生成项目资料包；上传新包以替换项目中的旧版本。修改 GitHub 文件不会自动改动手机项目已经上传的副本。
+仓库入口是 [SKILLS.md](../SKILLS.md)。每个 Skill 的完整正文和引用都在 `skills/` 下。新增 Skill 后更新该索引，并运行 `python tools/build_mobile_bundle.py` 重新生成项目资料包；上传新包以替换项目中的旧版本。修改 GitHub 文件不会自动改动手机项目已经上传的副本。
 
 读取仓库时使用 GitHub 文件工具的仓库名、path 和已确认 ref；代码搜索尚未索引时也可按路径获取。先读索引和命中的 Skill，再按需读引用，避免每轮加载所有文件。要核对当前使用版本，可要求助手说明实际读取的来源和版本；未取得提交号时不要补造。
 
@@ -31,7 +31,7 @@ Skill 负责教学，真实按钮依赖可运行的 MCP Apps 题卡服务及宿�
 
 ## 保存进度
 
-默认只在聊天中保留本轮情况。需要跨会话续学时，可以要求生成学习记录，再存入自己指定的项目位置。新会话要读取该记录；仅保存到文件不代表已经同步或被自动加载。学习记录模板见 [learning-record.md](../ai-skills/06-learning/learn-scientifically/assets/learning-record.md)。
+默认只在聊天中保留本轮情况。需要跨会话续学时，可以要求生成学习记录，再存入自己指定的项目位置。新会话要读取该记录；仅保存到文件不代表已经同步或被自动加载。学习记录模板见 [learning-record.md](../skills/learn-scientifically/assets/learning-record.md)。
 
 ## 手机验收
 
