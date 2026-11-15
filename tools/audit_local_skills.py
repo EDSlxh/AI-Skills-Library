@@ -13,7 +13,13 @@ def audit(layout_path):
     manifest=json.loads((ROOT/'skills.json').read_text(encoding='utf-8'))
     expected={e['name'] for e in manifest['skills']}
     canonical=(ROOT/'skills').resolve()
-    errors=[]; aliases=[]; physical=defaultdict(set)
+    errors=[]; warnings=[]; aliases=[]; physical=defaultdict(set)
+    out_of_library=[]
+    # The master is the comparison baseline even if a recorded alias is missing.
+    for name in sorted(expected):
+        entry=canonical/name/'SKILL.md'
+        if entry.is_file():physical[name].add(str(entry.resolve()))
+        else:errors.append(f'Missing master entry: {entry}')
     for forbidden in layout.get('duplicate_discovery_roots',[]):
         p=Path(forbidden)
         if p.exists() and any(p.glob('*/SKILL.md')):
@@ -36,15 +42,24 @@ def audit(layout_path):
     for entry in legacy.glob('*/SKILL.md'):
         if entry.parent.name=='.system':continue
         text=entry.read_text(encoding='utf-8-sig');match=re.search(r'^name:\s*([a-z0-9-]+)\s*$',text,re.M)
-        if match:physical[match.group(1)].add(str(entry.resolve()))
-        errors.append(f'Legacy Codex personal entry should not duplicate the shared root: {entry}')
+        if not match:
+            errors.append(f'Unreadable name: {entry}')
+            continue
+        name=match.group(1)
+        physical[name].add(str(entry.resolve()))
+        if name not in expected:
+            out_of_library.append({'name':name,'path':str(entry)})
+            warnings.append(f'Additional personal skill outside the managed library (not a duplicate): {name}: {entry}')
+        elif entry.resolve()==(canonical/name/'SKILL.md').resolve():
+            warnings.append(f'Redundant legacy discovery link to the same real entry: {entry}')
     real_main_entries=list(canonical.rglob('SKILL.md'))
     if len(real_main_entries)!=len(expected):errors.append('Unexpected nested or missing SKILL.md in master')
     duplicates={k:sorted(v) for k,v in physical.items() if len(v)>1}
     if duplicates:errors.append('Multiple physical entries exist for the same personal skill')
-    report={'master':str(ROOT),'personal_skills':len(expected),'active_alias_roots':len(aliases),
+    report={'master':str(ROOT),'library_skills':len(expected),'personal_skills':len(physical),'active_alias_roots':len(aliases),
         'unique_physical_entries':len({v for values in physical.values() for v in values}),
-        'duplicate_real_copies':duplicates,'aliases':aliases,'errors':errors,
+        'duplicate_real_copies':duplicates,'out_of_library_skills':out_of_library,
+        'aliases':aliases,'warnings':warnings,'errors':errors,
         'scope':'registered personal installation roots; system/plugin skills and archival ZIPs excluded'}
     print(json.dumps(report,ensure_ascii=False,indent=2))
     return 1 if errors else 0

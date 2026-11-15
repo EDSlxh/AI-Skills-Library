@@ -12,3 +12,5 @@ This is a platform-neutral Agent Skills collection. Start with AI-USAGE.md and s
 - Existing phone personalization, project settings, learning examples, materials and backup artifacts are distinct from runnable skill packages. Keep them unless the user requests removal.
 
 Personal installations may link to this Git working copy. Preserve junctions/symlinks and inspect `.local/agent-links.json` when present. Use tools/audit_local_skills.py to verify one real entry per name; do not create extra physical skill copies or commit machine-specific local metadata.
+
+Duplicate classification must use declared names and resolved physical entries. A distinct skill outside the catalog is an unmanaged addition, not a duplicate or a deletion candidate. Overlapping target services do not establish duplication: `linear` (Linear MCP) and `orca-linear` (Orca CLI) are separate skills. Preserve the user's explicit keep decision. Multiple links to one real entry are not multiple physical copies; diagnose any client discovery warning separately.
