@@ -1,11 +1,11 @@
 {
   "repository": "EDSlxh/AI-Skills-Library",
-  "source_digest": "cc92361b42dba4f84eecea70ce08daaa8dff376952965909a1fdf7ac4e6b24ce",
-  "bundle_sha256": "1cd14ffa2bcb8791087f55fec246b314726f815f5c39d0bf3ae2d41aa8fa0115",
+  "source_digest": "89fcec652e0f8dc032ce306c714cbcf1f14adcee489367405835b2d3a036d444",
+  "bundle_sha256": "20d6290c93faca9148cf5659e20a8b87bef0fa2fd9d7e4eb902298b87be4391a",
   "sources": [
     {
       "path": "SKILLS.md",
-      "sha256": "9c4543b57743a2b7c06f5ca439b93692a79a142990535363dc50fce161f50647"
+      "sha256": "11ea5c9112ad43521ad3024b2ec8ef6adc69e1bb5a17a1ed7140f06e7e3f5795"
     },
     {
       "path": "skills/agent-reach/references/capabilities.md",
@@ -66,6 +66,10 @@
     {
       "path": "skills/android-app-engineering/SKILL.md",
       "sha256": "f6ea65bee35c5145eb8cc8c3514be2780a23362008a68904e21dfe67f6540c81"
+    },
+    {
+      "path": "skills/anki-card-generator/SKILL.md",
+      "sha256": "249e9a2e8f12ec1582921d9242376f28c57520eb3e6afa27952c1d9e0838061d"
     },
     {
       "path": "skills/archify/references/architecture-layout-repair.md",
@@ -466,6 +470,50 @@
     {
       "path": "skills/orchestration/SKILL.md",
       "sha256": "4b3e686cb2b106c2db8ecab53d4b000b4356cca63d4a7f7e3cf6db8798c38fed"
+    },
+    {
+      "path": "skills/pandoc-pdf-generation/references/bibliography-citations.md",
+      "sha256": "46fc6b13694619ccf43b82fb64a6d82e3741d7fb985018603ee99cd6cfcf3190"
+    },
+    {
+      "path": "skills/pandoc-pdf-generation/references/core-principles.md",
+      "sha256": "3583839dd0f70879c63501074fc20a7d4bbbee25558de046bf741b4d4a3a8aea"
+    },
+    {
+      "path": "skills/pandoc-pdf-generation/references/document-patterns.md",
+      "sha256": "6bfe0347450fc912850728820c8905dc88a0a57b78243ce4b2a8114cb8fea650"
+    },
+    {
+      "path": "skills/pandoc-pdf-generation/references/evolution-log.md",
+      "sha256": "4a865878655dfafc636da83a1f852faf836e85ad559722aa96c2db72623153b4"
+    },
+    {
+      "path": "skills/pandoc-pdf-generation/references/latex-parameters.md",
+      "sha256": "8f82ecd66e724bc033f393df81e3861d4c2f4a990b5b1aba328fed532f9fb485"
+    },
+    {
+      "path": "skills/pandoc-pdf-generation/references/markdown-for-pdf.md",
+      "sha256": "bb57e505bfa0083d3715cfb904470826b25678e8922161862fa0205548d79809"
+    },
+    {
+      "path": "skills/pandoc-pdf-generation/references/troubleshooting-pandoc.md",
+      "sha256": "4bf045ddb7743faef4e450e73388d0b06d45919927c70cc105df6c91e36a979d"
+    },
+    {
+      "path": "skills/pandoc-pdf-generation/references/yaml-structure.md",
+      "sha256": "3cd52d958d47da238b93d95f6c516c351530f06f1e572d5f4abef3aeb21744cd"
+    },
+    {
+      "path": "skills/pandoc-pdf-generation/SKILL.md",
+      "sha256": "345a314b155d52781269354e00844bce09b621b1d928f6a8133275f37fccf076"
+    },
+    {
+      "path": "skills/pdf-process-mineru/SKILL.md",
+      "sha256": "8fda38c2d49cd812951c582cbc267e3a647a170100b4eac7d667f1427c3f31dd"
+    },
+    {
+      "path": "skills/pdf-process-mineru/SKILL_zh.md",
+      "sha256": "36291403fc790c4a3d2be7a3133306c5248b5866e1da03bd6b8c7ff87e7cb631"
     },
     {
       "path": "skills/reach-research/SKILL.md",

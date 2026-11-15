@@ -66,6 +66,10 @@
     "android-app-engineering": {
       "SKILL.md": "01bdd12dab21d42bc3f8685ae67be675d00ad3caeff4b2cc7b4ec63ee8c41ac1"
     },
+    "anki-card-generator": {
+      "metadata.json": "a70354b5d85a2fcb13c25e8ffa7cd8c8a3ef6f7ff284f01bfc136cc1c6d88bbc",
+      "SKILL.md": "249e9a2e8f12ec1582921d9242376f28c57520eb3e6afa27952c1d9e0838061d"
+    },
     "archify": {
       "assets/JetBrainsMono-OFL.txt": "c1ab7c666206842a02b35b30770dac0d7a10156ed401c9defc3f02a754d89e90",
       "assets/template.html": "4fe243de7448f83d2123e987db5ec2539b662480a6e3ce3c90deb9e0c9ad11ef",
@@ -555,6 +559,28 @@
     },
     "orchestration": {
       "SKILL.md": "4b3e686cb2b106c2db8ecab53d4b000b4356cca63d4a7f7e3cf6db8798c38fed"
+    },
+    "pandoc-pdf-generation": {
+      "assets/build-pdf-example.sh": "421543c33f80ca82b956ab9bf4138b3cc3129ec0cb30f0442c7305af3a574beb",
+      "assets/build-pdf.sh": "0b031d6e01be71b0e39318911e4d3987cc9d421d21d6ba2d01d44163a5967c96",
+      "assets/hide-details-for-pdf.lua": "4a79c301a791e54ab90edaefcaeeff867a5700ede66e1976b5d62f576681e634",
+      "assets/table-spacing-template.tex": "a19470642e3a89f2efbf80f85d9d9e982029f8990bab86aa47fc0ea72e56726b",
+      "references/bibliography-citations.md": "46fc6b13694619ccf43b82fb64a6d82e3741d7fb985018603ee99cd6cfcf3190",
+      "references/core-principles.md": "3583839dd0f70879c63501074fc20a7d4bbbee25558de046bf741b4d4a3a8aea",
+      "references/document-patterns.md": "f05700d3cec6cc0828b33cccdc7cac620c81bd5333ef16bad05e52d40ca7e3e2",
+      "references/evolution-log.md": "4a865878655dfafc636da83a1f852faf836e85ad559722aa96c2db72623153b4",
+      "references/latex-parameters.md": "8f82ecd66e724bc033f393df81e3861d4c2f4a990b5b1aba328fed532f9fb485",
+      "references/markdown-for-pdf.md": "bb57e505bfa0083d3715cfb904470826b25678e8922161862fa0205548d79809",
+      "references/troubleshooting-pandoc.md": "4bf045ddb7743faef4e450e73388d0b06d45919927c70cc105df6c91e36a979d",
+      "references/yaml-structure.md": "3cd52d958d47da238b93d95f6c516c351530f06f1e572d5f4abef3aeb21744cd",
+      "SKILL.md": "345a314b155d52781269354e00844bce09b621b1d928f6a8133275f37fccf076"
+    },
+    "pdf-process-mineru": {
+      "_meta.json": "490c6a63fa9bf9c1c6d0e960f96543a60baa8c1a387fbfe3d548e0c96404b7df",
+      "install.sh": "e3a20b6104f9a2dd333ebc53a22cb449de9d4336a3d71099bcd9916731fb6535",
+      "script/pdf_parser.py": "46eeb8c4b1f52fc065467b6cfbb65e910479f49ed7e1cd76aa8b1f0ec53b3452",
+      "SKILL.md": "8fda38c2d49cd812951c582cbc267e3a647a170100b4eac7d667f1427c3f31dd",
+      "SKILL_zh.md": "36291403fc790c4a3d2be7a3133306c5248b5866e1da03bd6b8c7ff87e7cb631"
     },
     "reach-research": {
       "SKILL.md": "9a8ff6c80b6a8d7a610be2c8c1a34560644d082717b52e465978ec1d49663119"

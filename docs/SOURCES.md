@@ -39,3 +39,9 @@ reach-research 的个人浏览器名与固定本机路径已改为明确的当�
 ## 本地包缺少的上游附件
 
 ai-study-hero 本地独立包未包含上游 SPEC.md、docs/target-audience.md 与四张家长指南示意插图。已将无效链接改为明确的缺失说明，保留图注；没有生成或冒充这些附件。claude-guardian 的历史资料 S04 内 LICENSE/CONTRIBUTING 相对链接已指回该资料注明的上游仓库，并更新随包来源记录。Archify 文中的 /abs/path/ 是交付链接语法示例，不是本库附件。
+
+## 本次保留的 Qoder CN 独有技能
+
+- **anki-card-generator**：[来源](https://github.com/majiayu000/claude-skill-registry-data/tree/main/data/anki-card-generator-niracler-skill)；保留本地 metadata.json 来源；本地包未附许可证。text reasoning; optional Anki/simple-anki-sync import workflow。
+- **pandoc-pdf-generation**：[来源](https://github.com/terrylica/cc-skills/tree/main/plugins/doc-tools/skills/pandoc-pdf-generation)；保留本地技能及资源；本地包未附独立许可证。Bash, Pandoc, XeLaTeX and needed fonts; bundled shell/LaTeX/Lua assets。
+- **pdf-process-mineru**：[来源](https://github.com/openclaw/skills/commit/4144bd1feecc70741c9e1c619240ba52b7a67777)；保留 _meta.json 中的作者与版本来源；本地包未附独立许可证。Python and installed MinerU/runtime/models; local script/pdf_parser.py。

@@ -85,6 +85,21 @@
       "validation": "format-checked; cross-host behavior not tested"
     },
     {
+      "name": "anki-card-generator",
+      "category": "learning",
+      "category_label": "学习与知识管理",
+      "summary": "生成适合主动回忆的 Anki 闪卡，输出 simple-anki-sync 兼容格式。",
+      "requires": "text reasoning; optional Anki/simple-anki-sync import workflow",
+      "portability": "methodology",
+      "source_url": "https://github.com/majiayu000/claude-skill-registry-data/tree/main/data/anki-card-generator-niracler-skill",
+      "license_note": "保留本地 metadata.json 来源；本地包未附许可证",
+      "path": "skills/anki-card-generator",
+      "entrypoint": "skills/anki-card-generator/SKILL.md",
+      "merge": "local-added-qoder-cn",
+      "validation": "format checked; runtime dependencies not exercised",
+      "description": "生成 Anki 闪卡，输出 simple-anki-sync 兼容格式。当用户说「生成 Anki 卡片」「做卡片」「帮我记忆」「做闪卡」「学习卡片」「背诵卡」「记忆这个」时触发。"
+    },
+    {
       "name": "archify",
       "path": "skills/archify",
       "entrypoint": "skills/archify/SKILL.md",
@@ -309,6 +324,36 @@
       "source_url": "https://orca.dev/docs",
       "license_note": "本地入口未声明",
       "validation": "format-checked; cross-host behavior not tested"
+    },
+    {
+      "name": "pandoc-pdf-generation",
+      "category": "office",
+      "category_label": "文档与办公",
+      "summary": "通过 Pandoc、XeLaTeX 从 Markdown 制作带排版、目录与参考文献的 PDF。",
+      "requires": "Bash, Pandoc, XeLaTeX and needed fonts; bundled shell/LaTeX/Lua assets",
+      "portability": "scripts-dependent",
+      "source_url": "https://github.com/terrylica/cc-skills/tree/main/plugins/doc-tools/skills/pandoc-pdf-generation",
+      "license_note": "保留本地技能及资源；本地包未附独立许可证",
+      "path": "skills/pandoc-pdf-generation",
+      "entrypoint": "skills/pandoc-pdf-generation/SKILL.md",
+      "merge": "local-added-qoder-cn",
+      "validation": "format checked; runtime dependencies not exercised",
+      "description": "PDF generation from markdown via Pandoc/XeLaTeX. TRIGGERS - markdown for PDF, print document, pandoc"
+    },
+    {
+      "name": "pdf-process-mineru",
+      "category": "office",
+      "category_label": "文档与办公",
+      "summary": "使用本地 MinerU 将 PDF 解析为 Markdown、JSON 与图像等结构化结果。",
+      "requires": "Python and installed MinerU/runtime/models; local script/pdf_parser.py",
+      "portability": "scripts-dependent",
+      "source_url": "https://github.com/openclaw/skills/commit/4144bd1feecc70741c9e1c619240ba52b7a67777",
+      "license_note": "保留 _meta.json 中的作者与版本来源；本地包未附独立许可证",
+      "path": "skills/pdf-process-mineru",
+      "entrypoint": "skills/pdf-process-mineru/SKILL.md",
+      "merge": "local-added-qoder-cn",
+      "validation": "format checked; runtime dependencies not exercised",
+      "description": "PDF document parsing tool based on local MinerU, supports converting PDF to Markdown, JSON, and other machine-readable formats."
     },
     {
       "name": "reach-research",

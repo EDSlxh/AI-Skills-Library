@@ -1,6 +1,6 @@
 # 技能分类与选择索引
 
-本库共有 **22 项技能、8 个分类**。按当前目标选一项，再读取完整入口及本轮必需资源。先确认依赖可用；索引不会增加工具、账号或发布权限。
+本库共有 **25 项技能、8 个分类**。按当前目标选一项，再读取完整入口及本轮必需资源。先确认依赖可用；索引不会增加工具、账号或发布权限。
 
 ## 需求与规划
 
@@ -20,9 +20,9 @@
 
 | [ledger-data-sync](skills/ledger-data-sync/SKILL.md) | 设计账本数据、报表、迁移、导入导出和多设备同步。 | text reasoning; project toolchain when implementing |
 
-| [transaction-screenshot-ocr](skills/transaction-screenshot-ocr/SKILL.md) | 设计交易截图 OCR、字段抽取、置信度和人工确认流程。 | image/OCR tools when implementing |
-
 | [test-debug-review](skills/test-debug-review/SKILL.md) | 复现与定位故障，审查代码，用实际测试证据验证修复。 | code/repository access; project-specific test tools |
+
+| [transaction-screenshot-ocr](skills/transaction-screenshot-ocr/SKILL.md) | 设计交易截图 OCR、字段抽取、置信度和人工确认流程。 | image/OCR tools when implementing |
 
 ## 学习与知识管理
 
@@ -30,6 +30,8 @@
 | --- | --- | --- |
 
 | [ai-study-hero](skills/ai-study-hero/SKILL.md) | 为小学生设计自学计划、任务卡、知识库和闯关学习资料。 | Python; PyYAML; optional PDF renderer; authorized textbook sources |
+
+| [anki-card-generator](skills/anki-card-generator/SKILL.md) | 生成适合主动回忆的 Anki 闪卡，输出 simple-anki-sync 兼容格式。 | text reasoning; optional Anki/simple-anki-sync import workflow |
 
 | [knowledge-maturity](skills/knowledge-maturity/SKILL.md) | 整理个人知识材料、审阅笔记、评估概念成熟度；升阶由人确认。 | Python, PyYAML; writable user-selected data directory |
 
@@ -46,9 +48,9 @@
 
 | [agent-reach](skills/agent-reach/SKILL.md) | 跨平台搜索、读帖、评论、字幕与渠道管理；优先已有公开工具。 | shell, network, Agent Reach CLI; browser actions also require its supported browser bridge |
 
-| [reach-research](skills/reach-research/SKILL.md) | 跨中国互联网平台检索、比较证据，给出可核验的原始链接。 | reach MCP; optional authorized browser; installation-specific wrappers are not bundled |
-
 | [geo-sleuth](skills/geo-sleuth/SKILL.md) | 用图像、地图与可验证线索推断照片地点或拍摄时间。 | uv/Python; map/search/browser tools; optional model dependencies |
+
+| [reach-research](skills/reach-research/SKILL.md) | 跨中国互联网平台检索、比较证据，给出可核验的原始链接。 | reach MCP; optional authorized browser; installation-specific wrappers are not bundled |
 
 ## 文档与办公
 
@@ -56,6 +58,10 @@
 | --- | --- | --- |
 
 | [officecli](skills/officecli/SKILL.md) | 通过 officecli 创建、检查和修改 Word、Excel、PowerPoint 文件。 | officecli executable; optional specialized skills reported by the tool |
+
+| [pandoc-pdf-generation](skills/pandoc-pdf-generation/SKILL.md) | 通过 Pandoc、XeLaTeX 从 Markdown 制作带排版、目录与参考文献的 PDF。 | Bash, Pandoc, XeLaTeX and needed fonts; bundled shell/LaTeX/Lua assets |
+
+| [pdf-process-mineru](skills/pdf-process-mineru/SKILL.md) | 使用本地 MinerU 将 PDF 解析为 Markdown、JSON 与图像等结构化结果。 | Python and installed MinerU/runtime/models; local script/pdf_parser.py |
 
 ## 图解与可视化
 
@@ -88,10 +94,10 @@
 
 ## 常见任务如何组合
 
-- 想法尚未明确：grilling → requirement-to-plan；开发阶段按需补工程技能，再用 test-debug-review 验证。
-- 学习一个主题：learn-scientifically；材料来自视频时先用 learn-video，儿童自学资料制作可用 ai-study-hero。
-- 从平台获取原始内容：agent-reach；跨来源比较与证据研究：reach-research。两者是独立工具链，不能互相假定已安装。
-- 文字理解度和笔记审阅：knowledge-maturity；真实互动题卡：learning-cards，需现有服务，不用 Markdown 冒充已提交。
-- 原生宿主不支持题卡或 Orca 时，说明依赖缺口；不假定当前 AI 自带这些接口。
+- 想法尚未明确：grilling → requirement-to-plan；工程操作后用 test-debug-review 验证。
+- 学习主题：learn-scientifically；视频材料先用 learn-video；制作儿童自学资料用 ai-study-hero。
+- 原始平台内容获取用 agent-reach；跨来源证据研究用 reach-research，两者依赖不同工具链。
+- 笔记与理解层级用 knowledge-maturity；生成 Anki 闪卡用 anki-card-generator；真实聊天题卡用 learning-cards，需已有服务。
+- Markdown 排版导出 PDF 用 pandoc-pdf-generation；从已有 PDF 提取结构用 pdf-process-mineru。
 
-路径相对于仓库根目录。远程读取、安装与上下文加载方法见 [AI-USAGE.md](AI-USAGE.md)；机器可读元数据见 [skills.json](skills.json)。
+远程加载方法见 [AI-USAGE.md](AI-USAGE.md)。本机共享链接与 GitHub 同步见 [LOCAL-SETUP.md](LOCAL-SETUP.md)。机器清单为 [skills.json](skills.json)。

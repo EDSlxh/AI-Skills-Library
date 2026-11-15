@@ -67,3 +67,7 @@ GitHub 工具可按 repository_full_name=`EDSlxh/AI-Skills-Library`、path=`skil
 说明实际使用的技能、取得的内容/产物、验证方法和限制。区分格式通过、工具连通、业务动作成功与跨 AI 宿主验证；其中任一项通过不代表其余通过。维护者规则见 AGENTS.md；来源与许可见 docs/SOURCES.md。
 
 English: discover from skills.json, select by the user's current task, read the full selected SKILL.md, load only needed resources, check actual dependencies and permissions, execute supported actions, and report observed outcomes. This repository neither installs missing services nor grants additional authority.
+
+## 本地主库维护
+
+本机 Agent 的共享入口、去重审计与 GitHub 同步见 [LOCAL-SETUP.md](LOCAL-SETUP.md)。新增或修改技能后，在唯一主库编辑，更新索引和内容锁，按需重建资料包。

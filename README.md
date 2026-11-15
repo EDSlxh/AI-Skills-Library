@@ -2,15 +2,15 @@
 
 个人维护的通用 Agent Skills 技能库，收集可复用的工作方法、脚本与参考资料。技能入口采用 [Agent Skills 开放规范](https://agentskills.io/specification)，不要求由某一个 AI 平台来调用。具体业务工具、操作系统和服务依赖按技能单独说明。
 
-当前收录 **22 项技能，分为 8 类**。
+当前收录 **25 项技能，分为 8 类**。
 
 | 分类 | 数量 | 内容 |
 | --- | ---: | --- |
 | 需求与规划 | 2 | 想法压力测试、需求到计划 |
 | 开发与质量 | 4 | Android、账本同步、截图 OCR、测试调试 |
-| 学习与知识管理 | 5 | 自学资料、概念成熟度、科学带学、视频学习、题卡 |
+| 学习与知识管理 | 6 | 自学资料、概念成熟度、科学带学、视频学习、题卡 |
 | 检索与证据研究 | 3 | Agent Reach、多平台研究、照片定位 |
-| 文档与办公 | 1 | officecli |
+| 文档与办公 | 3 | officecli、Pandoc PDF、MinerU 解析 |
 | 图解与可视化 | 1 | Archify |
 | 账号环境与运维 | 2 | Claude 环境、Codex 远程连接 |
 | 电脑操作与任务编排 | 4 | Orca CLI、桌面操作、Linear、工作代理 |
@@ -22,6 +22,8 @@
 - **程序读取**：[skills.json](skills.json) 提供名称、用途、分类、入口、依赖、来源与合并状态。
 - **维护仓库**：[AGENTS.md](AGENTS.md) 和 [CONTRIBUTING.md](CONTRIBUTING.md)。
 - **来源与兼容性**：[docs/SOURCES.md](docs/SOURCES.md)；本次合并见 [docs/SYNC-2026-11-15.md](docs/SYNC-2026-11-15.md)。
+
+本机统一主库、Agent 链接与后续同步见 [LOCAL-SETUP.md](LOCAL-SETUP.md)。
 
 ## 怎么使用
 

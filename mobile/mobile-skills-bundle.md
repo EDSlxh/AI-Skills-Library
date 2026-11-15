@@ -2,7 +2,7 @@
 
 仓库：https://github.com/EDSlxh/AI-Skills-Library
 
-源文件集合 SHA256：`cc92361b42dba4f84eecea70ce08daaa8dff376952965909a1fdf7ac4e6b24ce`
+源文件集合 SHA256：`89fcec652e0f8dc032ce306c714cbcf1f14adcee489367405835b2d3a036d444`
 
 这是上传到 ChatGPT 项目 Sources 的完整流程资料。先依据下方 SKILLS.md 选择 Skill，再按来源路径查找正文和必要引用。文件已嵌入本包时不必再次联网；包内引用链接已改为对应来源段落；代码中的相对路径仍按来源文件位置解析。这个摘要用于比较包版本，不是 Git 提交号。
 
@@ -14,7 +14,7 @@
 
 # 技能分类与选择索引
 
-本库共有 **22 项技能、8 个分类**。按当前目标选一项，再读取完整入口及本轮必需资源。先确认依赖可用；索引不会增加工具、账号或发布权限。
+本库共有 **25 项技能、8 个分类**。按当前目标选一项，再读取完整入口及本轮必需资源。先确认依赖可用；索引不会增加工具、账号或发布权限。
 
 ## 需求与规划
 
@@ -34,9 +34,9 @@
 
 | [ledger-data-sync](#source-3a2d95c2a62deaaf) | 设计账本数据、报表、迁移、导入导出和多设备同步。 | text reasoning; project toolchain when implementing |
 
-| [transaction-screenshot-ocr](#source-736bc9cbd675a333) | 设计交易截图 OCR、字段抽取、置信度和人工确认流程。 | image/OCR tools when implementing |
-
 | [test-debug-review](#source-497865574e59ef38) | 复现与定位故障，审查代码，用实际测试证据验证修复。 | code/repository access; project-specific test tools |
+
+| [transaction-screenshot-ocr](#source-736bc9cbd675a333) | 设计交易截图 OCR、字段抽取、置信度和人工确认流程。 | image/OCR tools when implementing |
 
 ## 学习与知识管理
 
@@ -44,6 +44,8 @@
 | --- | --- | --- |
 
 | [ai-study-hero](#source-4cc5de8cfb4410d1) | 为小学生设计自学计划、任务卡、知识库和闯关学习资料。 | Python; PyYAML; optional PDF renderer; authorized textbook sources |
+
+| [anki-card-generator](#source-cbd3ba80e998dc78) | 生成适合主动回忆的 Anki 闪卡，输出 simple-anki-sync 兼容格式。 | text reasoning; optional Anki/simple-anki-sync import workflow |
 
 | [knowledge-maturity](#source-5485d04cb420649f) | 整理个人知识材料、审阅笔记、评估概念成熟度；升阶由人确认。 | Python, PyYAML; writable user-selected data directory |
 
@@ -60,9 +62,9 @@
 
 | [agent-reach](#source-f9b0cc76c1f49958) | 跨平台搜索、读帖、评论、字幕与渠道管理；优先已有公开工具。 | shell, network, Agent Reach CLI; browser actions also require its supported browser bridge |
 
-| [reach-research](#source-ffef6d6e8409f11b) | 跨中国互联网平台检索、比较证据，给出可核验的原始链接。 | reach MCP; optional authorized browser; installation-specific wrappers are not bundled |
-
 | [geo-sleuth](#source-e2a1c9943d76436c) | 用图像、地图与可验证线索推断照片地点或拍摄时间。 | uv/Python; map/search/browser tools; optional model dependencies |
+
+| [reach-research](#source-ffef6d6e8409f11b) | 跨中国互联网平台检索、比较证据，给出可核验的原始链接。 | reach MCP; optional authorized browser; installation-specific wrappers are not bundled |
 
 ## 文档与办公
 
@@ -70,6 +72,10 @@
 | --- | --- | --- |
 
 | [officecli](#source-932edf54d9d371b5) | 通过 officecli 创建、检查和修改 Word、Excel、PowerPoint 文件。 | officecli executable; optional specialized skills reported by the tool |
+
+| [pandoc-pdf-generation](#source-c0c1ac79028ee4f7) | 通过 Pandoc、XeLaTeX 从 Markdown 制作带排版、目录与参考文献的 PDF。 | Bash, Pandoc, XeLaTeX and needed fonts; bundled shell/LaTeX/Lua assets |
+
+| [pdf-process-mineru](#source-493fc31a7cdee6db) | 使用本地 MinerU 将 PDF 解析为 Markdown、JSON 与图像等结构化结果。 | Python and installed MinerU/runtime/models; local script/pdf_parser.py |
 
 ## 图解与可视化
 
@@ -102,13 +108,13 @@
 
 ## 常见任务如何组合
 
-- 想法尚未明确：grilling → requirement-to-plan；开发阶段按需补工程技能，再用 test-debug-review 验证。
-- 学习一个主题：learn-scientifically；材料来自视频时先用 learn-video，儿童自学资料制作可用 ai-study-hero。
-- 从平台获取原始内容：agent-reach；跨来源比较与证据研究：reach-research。两者是独立工具链，不能互相假定已安装。
-- 文字理解度和笔记审阅：knowledge-maturity；真实互动题卡：learning-cards，需现有服务，不用 Markdown 冒充已提交。
-- 原生宿主不支持题卡或 Orca 时，说明依赖缺口；不假定当前 AI 自带这些接口。
+- 想法尚未明确：grilling → requirement-to-plan；工程操作后用 test-debug-review 验证。
+- 学习主题：learn-scientifically；视频材料先用 learn-video；制作儿童自学资料用 ai-study-hero。
+- 原始平台内容获取用 agent-reach；跨来源证据研究用 reach-research，两者依赖不同工具链。
+- 笔记与理解层级用 knowledge-maturity；生成 Anki 闪卡用 anki-card-generator；真实聊天题卡用 learning-cards，需已有服务。
+- Markdown 排版导出 PDF 用 pandoc-pdf-generation；从已有 PDF 提取结构用 pdf-process-mineru。
 
-路径相对于仓库根目录。远程读取、安装与上下文加载方法见 [AI-USAGE.md](https://github.com/EDSlxh/AI-Skills-Library/blob/main/AI-USAGE.md)；机器可读元数据见 [skills.json](https://github.com/EDSlxh/AI-Skills-Library/blob/main/skills.json)。
+远程加载方法见 [AI-USAGE.md](https://github.com/EDSlxh/AI-Skills-Library/blob/main/AI-USAGE.md)。本机共享链接与 GitHub 同步见 [LOCAL-SETUP.md](https://github.com/EDSlxh/AI-Skills-Library/blob/main/LOCAL-SETUP.md)。机器清单为 [skills.json](https://github.com/EDSlxh/AI-Skills-Library/blob/main/skills.json)。
 
 
 ---
@@ -3596,6 +3602,195 @@ description: Implement maintainable Kotlin Android apps using Compose, ViewModel
 6. 变更需附构建、lint、单元测试或无法执行的说明。
 
 参考：https://github.com/new-silvermoon/awesome-android-agent-skills ；https://github.com/krutikJain/android-agent-skills 。
+
+
+---
+
+<a id="source-cbd3ba80e998dc78"></a>
+
+## 来源文件：skills/anki-card-generator/SKILL.md
+
+---
+name: anki-card-generator
+description: 生成 Anki 闪卡，输出 simple-anki-sync 兼容格式。当用户说「生成 Anki 卡片」「做卡片」「帮我记忆」「做闪卡」「学习卡片」「背诵卡」「记忆这个」时触发。
+---
+
+# Anki Card Generator
+
+Generate high-quality Anki cards based on LessWrong best practices and simple-anki-sync format.
+
+## Pre-Generation Clarification
+
+Before generating cards, clarify with user if unclear:
+
+1. **Scope**: "Which aspects to focus on?" (for broad topics)
+2. **Depth**: "Basic concepts only, or detailed Level 2/3 cards?"
+3. **Quantity**: "How many cards? (Recommend 5-10 for core concepts)"
+4. **Context**: "Any specific exam or application scenario?"
+
+Proceed only after understanding requirements.
+
+## Output Format
+
+Use simple-anki-sync format:
+
+```markdown
+#anki/[domain]/[topic]
+
+| [Question] |
+| ---------- |
+| [Core answer]<br><br><small>💡 [Supplementary info]</small> |
+```
+
+### Format Options
+
+**Option A (Recommended)**: HTML tags
+
+```markdown
+| 唐朝建立时间 |
+| ---------- |
+| 618年，李渊建立<br><br><small>💡 隋末农民起义后起兵</small> |
+```
+
+**Option B**: Separator
+
+```markdown
+| 唐朝建立时间 |
+| ---------- |
+| 618年，李渊建立 ——— 💡 隋末农民起义后起兵 |
+```
+
+**Option C**: Parentheses
+
+```markdown
+| 唐朝建立时间 |
+| ---------- |
+| 618年，李渊建立（趣闻：其子李世民功劳最大） |
+```
+
+## Atomization Rules
+
+### Word Limits
+
+- **English**: Max 9 words, absolute limit 18 words
+- **Chinese**: Recommended 15-20 characters, absolute limit 30-35 characters
+- **Max items**: 3 bullet points per card
+
+### Core Principle
+
+If a card can be split into two shorter cards, split it.
+
+## Question Design
+
+### Standardized Templates
+
+- **Time**: "X 时间" (not "X发生于何时？")
+- **Definition**: "X 定义" (not "什么是X？")
+- **Person**: "who X" (not "谁做了X？")
+- **Pros/Cons**: "X 利弊" (not "X的优势是什么？")
+
+### Key Rules
+
+- Match real-world recall scenarios
+- Use plain, unremarkable wording
+- Avoid words in question that appear in answer
+- Keep all critical info in answer, not question
+
+## Answer Construction
+
+### Core Answer
+
+- Strictly follow word limits
+- Answer should be meaningful without the question
+- All key information in answer
+
+### Supplementary Info (Optional)
+
+Format: `<br><br><small>💡 content</small>`
+
+**Emoji Guide**:
+
+- 💡 Fun fact / trivia
+- 📝 Note / explanation
+- 🔗 Related concept
+- ⚡ Tip / key point
+- 📊 Data / statistics
+- 📅 Date / timeline
+
+Keep supplementary info to 10-20 characters.
+
+### Handle System
+
+Use `>` to reference related cards:
+
+```markdown
+| 牛顿贡献 |
+| ------- |
+| >运动定律 >万有引力 >微积分发展 |
+```
+
+## Detail Levels
+
+- **Level 1**: Basic concept (core answer)
+- **Level 2**: Detailed info (supplementary section)
+- **Level 3**: Advanced details (create separate cards)
+
+## Tag Naming
+
+Use English tags: `#anki/[domain]/[topic]`
+
+Common domains: history, programming, language, science, mathematics, psychology, economics, philosophy, medicine, art
+
+## Quality Checklist
+
+### Per Card
+
+- [ ] Core answer within word limit?
+- [ ] Correct supplementary format?
+- [ ] Can it be further split?
+- [ ] Question matches real recall scenario?
+- [ ] No memory shortcuts?
+- [ ] All key info in answer?
+
+### Card Set
+
+- [ ] Appropriate cross-references?
+- [ ] Proper detail levels?
+- [ ] No redundancy?
+
+## Domain Examples
+
+上游指令提到 references/examples.md，但当前本地包未附该文件；以下保留原有示例分类说明。使用本入口已有例子，必要时按本轮目标补充示例：
+
+- History (ancient China)
+- Programming (Python)
+- Language learning (English)
+- Academic concepts (psychology)
+- Complex topics (quantum mechanics)
+- Error corrections
+- Advanced techniques (reversible cards, redundancy design)
+
+## Workflow
+
+1. **Receive input**: Knowledge points, wiki links, study materials
+2. **Clarify**: Ask questions if uncertain
+3. **Generate**: Follow atomization and best practices
+4. **Output**: simple-anki-sync markdown format
+
+**Core Philosophy**: Prioritize sustainability and real recall scenarios over comprehensive coverage. Focus on preventing cognitive and motivational barriers.
+
+## When NOT to Use
+
+❌ **不适合卡片化的内容：**
+
+- 需要视觉理解的（图表、流程图）
+- 超过 50 行的代码块
+- 高度情境依赖的知识
+
+✅ **替代方案：**
+
+- 视觉内容 → 配图索引卡片
+- 大代码块 → 代码 Snippet 库
 
 
 ---
@@ -17548,6 +17743,2360 @@ fails with `runtime_access_denied`, your sandbox blocked the connection: re-run 
 escalated permissions, and do not run `ORCA open` or restart Orca. If `skills get` is unknown,
 explain that updating Orca restores the guide; use `--help` for read-only discovery and do not
 guess unsupported commands.
+
+
+---
+
+<a id="source-55375d533e144346"></a>
+
+## 来源文件：skills/pandoc-pdf-generation/references/bibliography-citations.md
+
+**Skill**: [Pandoc PDF Generation](#source-c0c1ac79028ee4f7)
+
+## Bibliography and Citations Management
+
+### The Problem with Manual References
+
+Duplicating footnote references is error-prone:
+
+```markdown
+In the main text[^ref1]
+
+## References
+[^ref1]: Source citation here    ← Footnote definition
+
+1. Source citation here           ← Manual duplication for References section
+```
+
+**Problems:**
+- Must maintain two copies of each citation
+- Updates require changing multiple locations
+- Risk of inconsistencies between footnotes and References
+
+### Automated Solution: Pandoc --citeproc
+
+**Step 1: Create a bibliography file (references.bib)**
+
+```bibtex
+@misc{nsw-law-2025,
+  title = {How to Prepare for the 2025 NSW Strata Law Changes},
+  url = {https://netstrata.com.au/how-to-prepare-for-the-2025-nsw-strata-law-changes/},
+  year = {2025},
+  month = {October}
+}
+
+@misc{mcgrathnicol-2025,
+  title = {McGrathNicol Review: Key Updates & Improvements},
+  url = {https://netstrata.com.au/mcgrathnicol-review-key-updates-improvements/},
+  year = {2025},
+  month = {May}
+}
+```
+
+**Step 2: Use citations in Markdown**
+
+```markdown
+New reforms came into effect October 27, 2025 [@nsw-law-2025].
+The McGrathNicol review shows progress [@mcgrathnicol-2025].
+```
+
+**Step 3: Build with --citeproc**
+
+```bash
+pandoc document.md \
+  -o document.pdf \
+  --pdf-engine=xelatex \
+  --citeproc \
+  --bibliography=references.bib \
+  --csl=chicago-author-date.csl
+```
+
+**Result:**
+- Citations automatically formatted in text
+- Bibliography automatically generated at end
+- Single source of truth for all references
+- Change citation style by swapping CSL file
+
+### CSL Citation Styles
+
+Download styles from:
+- [Zotero Style Repository](https://www.zotero.org/styles)
+- [Citation Styles Project](https://citationstyles.org/)
+
+Common styles:
+- `chicago-author-date.csl` (default if not specified)
+- `apa.csl`
+- `mla.csl`
+- `ieee.csl`
+
+### Alternative: YAML References
+
+For smaller documents, embed references in YAML:
+
+```yaml
+---
+title: Document Title
+references:
+- id: nsw-law-2025
+  title: How to Prepare for the 2025 NSW Strata Law Changes
+  URL: https://netstrata.com.au/...
+  issued:
+    year: 2025
+    month: 10
+---
+```
+
+
+---
+
+<a id="source-b8a0564b986eccb9"></a>
+
+## 来源文件：skills/pandoc-pdf-generation/references/core-principles.md
+
+**Skill**: [Pandoc PDF Generation](#source-c0c1ac79028ee4f7)
+
+# Core Development Principles for PDF Generation
+
+## Overview
+
+This document captures production-learned principles from PDF generation failures, elevated to universal development practices applicable beyond just PDF workflows.
+
+## Canonical Implementations Over Ad-Hoc Solutions
+
+### Principle
+
+When tooling or workflows exist in `~/.claude/`, always use the canonical implementation rather than creating ad-hoc alternatives.
+
+### Why This Matters
+
+- **Canonical implementations encode production-tested configurations**
+  - They capture edge cases discovered through actual usage
+  - Example: LaTeX `\raggedright` requirement for proper bullet list rendering
+
+- **Ad-hoc solutions inevitably miss critical details**
+  - Quick inline commands seem to work initially
+  - Hidden edge cases only surface in production
+  - Example: PDF bullet lists rendered as inline text with justified alignment
+
+- **Maintenance burden multiplies with each ad-hoc variant**
+  - Every custom script needs independent updates
+  - Bug fixes don't propagate automatically
+  - Knowledge fragments across codebase
+
+### Examples
+
+✅ **Correct - Use Canonical Implementation**:
+
+```bash
+# Invoke the skill which uses production-proven build script
+Skill(doc-tools:pandoc-pdf-generation)
+
+# Or use the bundled build script directly (relative to skill location)
+./assets/build-pdf.sh input.md output.pdf
+```
+
+❌ **Wrong - Ad-Hoc Pandoc Command**:
+
+```bash
+# Missing critical LaTeX preamble (\raggedright), will break bullet lists
+pandoc input.md -o output.pdf --pdf-engine=xelatex --toc
+```
+
+✅ **Correct - Symlink for Project Use**:
+
+```bash
+# Create symlink to canonical script (git-friendly)
+# Marketplace plugins install to: ~/.claude/plugins/cache/cc-skills/plugins/doc-tools/
+PLUGIN_PATH=~/.claude/plugins/cache/cc-skills/plugins/doc-tools
+ln -s "$PLUGIN_PATH/skills/pandoc-pdf-generation/assets/build-pdf.sh" build-pdf.sh
+./build-pdf.sh
+```
+
+❌ **Wrong - Copy-Paste and Modify**:
+
+```bash
+# Creates divergence, misses future updates to canonical version
+cp path/to/build-pdf.sh ./my-custom-build.sh
+# Edit my-custom-build.sh...
+```
+
+### When to Create New Canonical Implementations
+
+Only create new canonical implementations when:
+
+1. **Functionality doesn't exist** in `~/.claude/`
+2. **Existing implementation has fundamental limitations** that can't be addressed through configuration
+3. **After creation**:
+   - Document in appropriate skill
+   - Add to relevant documentation indexes
+   - Update CLAUDE.md with link if universally applicable
+
+## Verification is Mandatory, Not Optional
+
+### Principle
+
+All generated artifacts (PDFs, compiled binaries, deployed services) must be verified before presenting to users or marking tasks complete.
+
+### Verification Requirements
+
+1. **Automated checks**: Scripts that verify expected properties
+   - Exit code checks
+   - Output format validation
+   - Pattern matching for known failure signatures
+
+2. **Visual inspection**: Human review of critical outputs
+   - Open generated files in appropriate viewers
+   - Spot-check formatting, layout, content
+   - Verify edge cases mentioned in requirements
+
+3. **Documented verification process**: Add checks to skills documentation
+   - Update SKILL.md with verification steps
+   - Add to reference docs as troubleshooting patterns
+   - Create automated verification scripts when applicable
+
+### Examples for PDF Generation
+
+**Automated Verification**:
+
+```bash
+# Check for broken bullet rendering (expect 0 matches)
+pdftotext output.pdf - | grep -E '^\w.*: -'
+
+# Check for visible bare URLs (expect 0 matches)
+pdftotext output.pdf - | grep -c "https://"
+
+# Verify PDF metadata
+pdfinfo output.pdf | grep -E "Pages|File size"
+```
+
+**Visual Verification Checklist**:
+
+- [ ] Bullet lists render as bullets (•), not inline dashes
+- [ ] Tables don't overflow page margins
+- [ ] All hyperlinks are clickable (no bare URLs visible)
+- [ ] Font rendering is consistent
+- [ ] Page breaks are appropriate
+- [ ] Table of contents links work correctly
+
+**Verification Scripts**:
+
+- Project-level skill: `pdf-generation-verification`
+- Comprehensive automated checks + reporting
+- Integration with build workflows
+
+### Failure Mode
+
+**Presenting unverified work creates reactive debugging cycles**:
+
+1. User receives unverified output
+2. User discovers formatting issue
+3. Developer investigates root cause
+4. Fix is applied and regenerated
+5. User verifies again → repeat if issues remain
+
+This wastes both developer and user time, erodes confidence in deliverables.
+
+**Prevention**: Verification before presentation catches issues at step 1.
+
+## Document Root Causes When Failures Occur
+
+### Principle
+
+When a production failure occurs (like PDF bullet rendering), document the root cause comprehensively for future reference.
+
+### Documentation Requirements
+
+1. **Root Cause Analysis**:
+   - What actually went wrong technically
+   - Why did it happen (underlying mechanism)
+   - What edge case was missed
+
+2. **Prevention Measures**:
+   - How to avoid recurrence
+   - What checks to add
+   - What configurations are required
+
+3. **Update Skills Documentation**:
+   - Integrate learnings into existing skills
+   - Add troubleshooting sections
+   - Update verification checklists
+
+4. **Update Global Memory**:
+   - Add holistic principles to CLAUDE.md (if universally applicable)
+   - Link to detailed documentation in skills
+   - Ensure patterns are discoverable
+
+### Examples
+
+**PDF Bullet Rendering Failure** (November 2025):
+
+**Root Cause Analysis Created**:
+
+- Skills documentation: `troubleshooting-pandoc.md` → "Bullet Lists Rendering as Inline Text" section
+- Detailed technical explanation of LaTeX justified text breaking list structures
+- Test case verification showing when it fails vs. works
+
+**Skills Documentation Updated**:
+
+- `pandoc-pdf-generation/SKILL.md` - Added verification requirements
+- `pdf-generation-verification/SKILL.md` - Added bullet rendering checks
+- `pdf-generation-verification/references/pdf-best-practices.md` - Added LaTeX preamble requirements
+
+**Global Memory Updated**:
+
+- CLAUDE.md - Links to pandoc-pdf-generation skill
+- Reference to this principles document
+
+### Why This Matters
+
+**Documentation transforms individual failures into organizational knowledge**:
+
+- Future work automatically benefits from past learnings
+- Prevents entire classes of errors, not just specific bugs
+- New team members (or AI agents in new sessions) inherit knowledge
+- Failure patterns become searchable and discoverable
+
+## Application Beyond PDF Generation
+
+While these principles were learned through PDF generation failures, they apply universally:
+
+### Canonical Implementations
+
+- Build scripts for any compiled language
+- Deployment automation scripts
+- Configuration management tools
+- Testing frameworks
+
+### Verification Requirements
+
+- Compiled binaries (run test suites)
+- Deployed services (health checks)
+- Database migrations (validation queries)
+- API responses (contract testing)
+
+### Root Cause Documentation
+
+- Production outages (postmortem documents)
+- Security vulnerabilities (security advisories)
+- Performance regressions (performance analysis reports)
+- Integration failures (integration debugging guides)
+
+## Related Resources
+
+- **PDF Generation Skill**: [SKILL.md](#source-c0c1ac79028ee4f7) - Main skill documentation
+- **Troubleshooting Guide**: [troubleshooting-pandoc.md](#source-884b1244c15b65d4)
+- **PDF Verification Skill**: Project-level `.claude/skills/pdf-generation-verification/SKILL.md` (when available)
+- **Global Memory**: `~/.claude/CLAUDE.md` - Hub-and-spoke navigation
+- **Skill Invocation**: `Skill(doc-tools:pandoc-pdf-generation)`
+
+## Summary
+
+**Three Universal Principles**:
+
+1. **Use Canonical Implementations** - Don't recreate what already exists and works
+2. **Verify Before Presenting** - Catch issues before users do
+3. **Document Root Causes** - Transform failures into organizational knowledge
+
+These principles prevent entire classes of errors through systematic application of production-learned patterns.
+
+
+---
+
+<a id="source-6eed5dd42f56298f"></a>
+
+## 来源文件：skills/pandoc-pdf-generation/references/document-patterns.md
+
+**Skill**: [Pandoc PDF Generation](#source-c0c1ac79028ee4f7)
+
+## Common Patterns and Solutions
+
+### Pattern 0: Markdown Best Practices for PDF Generation
+
+#### Heading Numbering
+
+**Never manually number headings - Pandoc handles this automatically**
+
+❌ **Bad**:
+```markdown
+# 1. Executive Summary
+## 1.1 Background
+## 1.2 Key Findings
+# 2. Analysis
+## 2.1 Methodology
+```
+
+✅ **Good**:
+```markdown
+---
+title: Strategic Analysis Report
+---
+
+# Executive Summary
+## Background
+## Key Findings
+# Analysis
+## Methodology
+```
+
+**Pandoc command**:
+```bash
+pandoc input.md -o output.pdf --number-sections
+```
+
+**Result**: Pandoc automatically numbers all sections as 1, 1.1, 1.2, 2, 2.1, etc.
+
+**Why this matters**:
+- Manual numbering creates "1. 1. Executive Summary" duplication
+- Reorganizing sections requires manual renumbering (error-prone)
+- `--number-sections` provides consistent, automatic numbering
+- Section numbers update automatically when structure changes
+
+**Applies to**: All markdown intended for PDF generation (technical docs, business proposals, reports, research papers)
+
+---
+
+### Pattern 1: Technical Documentation
+
+**Use case:** API docs, user manuals, specifications
+
+**Features needed:**
+- Automatic section numbering
+- Deep table of contents (level 3-4)
+- Code syntax highlighting
+- Monospace fonts for technical content
+
+**Command:**
+```bash
+pandoc document.md \
+  -o document.pdf \
+  --pdf-engine=xelatex \
+  --toc \
+  --toc-depth=4 \
+  --number-sections \
+  --highlight-style=tango \
+  -V mainfont="DejaVu Sans" \
+  -V monofont="DejaVu Sans Mono"
+```
+
+### Pattern 2: Academic Papers
+
+**Use case:** Research papers, theses, dissertations
+
+**Features needed:**
+- Bibliography management
+- Citation style control
+- Academic formatting
+- Abstract support
+
+**YAML:**
+```yaml
+---
+title: Research Paper Title
+author: Author Name
+date: 2025-11-04
+abstract: |
+  Research abstract here.
+bibliography: references.bib
+csl: apa.csl
+---
+```
+
+**Command:**
+```bash
+pandoc paper.md \
+  -o paper.pdf \
+  --pdf-engine=xelatex \
+  --citeproc \
+  --number-sections \
+  -V fontsize=12pt \
+  -V linestretch=2
+```
+
+### Pattern 3: Business Proposals
+
+**Use case:** Strategic proposals, executive reports
+
+**Features needed:**
+- Table of contents
+- Section numbering
+- Professional formatting
+- Landscape orientation for wide tables
+
+**Command:**
+```bash
+pandoc proposal.md \
+  -o proposal.pdf \
+  --pdf-engine=xelatex \
+  --toc \
+  --toc-depth=2 \
+  --number-sections \
+  -V geometry:landscape \
+  -V geometry:margin=1in \
+  -V mainfont="DejaVu Sans" \
+  -H table-spacing.tex
+```
+
+
+---
+
+<a id="source-94fd1a41001f7f8f"></a>
+
+## 来源文件：skills/pandoc-pdf-generation/references/evolution-log.md
+
+# Evolution Log
+
+> **Convention**: Reverse chronological order (newest on top, oldest at bottom). Prepend new entries.
+
+---
+
+## 2026-02-26: Initial Evolution Log
+
+**Status**: Skill is in use and maintained. Track improvements here.
+
+### Purpose
+
+This evolution log tracks updates to the skill. Each entry should note:
+
+- What changed (content, structure, tooling)
+- Why it changed (bug fix, feature request, best practice)
+- Files affected
+
+### How to Use
+
+1. When updating SKILL.md or references, add an entry here with the date
+2. Keep entries reverse-chronological (newest first)
+3. Link to ADRs or GitHub issues when relevant
+4. Reference specific line changes when helpful
+
+---
+
+
+---
+
+<a id="source-13f6042be43ebd27"></a>
+
+## 来源文件：skills/pandoc-pdf-generation/references/latex-parameters.md
+
+**Skill**: [Pandoc PDF Generation](#source-c0c1ac79028ee4f7)
+
+# LaTeX Parameters Reference for Pandoc
+
+## Table of Contents
+
+- [Document Class and Layout](#document-class-and-layout)
+  - [Document Class](#document-class)
+  - [Page Geometry](#page-geometry)
+- [Typography](#typography)
+  - [Fonts](#fonts)
+  - [Spacing](#spacing)
+- [Headers and Footers](#headers-and-footers)
+- [Table of Contents](#table-of-contents)
+- [Section Numbering](#section-numbering)
+- [Colors](#colors)
+- [Tables](#tables)
+  - [Default Table Parameters (in LaTeX preamble)](#default-table-parameters-in-latex-preamble)
+- [Page Breaks](#page-breaks)
+- [Code Highlighting](#code-highlighting)
+- [Bibliography and Citations](#bibliography-and-citations)
+- [Hyphenation and Language](#hyphenation-and-language)
+- [Advanced LaTeX Customization](#advanced-latex-customization)
+  - [Custom Preamble File](#custom-preamble-file)
+  - [Include LaTeX Inline](#include-latex-inline)
+- [Common Combinations](#common-combinations)
+  - [Academic Paper](#academic-paper)
+  - [Technical Manual](#technical-manual)
+  - [Business Report](#business-report)
+- [Troubleshooting](#troubleshooting)
+  - [Font Not Found](#font-not-found)
+  - [Package Not Found](#package-not-found)
+  - [Page Break Issues](#page-break-issues)
+  - [Section Numbering Starting at 0](#section-numbering-starting-at-0)
+- [Resources](#resources)
+- [LaTeX Customization](#latex-customization)
+  - [Custom LaTeX Preamble](#custom-latex-preamble)
+  - [Common LaTeX Variables](#common-latex-variables)
+  - [Table Spacing Troubleshooting](#table-spacing-troubleshooting)
+  - [Reducing Table Font Size](#reducing-table-font-size)
+- [Production Build Script Pattern](#production-build-script-pattern)
+  - [Example: build-pdf.sh](#example-build-pdfsh)
+- [Common Patterns and Solutions](#common-patterns-and-solutions)
+
+Comprehensive guide to LaTeX variables and customizations available through Pandoc's `-V` flag and custom preambles.
+
+## Document Class and Layout
+
+### Document Class
+
+```bash
+-V documentclass=article    # Standard document (default)
+-V documentclass=report     # Longer documents with chapters
+-V documentclass=book       # Books with front/back matter
+-V documentclass=memoir     # Flexible book class
+```
+
+### Page Geometry
+
+**Single margin:**
+
+```bash
+-V geometry:margin=1in      # All margins 1 inch
+```
+
+**Individual margins:**
+
+```bash
+-V geometry:top=1in
+-V geometry:bottom=1in
+-V geometry:left=1.5in
+-V geometry:right=1.5in
+```
+
+**Page orientation:**
+
+```bash
+-V geometry:landscape       # Landscape mode
+-V geometry:portrait        # Portrait mode (default)
+```
+
+**Paper size:**
+
+```bash
+-V geometry:a4paper         # A4 (210 × 297 mm)
+-V geometry:letterpaper     # US Letter (8.5 × 11 in) [default]
+-V geometry:a3paper         # A3 (297 × 420 mm)
+```
+
+## Typography
+
+### Fonts
+
+**Main document font:**
+
+```bash
+-V mainfont="DejaVu Sans"
+-V mainfont="Times New Roman"
+-V mainfont="Latin Modern Roman"  # LaTeX default
+```
+
+**Monospace font (code blocks):**
+
+```bash
+-V monofont="DejaVu Sans Mono"
+-V monofont="Courier New"
+-V monofont="Fira Code"
+```
+
+**Sans-serif font:**
+
+```bash
+-V sansfont="Arial"
+-V sansfont="Helvetica"
+```
+
+**Font size:**
+
+```bash
+-V fontsize=10pt
+-V fontsize=11pt
+-V fontsize=12pt
+-V fontsize=14pt
+```
+
+### Spacing
+
+**Line spacing:**
+
+```bash
+-V linestretch=1.0      # Single spacing
+-V linestretch=1.5      # 1.5 spacing
+-V linestretch=2.0      # Double spacing
+```
+
+**Paragraph spacing:**
+
+```bash
+-V parskip=half         # Half line between paragraphs
+-V parskip=full         # Full line between paragraphs
+```
+
+**Paragraph indentation:**
+
+```bash
+-V indent=true          # Indent first line (default)
+-V indent=false         # No indentation
+```
+
+## Headers and Footers
+
+### Page numbering:\*\*
+
+```bash
+-V pagestyle=plain      # Page numbers at bottom center (default)
+-V pagestyle=empty      # No headers/footers
+-V pagestyle=headings   # Chapter/section in header
+```
+
+### Custom headers:\*\*
+
+```bash
+-V header-includes='\\usepackage{fancyhdr}\\pagestyle{fancy}\\fancyhead[L]{Left Header}\\fancyhead[R]{Right Header}'
+```
+
+## Table of Contents
+
+**ToC title:**
+
+```bash
+-V toc-title="Table of Contents"
+-V toc-title="Contents"
+```
+
+**ToC depth (via command line):**
+
+```bash
+--toc-depth=2           # Include h2, h3
+--toc-depth=3           # Include h2, h3, h4
+--toc-depth=4           # Include all heading levels
+```
+
+**ToC number spacing (fix overlapping multi-digit numbers):**
+
+```latex
+% Add to LaTeX preamble to fix subsection numbers like "2.5.10" overlapping titles
+\usepackage{tocloft}
+\setlength{\cftsecnumwidth}{2.5em}      % Section numbers (1, 2, 3)
+\setlength{\cftsubsecnumwidth}{3.5em}   % Subsection numbers (2.1, 2.5.10)
+\setlength{\cftsubsubsecnumwidth}{4.5em} % Subsubsection numbers (2.5.10.1)
+```
+
+**Default widths (often too small):**
+
+- `\cftsecnumwidth`: 1.5em
+- `\cftsubsecnumwidth`: 2.3em (causes overlap with multi-digit subsections)
+- `\cftsubsubsecnumwidth`: 3.2em
+
+## Section Numbering
+
+**Control section depth:**
+
+```bash
+-V secnumdepth=2        # Number up to subsections
+-V secnumdepth=3        # Number up to subsubsections (default)
+-V secnumdepth=0        # No section numbering
+```
+
+## Colors
+
+**Link colors:**
+
+```bash
+-V linkcolor=blue
+-V urlcolor=blue
+-V citecolor=blue
+```
+
+**Named colors:** black, blue, brown, cyan, darkgray, gray, green, lightgray, lime, magenta, olive, orange, pink, purple, red, teal, violet, white, yellow
+
+## Tables
+
+### Default Table Parameters (in LaTeX preamble)
+
+**Row spacing:**
+
+```latex
+\renewcommand{\arraystretch}{1.2}    % 1.0 = tight, 1.5 = loose
+```
+
+**Cell padding:**
+
+```latex
+\setlength{\extrarowheight}{4pt}     % Top padding in cells
+```
+
+**Column spacing:**
+
+```latex
+\setlength{\tabcolsep}{8pt}          % Space between columns
+```
+
+**Table breaking:**
+
+```latex
+\LTchunksize=50                      % Rows processed before page break
+```
+
+## Page Breaks
+
+**Penalties (higher = less likely to break):**
+
+```latex
+\widowpenalty=10000        % Orphaned line at top of page
+\clubpenalty=10000         % Orphaned line at bottom of page
+\brokenpenalty=10000       % Hyphenated word across pages
+```
+
+## Code Highlighting
+
+**Syntax highlighting theme:**
+
+```bash
+--highlight-style=pygments
+--highlight-style=tango
+--highlight-style=espresso
+--highlight-style=zenburn
+--highlight-style=kate
+--highlight-style=monochrome
+```
+
+**Custom highlight theme:**
+
+```bash
+--highlight-style=custom.theme
+```
+
+Generate theme file:
+
+```bash
+pandoc --print-highlight-style=pygments > custom.theme
+```
+
+## Bibliography and Citations
+
+**Citation style:**
+
+```bash
+--csl=chicago-author-date.csl
+--csl=apa.csl
+--csl=mla.csl
+```
+
+**Bibliography file:**
+
+```bash
+--bibliography=references.bib
+--bibliography=refs1.bib --bibliography=refs2.bib
+```
+
+**Bibliography title:**
+
+```bash
+-V reference-section-title="References"
+-V reference-section-title="Bibliography"
+```
+
+## Hyphenation and Language
+
+**Language:**
+
+```bash
+-V lang=en-US           # American English (default)
+-V lang=en-GB           # British English
+-V lang=de-DE           # German
+-V lang=fr-FR           # French
+```
+
+**Hyphenation:**
+
+```bash
+-V hyphenate=true       # Allow hyphenation (default)
+-V hyphenate=false      # Disable hyphenation
+```
+
+## Advanced LaTeX Customization
+
+### Custom Preamble File
+
+Create `.tex` file with LaTeX commands:
+
+**example-preamble.tex:**
+
+```latex
+% Custom packages
+\usepackage{booktabs}       % Professional tables
+\usepackage{longtable}      % Multi-page tables
+\usepackage{graphicx}       % Enhanced graphics
+\usepackage{xcolor}         % Extended colors
+
+% Custom commands
+\newcommand{\mycommand}[1]{\textbf{#1}}
+
+% Custom spacing
+\setlength{\parskip}{1em}
+\setlength{\parindent}{0em}
+```
+
+**Usage:**
+
+```bash
+pandoc document.md -o document.pdf -H example-preamble.tex
+```
+
+### Include LaTeX Inline
+
+For simple customizations:
+
+```bash
+-V header-includes='\\usepackage{booktabs}'
+-V header-includes='\\renewcommand{\\arraystretch}{1.2}'
+```
+
+## Common Combinations
+
+### Academic Paper
+
+```bash
+pandoc paper.md -o paper.pdf \
+  --pdf-engine=xelatex \
+  --number-sections \
+  --citeproc \
+  --bibliography=refs.bib \
+  --csl=apa.csl \
+  -V fontsize=12pt \
+  -V linestretch=2 \
+  -V geometry:margin=1in
+```
+
+### Technical Manual
+
+```bash
+pandoc manual.md -o manual.pdf \
+  --pdf-engine=xelatex \
+  --toc \
+  --toc-depth=3 \
+  --number-sections \
+  --highlight-style=tango \
+  -V mainfont="DejaVu Sans" \
+  -V monofont="Fira Code" \
+  -V fontsize=11pt
+```
+
+### Business Report
+
+```bash
+pandoc report.md -o report.pdf \
+  --pdf-engine=xelatex \
+  --toc \
+  --number-sections \
+  -V geometry:landscape \
+  -V geometry:margin=1in \
+  -V mainfont="Calibri" \
+  -H table-spacing.tex
+```
+
+## Troubleshooting
+
+### Font Not Found
+
+**Problem:** `Font 'Arial' not found`
+
+**Solution:**
+
+```bash
+# List available fonts
+fc-list | grep -i arial
+
+# Use system-available font
+-V mainfont="Helvetica"
+
+# Or use LaTeX default
+-V mainfont="Latin Modern Roman"
+```
+
+### Package Not Found
+
+**Problem:** `LaTeX Error: File 'package.sty' not found`
+
+**Solution:**
+
+```bash
+# Install missing LaTeX package (macOS)
+sudo tlmgr install package-name
+
+# Or install full MacTeX distribution
+brew install --cask mactex
+```
+
+### Page Break Issues
+
+**Problem:** Tables or figures breaking awkwardly
+
+**Solution:**
+
+```latex
+% Add to preamble (-H file.tex)
+\usepackage{needspace}
+\widowpenalty=10000
+\clubpenalty=10000
+```
+
+### Section Numbering Starting at 0
+
+**Problem:** Sections numbered 0.1, 0.2 instead of 1, 2
+
+**Solution:** Use YAML front matter for title instead of `# Title` heading
+
+## Resources
+
+- [Pandoc Manual - Variables](https://pandoc.org/MANUAL.html#variables)
+- [LaTeX geometry package](https://ctan.org/pkg/geometry)
+- [LaTeX font catalog](https://tug.org/FontCatalogue/)
+- [CSL style repository](https://www.zotero.org/styles)
+
+## LaTeX Customization
+
+### Custom LaTeX Preamble
+
+Create a `.tex` file with LaTeX commands for fine-grained control:
+
+**table-spacing.tex:**
+
+```latex
+% Compact table spacing to prevent page breaks
+\renewcommand{\arraystretch}{1.0}      % Row spacing (default: 1.0)
+\setlength{\extrarowheight}{2pt}       % Cell padding (default: 0pt)
+\setlength{\tabcolsep}{6pt}            % Column spacing (default: 6pt)
+
+% Discourage awkward table page breaks
+\usepackage{needspace}
+\LTchunksize=100                        % Process more rows before page break
+\widowpenalty=10000                     % Discourage orphaned lines
+\clubpenalty=10000
+```
+
+**Use in build:**
+
+```bash
+pandoc document.md -o document.pdf -H table-spacing.tex
+```
+
+### Common LaTeX Variables
+
+Set LaTeX variables with `-V` flag:
+
+```bash
+-V geometry:margin=1in              # Page margins
+-V geometry:landscape               # Landscape orientation
+-V mainfont="DejaVu Sans"           # Font family
+-V fontsize=11pt                    # Font size
+-V linestretch=1.5                  # Line spacing
+-V documentclass=article            # Document class
+```
+
+### Table Spacing Troubleshooting
+
+**Problem:** Tables breaking across pages awkwardly
+
+**Solution 1: Compact spacing (reduces table height 20-25%)**
+
+```latex
+\renewcommand{\arraystretch}{1.0}      % Was 1.2
+\setlength{\extrarowheight}{2pt}       % Was 4pt
+\setlength{\tabcolsep}{6pt}            % Was 10pt
+```
+
+**Solution 2: Increase page break penalties**
+
+```latex
+\usepackage{needspace}
+\LTchunksize=100
+\widowpenalty=10000
+\clubpenalty=10000
+```
+
+**Trade-off:** Denser tables vs. better page break behavior. Very long tables will still break (correct behavior for readability).
+
+### Reducing Table Font Size
+
+**Problem:** Tables with many columns or dense content need to fit better on pages
+
+**Idiomatic Solution: Automatic font reduction for all tables**
+
+```latex
+% Add to LaTeX preamble (e.g., table-spacing.tex)
+\usepackage{etoolbox}
+\AtBeginEnvironment{longtable}{\small}
+```
+
+**How it works:**
+
+- Uses `etoolbox` package's `\AtBeginEnvironment` hook
+- Automatically applies to all Pandoc-generated tables (Pandoc uses `longtable` environment)
+- No markdown changes required - applies globally to all tables
+- Captions remain at normal size for visual hierarchy
+
+**Font size options (from largest to smallest):**
+
+- `\small` (~90% of normal) - Subtle reduction, recommended default
+- `\footnotesize` (~80% of normal) - Moderate reduction
+- `\scriptsize` (~70% of normal) - Significant reduction
+- `\tiny` (~50% of normal) - Very small, use sparingly
+
+**To also reduce caption size:**
+
+```latex
+\usepackage[font=small]{caption}
+```
+
+**Benefits:**
+
+- Better space efficiency without markdown modifications
+- More content fits per page (especially wide tables)
+- Maintains readability while improving density
+- Idiomatic LaTeX pattern, widely used in academic publishing
+
+## Production Build Script Pattern
+
+### Example: build-pdf.sh
+
+```bash
+#!/bin/bash
+# Build PDF with professional formatting
+# Usage: ./build-pdf.sh
+
+set -e  # Exit on error
+
+echo "Generating PDF with ToC and automatic numbering..."
+
+pandoc DOCUMENT.md \
+  -o DOCUMENT.pdf \
+  --pdf-engine=xelatex \
+  --toc \
+  --toc-depth=3 \
+  --number-sections \
+  --citeproc \
+  --bibliography=references.bib \
+  -V mainfont="DejaVu Sans" \
+  -V geometry:margin=1in \
+  -V toc-title="Table of Contents" \
+  -H table-spacing.tex
+
+echo "✅ PDF generated: DOCUMENT.pdf"
+ls -lh DOCUMENT.pdf
+pdfinfo DOCUMENT.pdf | grep Pages
+```
+
+**Make executable:**
+
+```bash
+chmod +x build-pdf.sh
+```
+
+**Run:**
+
+```bash
+./build-pdf.sh
+```
+
+## Common Patterns and Solutions
+
+
+---
+
+<a id="source-d71dc954b02b2943"></a>
+
+## 来源文件：skills/pandoc-pdf-generation/references/markdown-for-pdf.md
+
+# Markdown Structure for PDF Generation
+
+Best practices for structuring Markdown documents that produce clean, professional landscape PDFs with Pandoc.
+
+## Quick Pandoc Command (Standalone)
+
+When you need to generate a PDF without relying on `build-pdf.sh`:
+
+```bash
+pandoc file.md -o file.pdf \
+  --pdf-engine=xelatex \
+  -V geometry:a4paper,landscape \
+  -V geometry:margin=1in \
+  -V fontsize=11pt \
+  -V mainfont="DejaVu Sans" \
+  -V colorlinks=true \
+  -V linkcolor=blue \
+  -V urlcolor=blue \
+  --toc --toc-depth=2 \
+  --number-sections
+```
+
+**Key flags explained**:
+
+| Flag                            | Purpose                               |
+| ------------------------------- | ------------------------------------- |
+| `--pdf-engine=xelatex`          | Required for Unicode and custom fonts |
+| `-V geometry:a4paper,landscape` | Landscape orientation                 |
+| `-V mainfont="DejaVu Sans"`     | Professional sans-serif font          |
+| `--number-sections`             | Auto-number headings (1, 1.1, 1.1.1)  |
+| `--toc --toc-depth=2`           | Table of contents with H1/H2          |
+| `-V colorlinks=true`            | Clickable blue hyperlinks             |
+
+---
+
+## Heading Structure
+
+### Never Manually Number Headings
+
+**Wrong** - manual numbering breaks when sections are added/removed:
+
+```markdown
+# 1. Introduction
+
+## 1.1 Background
+
+## 1.2 Objectives
+
+# 2. Methodology
+```
+
+**Correct** - let Pandoc number with `--number-sections`:
+
+```markdown
+# Introduction
+
+## Background
+
+## Objectives
+
+# Methodology
+```
+
+### Heading Hierarchy
+
+Use consistent heading levels for proper ToC structure:
+
+```markdown
+# Top-Level Section (H1)
+
+## Subsection (H2)
+
+### Sub-subsection (H3)
+
+Content goes here. Avoid skipping levels (H1 → H3).
+```
+
+---
+
+## Tables for Landscape Format
+
+### Width Considerations
+
+Landscape A4 provides ~25cm usable width. Design tables accordingly:
+
+**Wide data tables** (ideal for landscape):
+
+```markdown
+| Project   | Duration | Commits | Releases | Cadence | Pattern        |
+| --------- | -------- | ------- | -------- | ------- | -------------- |
+| cc-skills | 9 days   | 167     | 64       | 7.1/day | Intense sprint |
+| netstrata | 27 days  | 118     | 34       | 1.3/day | Responsive     |
+```
+
+**Narrow tables** - consider portrait or split into multiple tables.
+
+### Table Best Practices
+
+1. **Use pipe tables** - most portable Markdown table format
+2. **Align columns** - use `:---` (left), `:---:` (center), `---:` (right)
+3. **Keep headers short** - abbreviate if needed
+4. **No merged cells** - Pandoc doesn't support them
+
+---
+
+## Links for Clickable PDFs
+
+### External URLs
+
+```markdown
+**Profile**: [github.com/terrylica](https://github.com/terrylica)
+```
+
+With `-V colorlinks=true -V urlcolor=blue`, this renders as clickable blue text.
+
+### Internal Cross-References
+
+```markdown
+See [Architecture Decision Records](#architecture-decision-records) below.
+```
+
+**Note**: Anchor IDs are auto-generated from heading text (lowercase, hyphens).
+
+---
+
+## ASCII Diagrams
+
+### Keep Annotations Outside Code Blocks
+
+**Wrong** - inline comments break diagram alignment:
+
+Place annotations like "contains: file1, file2" inside the diagram code block.
+
+**Correct** - annotations in regular markdown:
+
+```markdown
+**Contains**: file1, file2
+
+[diagram code block here]
+```
+
+### Preventing Page Breaks in Diagrams
+
+The canonical LaTeX preamble prevents code blocks from breaking across pages. For very tall diagrams that exceed page height, add `\newpage` before the section:
+
+```markdown
+\newpage
+
+## Section with Tall Diagram
+```
+
+---
+
+## Code Blocks
+
+### Fenced Code with Language
+
+````markdown
+```bash
+pandoc file.md -o file.pdf --pdf-engine=xelatex
+```
+````
+
+````
+
+Syntax highlighting works automatically with XeLaTeX.
+
+### Inline Code
+
+Use backticks for commands, filenames, and technical terms:
+
+```markdown
+Run `./build-pdf.sh` to generate the PDF.
+````
+
+---
+
+## Lists
+
+### Bullet Lists
+
+```markdown
+- First item
+- Second item
+  - Nested item
+  - Another nested
+- Third item
+```
+
+### Numbered Lists
+
+```markdown
+1. First step
+2. Second step
+3. Third step
+```
+
+**Tip**: Pandoc auto-renumbers, so you can use `1.` for all items during drafting.
+
+---
+
+## Horizontal Rules
+
+Use `---` for section breaks (renders as thin line in PDF):
+
+```markdown
+## Section One
+
+Content here.
+
+---
+
+## Section Two
+
+More content.
+```
+
+---
+
+## When to Use Landscape vs Portrait
+
+### Use Landscape For
+
+- Wide data tables (5+ columns)
+- Comparison matrices
+- Technical documentation with code blocks
+- Dashboards and reports
+
+### Use Portrait For
+
+- Narrative documents (essays, letters)
+- Simple documents with few tables
+- Documents intended for printing
+
+### Switching Orientation
+
+If you need both in one document, use the `build-pdf.sh` script which defaults to landscape, or modify the geometry flag:
+
+```bash
+# Portrait
+-V geometry:a4paper
+
+# Landscape
+-V geometry:a4paper,landscape
+```
+
+---
+
+## Common Issues
+
+### Table Overflow
+
+If tables extend beyond page margins:
+
+1. Reduce column count
+2. Abbreviate headers
+3. Split into multiple tables
+4. Use landscape orientation
+
+### ToC Number Overlap
+
+If section numbers like "2.5.10" overlap with titles, the `table-spacing-template.tex` preamble fixes this automatically.
+
+### Bullet Rendering
+
+If bullets render as boxes or question marks, ensure you're using `mainfont="DejaVu Sans"` which has proper Unicode support.
+
+
+---
+
+<a id="source-884b1244c15b65d4"></a>
+
+## 来源文件：skills/pandoc-pdf-generation/references/troubleshooting-pandoc.md
+
+**Skill**: [Pandoc PDF Generation](#source-c0c1ac79028ee4f7)
+
+### Issue: Everything numbered under "1.x"
+
+**Cause:** Document title is a level-1 heading (`# Title`)
+
+**Solution:** Move title to YAML front matter
+
+```yaml
+---
+title: Document Title
+---
+## First Section    ← Now correctly Section 1, not 1.1
+```
+
+### Issue: Tables breaking across pages
+
+**Solution:** Add compact spacing in LaTeX preamble (see "LaTeX Customization" above)
+
+### Issue: ToC too detailed
+
+**Solution:** Reduce `--toc-depth` from 3 to 2
+
+### Issue: Multi-digit subsection numbers overlap with titles in ToC
+
+**Problem:** Section numbers like "2.5.10", "2.5.11" overlap with section titles in Table of Contents
+
+**Cause:** Default LaTeX allocates only 2.3em for subsection numbers, insufficient for multi-digit numbers
+
+**Solution:** Add to LaTeX preamble using `tocloft` package
+
+```latex
+\usepackage{tocloft}
+\setlength{\cftsecnumwidth}{2.5em}      % Section numbers (1, 2, 3)
+\setlength{\cftsubsecnumwidth}{3.5em}   % Subsection numbers (2.1, 2.5.10)
+\setlength{\cftsubsubsecnumwidth}{4.5em} % Subsubsection numbers (2.5.10.1)
+```
+
+**Result:** Proper spacing for all subsection number lengths
+
+### Issue: Footnotes not appearing in References section
+
+**Expected behavior:** Pandoc footnotes appear at bottom of each page (LaTeX standard)
+
+**For consolidated references:** Use `--citeproc` with bibliography file instead of footnote syntax
+
+### Issue: Font not found
+
+**Common problem:** XeLaTeX requires system fonts
+
+**Solution:** List available fonts:
+
+```bash
+fc-list | grep -i "dejavu"
+```
+
+**Or use standard LaTeX fonts:**
+
+```bash
+-V mainfont="Latin Modern Roman"
+```
+
+### Issue: Bullet Lists Rendering as Inline Text (CRITICAL)
+
+**Problem:** Bullet lists appear as inline text with dashes instead of proper bullets (•)
+
+**Bad Rendering:**
+
+```
+Multi-layer validation frameworks: - HTTP/API layer validation - Schema validation - Sanity checks...
+```
+
+**Expected Rendering:**
+
+```
+Multi-layer validation frameworks:
+• HTTP/API layer validation
+• Schema validation
+• Sanity checks
+```
+
+**Root Cause:** LaTeX's default justified text alignment breaks Pandoc-generated bullet list structures.
+
+LaTeX's justification algorithm tries to make every line the same width by:
+
+1. Adding/removing inter-word spaces
+2. Hyphenating words
+3. Sometimes **reflowing line breaks** in ways that break Pandoc's list structures
+
+When a list appears after a paragraph ending with a colon (common pattern), the justification algorithm may:
+
+- Merge list items onto previous lines
+- Convert bullet markers (`-`) into inline dashes
+- Collapse vertical list structure into horizontal flow
+
+**Solution:** Always include `\raggedright` in LaTeX preamble
+
+The canonical build script includes this automatically:
+
+```latex
+% Use ragged-right (left-aligned) instead of justified text
+% Justified text can create awkward spacing and break list structures
+\raggedright
+```
+
+**Location:** `./assets/table-spacing-template.tex` (lines 89-90, relative to skill directory)
+
+**Verification:**
+
+Automated check for broken bullets (expect 0 matches):
+
+```bash
+pdftotext output.pdf - | grep -E '^\w.*: -'
+```
+
+Manual visual inspection:
+
+- Open PDF in viewer
+- Scan sections with bullet lists
+- Verify bullets (•) appear, not inline dashes
+
+**Prevention:**
+
+1. ✅ Always invoke the skill: `Skill(doc-tools:pandoc-pdf-generation)`
+2. ❌ Never create ad-hoc `pandoc` commands without LaTeX preamble
+3. ✅ Verify all PDFs before presenting to users
+
+**Why This Matters:** This issue only surfaces in production with certain text patterns. Ad-hoc Pandoc commands without proper LaTeX configuration will miss this critical requirement.
+
+**Reference:** See [Core Principles](#source-b8a0564b986eccb9) for universal development patterns learned from this failure.
+
+### Issue: Code Blocks/Diagrams Breaking Across Pages
+
+**Problem:** ASCII diagrams or code blocks split between two pages, making them unreadable.
+
+**Root Cause:** LaTeX treats code blocks as normal content flow without page break protection.
+
+**Solution:** The canonical LaTeX preamble now includes fancyvrb with samepage:
+
+```latex
+\usepackage{fancyvrb}
+\fvset{samepage=true}
+
+\BeforeBeginEnvironment{Shaded}{\begin{samepage}}
+\AfterEndEnvironment{Shaded}{\end{samepage}}
+```
+
+**For very tall diagrams** that exceed page height, add `\newpage` in markdown BEFORE the code block.
+
+**Prevention:**
+
+1. Always use the canonical build script (includes page break protection)
+2. For tall diagrams, add `\newpage` before the section
+3. Visually inspect PDF before presenting to users
+
+### Issue: Double Section Numbering ("1. 1. Title")
+
+**Problem:** Section headings display as "1. 1. Introduction" instead of "1. Introduction"
+
+**Root Cause:** Manual numbering in markdown combined with `--number-sections` flag.
+
+**Bad:** `# 1. Introduction` with `--number-sections`
+
+**Good:** `# Introduction` with `--number-sections`
+
+**Solution:** NEVER manually number markdown headings. Let `--number-sections` handle it.
+
+**Prevention:**
+
+1. Never manually number headings in markdown
+2. Always use `--number-sections` flag for numbered output
+3. Verify section numbering before finalizing
+
+### Issue: ASCII Diagram Misalignment
+
+**Problem:** ASCII box diagrams have misaligned edges, broken arrows, or inconsistent spacing.
+
+**Root Cause:** Inline annotations inside the diagram block, or lines that do not share the same character width.
+
+**Solution:** Keep annotations OUTSIDE code blocks. Don't add inline comments inside diagrams - they break alignment. Place descriptive text in regular markdown paragraphs before or after the diagram.
+
+**Prevention:**
+
+1. Never add inline comments inside diagram code blocks
+2. Verify every diagram line is the same width before finalizing
+
+### Issue: Unwanted Double-Sided Printing
+
+**Problem:** Printer outputs double-sided when single-sided is needed.
+
+**Solution:** Use `-o Duplex=None` with lpr:
+
+```bash
+# One-sided (simplex)
+lpr -P "PRINTER_NAME" -o Duplex=None output.pdf
+
+# Two-sided (duplex) - long edge binding
+lpr -P "PRINTER_NAME" -o Duplex=DuplexNoTumble output.pdf
+
+# Two-sided (duplex) - short edge binding (landscape)
+lpr -P "PRINTER_NAME" -o Duplex=DuplexTumble output.pdf
+```
+
+**Find printer name:**
+
+```bash
+lpstat -p -d
+```
+
+**Note:** Some systems have default duplex settings in `~/.lpoptions` that may override command-line options.
+
+
+---
+
+<a id="source-383651b101d2fef0"></a>
+
+## 来源文件：skills/pandoc-pdf-generation/references/yaml-structure.md
+
+**Skill**: [Pandoc PDF Generation](#source-c0c1ac79028ee4f7)
+
+### Why Use YAML Front Matter
+
+Instead of using `# Title` as a level-1 heading (which creates numbering issues), use YAML front matter for document metadata:
+
+**Problem with heading-based title:**
+
+```markdown
+# Document Title ← Makes this Section 1
+
+## Executive Summary ← Becomes 1.1 instead of 1
+
+## Introduction ← Becomes 1.2 instead of 2
+```
+
+**Solution with YAML front matter:**
+
+```markdown
+---
+title: Document Title
+author: Your Name
+date: 2025-11-04
+---
+
+## Executive Summary ← Properly numbered as Section 1
+
+## Introduction ← Properly numbered as Section 2
+```
+
+### Full YAML Options
+
+```yaml
+---
+title: Strategic Technology Advisory Proposal
+author: terrylica
+date: November 3, 2025
+abstract: |
+  Multi-line abstract text here.
+  Second line of abstract.
+keywords: [automation, AI, compliance]
+---
+```
+
+
+---
+
+<a id="source-c0c1ac79028ee4f7"></a>
+
+## 来源文件：skills/pandoc-pdf-generation/SKILL.md
+
+---
+name: pandoc-pdf-generation
+description: PDF generation from markdown via Pandoc/XeLaTeX. TRIGGERS - markdown for PDF, print document, pandoc
+---
+
+# Pandoc PDF Generation
+
+`SKILL_ROOT` means the actual directory containing this SKILL.md. Resolve it from the installed skill location before running shell examples; use Bash, Pandoc and XeLaTeX available in the current environment.
+
+> **Self-Evolving Skill**: This skill improves through use. If instructions are wrong, parameters drifted, or a workaround was needed — fix this file immediately, don't defer. Only update for real, reproducible issues.
+
+## Overview
+
+Generate professional PDF documents from Markdown using Pandoc with the XeLaTeX engine. This skill covers automatic section numbering, table of contents, bibliography management, LaTeX customization, and common troubleshooting patterns learned through production use.
+
+## When to Use This Skill
+
+Use this skill when:
+
+- Converting Markdown to PDF with professional formatting requirements
+- Needing automatic section numbering and table of contents
+- Managing citations and bibliographies without manual duplication
+- Controlling table formatting and page breaks in LaTeX output
+- Building automated PDF generation workflows
+
+## Quick Start: Universal Build Script
+
+### Single Source of Truth Pattern
+
+This skill provides production-proven assets in `${SKILL_ROOT}/assets/`:
+
+- `table-spacing-template.tex` - Production-tuned LaTeX preamble (booktabs, colortbl, ToC fixes)
+- `build-pdf.sh` - Universal auto-detecting build script
+
+### From Any Project
+
+```bash
+/usr/bin/env bash << 'DETECT_EOF'
+# Create symlink once per project (git-friendly)
+ln -s "${SKILL_ROOT}/assets/build-pdf.sh" build-pdf.sh
+
+# Auto-detect single .md file in directory (landscape default)
+./build-pdf.sh
+
+# Portrait mode
+./build-pdf.sh --portrait document.md
+
+# Monospace font for ASCII diagrams
+./build-pdf.sh --monospace diagrams.md
+
+# Explicit input/output
+./build-pdf.sh input.md output.pdf
+DETECT_EOF
+```
+
+**Options:**
+
+| Flag             | Description                                     |
+| ---------------- | ----------------------------------------------- |
+| `--landscape`    | Landscape orientation (default)                 |
+| `--portrait`     | Portrait orientation                            |
+| `--monospace`    | Use DejaVu Sans Mono - ideal for ASCII diagrams |
+| `--hide-details` | Hide `<details>` blocks from PDF                |
+| `-h, --help`     | Show help message                               |
+
+**Features:**
+
+- ✅ Auto-detects input file (if single .md exists)
+- ✅ Auto-detects bibliography (`references.bib`) and CSL files
+- ✅ Always uses production-proven LaTeX preamble from skill
+- ✅ Pre-flight checks (pandoc, xelatex, files exist)
+- ✅ Post-build validation (file size, page count)
+- ✅ Code blocks stay on same page (no splitting across pages)
+- ✅ Lua filter to hide `<details>` blocks from PDF output
+
+### Landscape PDF (Quick Command)
+
+For landscape PDFs with blue hyperlinks (no build-pdf.sh dependency):
+
+```bash
+pandoc file.md -o file.pdf \
+  --pdf-engine=xelatex \
+  -V geometry:a4paper,landscape \
+  -V geometry:margin=1in \
+  -V fontsize=11pt \
+  -V mainfont="DejaVu Sans" \
+  -V colorlinks=true \
+  -V linkcolor=blue \
+  -V urlcolor=blue \
+  --toc --toc-depth=2 \
+  --number-sections
+```
+
+**Use landscape for**: Wide data tables, comparison matrices, technical docs with code blocks.
+
+### Manual Command (With LaTeX Preamble)
+
+```bash
+/usr/bin/env bash << 'SKILL_SCRIPT_EOF'
+pandoc document.md \
+  -o document.pdf \
+  --pdf-engine=xelatex \
+  --toc \
+  --toc-depth=3 \
+  --number-sections \
+  -V geometry:margin=1in \
+  -V mainfont="DejaVu Sans" \
+  -H "${SKILL_ROOT}/assets/table-spacing-template.tex"
+SKILL_SCRIPT_EOF
+```
+
+---
+
+## ASCII Diagrams
+
+ASCII diagrams need consistent character alignment to survive PDF rendering: use box-drawing characters consistently and keep every row the same width.
+
+**Also important**: Keep annotations OUTSIDE code blocks. Don't add inline comments like `# contains: file1, file2` inside diagram code blocks - they break alignment.
+
+---
+
+## Hiding Content for PDF Output
+
+Use `--hide-details` to remove `<details>` blocks from PDF output. This is useful when:
+
+- **Diagram source blocks**: Keep source in markdown for diagram regeneration, but hide from printed PDFs
+- **Technical implementation notes**: Show in web/markdown view, hide from printed handouts
+- **Collapsible sections**: HTML `<details>` tags don't render as collapsible in PDF
+
+**Usage:**
+
+```bash
+./build-pdf.sh --hide-details document.md
+```
+
+**Markdown pattern:**
+
+````markdown
+## My Section
+
+```diagram
+┌─────┐     ┌─────┐
+│ Box │ ──> │ Box │
+└─────┘     └─────┘
+```
+````
+
+<details>
+<summary>diagram source</summary>
+
+```
+[Box] -> [Box]
+```
+
+</details>
+```
+
+With `--hide-details`, the entire `<details>` block is stripped from PDF output while remaining visible in markdown/HTML.
+
+---
+
+## Verification Checklist
+
+Before considering a PDF "done", verify:
+
+**Pre-Generation:**
+
+- [ ] No manual section numbering in markdown (use `--number-sections`)
+- [ ] Annotations are outside code blocks, not inside
+
+**Post-Generation:**
+
+- [ ] Open PDF and visually inspect each page
+- [ ] Verify diagrams don't break across pages
+- [ ] Check section numbering is correct (no "1. 1. Title" duplication)
+- [ ] Confirm bullet lists render as bullets, not inline dashes
+
+**Pre-Print:**
+
+- [ ] Get user approval before printing
+- [ ] Confirm orientation preference (landscape/portrait)
+- [ ] Confirm duplex preference (one-sided/two-sided)
+
+---
+
+## Printing Workflow
+
+Always let the user review the PDF before printing.
+
+**Open for review:**
+
+```bash
+open output.pdf
+```
+
+**Print one-sided (simplex):**
+
+```bash
+lpr -P "PRINTER_NAME" -o Duplex=None output.pdf
+```
+
+**Print two-sided (duplex):**
+
+```bash
+lpr -P "PRINTER_NAME" -o Duplex=DuplexNoTumble output.pdf  # Long-edge binding
+lpr -P "PRINTER_NAME" -o Duplex=DuplexTumble output.pdf    # Short-edge binding
+```
+
+**Find printer name:**
+
+```bash
+lpstat -p -d
+```
+
+**Never print without user approval** - this wastes paper if issues exist.
+
+---
+
+## Reference Documentation
+
+For detailed information, see:
+
+- [Core Development Principles](#source-b8a0564b986eccb9) - **START HERE** - Universal principles learned from production failures
+- [Markdown for PDF](#source-d71dc954b02b2943) - Markdown structure patterns for clean landscape PDFs
+- [YAML Front Matter Structure](#source-383651b101d2fef0) - YAML metadata patterns
+- [LaTeX Customization](#source-13f6042be43ebd27) - Preamble and table formatting
+- [Bibliography & Citations](#source-55375d533e144346) - BibTeX and CSL styles
+- [Document Patterns](#source-6eed5dd42f56298f) - Document type templates
+- [Troubleshooting](#source-884b1244c15b65d4) - Common issues and fixes
+
+---
+
+## Troubleshooting
+
+| Issue                         | Cause                        | Solution                                          |
+| ----------------------------- | ---------------------------- | ------------------------------------------------- |
+| Font not found                | DejaVu Sans not installed    | `brew install font-dejavu`                        |
+| xelatex not found             | MacTeX not installed         | `brew install --cask mactex`                      |
+| Table breaks across pages     | Missing longtable package    | Include table-spacing-template.tex preamble       |
+| Double section numbers        | Manual numbering in markdown | Remove manual numbers, use --number-sections only |
+| Bullet list renders as dashes | Markdown formatting issue    | Check for proper blank lines before lists         |
+| Bibliography not rendering    | Missing references.bib       | Create .bib file or remove --bibliography flag    |
+| PDF file size too large       | Embedded fonts               | Use --pdf-engine-opt=-dEmbedAllFonts=false        |
+
+## Post-Execution Reflection
+
+After this skill completes, check before closing:
+
+1. **Did the command succeed?** — If not, fix the instruction or error table that caused the failure.
+2. **Did parameters or output change?** — If the underlying tool's interface drifted, update Usage examples and Parameters table to match.
+3. **Was a workaround needed?** — If you had to improvise (different flags, extra steps), update this SKILL.md so the next invocation doesn't need the same workaround.
+
+Only update if the issue is real and reproducible — not speculative.
+
+
+---
+
+<a id="source-493fc31a7cdee6db"></a>
+
+## 来源文件：skills/pdf-process-mineru/SKILL.md
+
+---
+name: pdf-process-mineru
+description: PDF document parsing tool based on local MinerU, supports converting PDF to Markdown, JSON, and other machine-readable formats.
+---
+
+`SKILL_ROOT` means the actual directory containing this SKILL.md. The script is bundled at `script/pdf_parser.py`; MinerU and its runtime/models are separate dependencies.
+
+
+## Tool List
+
+### 1. pdf_to_markdown
+
+Convert PDF documents to Markdown format, preserving document structure, formulas, tables, and images.
+
+**Description**: Use MinerU to parse PDF documents and output in Markdown format, supporting OCR, formula recognition, table extraction, and other features.
+
+**Parameters**:
+- `file_path` (string, required): Absolute path to the PDF file
+- `output_dir` (string, required): Absolute path to the output directory
+- `backend` (string, optional): Parsing backend, options: `hybrid-auto-engine` (default), `pipeline`, `vlm-auto-engine`
+- `language` (string, optional): OCR language code, such as `en` (English), `ch` (Chinese), `ja` (Japanese), etc., defaults to auto-detection
+- `enable_formula` (boolean, optional): Whether to enable formula recognition, defaults to true
+- `enable_table` (boolean, optional): Whether to enable table extraction, defaults to true
+- `start_page` (integer, optional): Start page number (starting from 0), defaults to 0
+- `end_page` (integer, optional): End page number (starting from 0), defaults to -1 meaning parse all pages
+
+**Return Value**:
+```json
+{
+  "success": true,
+  "output_path": "/path/to/output",
+  "markdown_content": "Converted Markdown content...",
+  "images": ["List of image paths"],
+  "tables": ["List of table information"],
+  "formula_count": 10
+}
+```
+
+**Examples**:
+```bash
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_markdown", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output"}}'
+
+# Use specific backend
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_markdown", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output", "backend": "pipeline"}}'
+
+# Parse specific pages
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_markdown", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output", "start_page": 0, "end_page": 5}}'
+```
+
+---
+
+### 2. pdf_to_json
+
+Convert PDF documents to JSON format, including detailed layout and structural information.
+
+**Description**: Use MinerU to parse PDF documents and output in JSON format, containing structured information such as text blocks, images, tables, formulas, etc.
+
+**Parameters**:
+- `file_path` (string, required): Absolute path to the PDF file
+- `output_dir` (string, required): Absolute path to the output directory
+- `backend` (string, optional): Parsing backend, options: `hybrid-auto-engine` (default), `pipeline`, `vlm-auto-engine`
+- `language` (string, optional): OCR language code, such as `en` (English), `ch` (Chinese), `ja` (Japanese), etc., defaults to auto-detection
+- `enable_formula` (boolean, optional): Whether to enable formula recognition, defaults to true
+- `enable_table` (boolean, optional): Whether to enable table extraction, defaults to true
+- `start_page` (integer, optional): Start page number (starting from 0), defaults to 0
+- `end_page` (integer, optional): End page number (starting from 0), defaults to -1 meaning parse all pages
+
+**Return Value**:
+```json
+{
+  "success": true,
+  "output_path": "/path/to/output.json",
+  "pages": [
+    {
+      "page_no": 0,
+      "page_size": [595, 842],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Text content",
+          "bbox": [x, y, x, y]
+        }
+      ],
+      "images": [],
+      "tables": [],
+      "formulas": []
+    }
+  ],
+  "metadata": {
+    "total_pages": 10,
+    "author": "Author",
+    "title": "Title"
+  }
+}
+```
+
+**Examples**:
+```bash
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_json", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output"}}'
+
+# Use specific backend and language
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_json", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output", "backend": "hybrid-auto-engine", "language": "ch"}}'
+```
+
+---
+
+## Installation Instructions
+
+### 1. Install MinerU
+
+```bash
+# Update pip and install uv
+pip install --upgrade pip
+pip install uv
+
+# Install MinerU (including all features)
+uv pip install -U "mineru[all]"
+```
+
+### 2. Verify Installation
+
+```bash
+# Check if MinerU is installed successfully
+mineru --version
+
+# Test basic functionality
+mineru --help
+```
+
+### 3. System Requirements
+
+- **Python Version**: 3.10-3.13
+- **Operating System**: Linux / Windows / macOS 14.0+
+- **Memory**:
+  - Using `pipeline` backend: minimum 16GB, recommended 32GB+
+  - Using `hybrid/vlm` backend: minimum 16GB, recommended 32GB+
+- **Disk Space**: minimum 20GB (SSD recommended)
+- **GPU** (optional):
+  - `pipeline` backend: supports CPU-only
+  - `hybrid/vlm` backend: requires NVIDIA GPU (Volta architecture and above) or Apple Silicon
+
+## Use Cases
+
+1. **Academic Paper Parsing**: Extract structured content such as formulas, tables, and images
+2. **Technical Document Conversion**: Convert PDF documents to Markdown for version control and online publishing
+3. **OCR Processing**: Process scanned PDFs and garbled PDFs
+4. **Multilingual Documents**: Supports OCR recognition for 109 languages
+5. **Batch Processing**: Batch convert multiple PDF documents
+
+## Backend Selection Recommendations
+
+- **hybrid-auto-engine** (default): Balanced accuracy and speed, suitable for most scenarios
+- **pipeline**: Suitable for CPU-only environments, best compatibility
+- **vlm-auto-engine**: Highest accuracy, requires GPU acceleration
+
+## Notes
+
+1. **File Paths**: All paths must be absolute paths
+2. **Output Directory**: Non-existent directories will be created automatically
+3. **Performance**: Using GPU can significantly improve parsing speed
+4. **Page Numbers**: Page numbers start counting from 0
+5. **Memory**: Processing large documents may consume more memory
+
+## Troubleshooting
+
+### Common Issues
+
+1. **Installation Failure**:
+   - Ensure using Python 3.10-3.13
+   - Windows only supports Python 3.10-3.12 (ray does not support 3.13)
+   - Using `uv pip install` can resolve most dependency conflicts
+
+2. **Insufficient Memory**:
+   - Use `pipeline` backend
+   - Limit parsing pages: `start_page` and `end_page`
+   - Reduce virtual memory allocation
+
+3. **Slow Parsing Speed**:
+   - Enable GPU acceleration
+   - Use `hybrid-auto-engine` backend
+   - Disable unnecessary features (formulas, tables)
+
+4. **Low OCR Accuracy**:
+   - Specify the correct document language
+   - Ensure the backend supports OCR (use `pipeline` or `hybrid-*`)
+
+## Related Resources
+
+- MinerU Official Documentation: https://opendatalab.github.io/MinerU/
+- MinerU GitHub: https://github.com/opendatalab/MinerU
+- Online Demo: https://mineru.net/
+
+
+---
+
+<a id="source-4fa9e9f7522c7109"></a>
+
+## 来源文件：skills/pdf-process-mineru/SKILL_zh.md
+
+---
+name: pdf-process-mineru
+description: 基于本地 MinerU 的 PDF 文档解析工具，支持将 PDF 转换为 Markdown、JSON 等机器可读格式。
+---
+
+## 工具列表
+
+### 1. pdf_to_markdown
+
+将 PDF 文档转换为 Markdown 格式，保留文档结构、公式、表格和图片。
+
+**描述**: 使用 MinerU 解析 PDF 文档，输出为 Markdown 格式，支持 OCR、公式识别、表格提取等功能。
+
+**参数**:
+- `file_path` (string, required): PDF 文件的绝对路径
+- `output_dir` (string, required): 输出目录的绝对路径
+- `backend` (string, optional): 解析后端，可选值：`hybrid-auto-engine`(默认)、`pipeline`、`vlm-auto-engine`
+- `language` (string, optional): OCR 语言代码，如 `en`(英语)、`ch`(中文)、`ja`(日语) 等，默认为自动检测
+- `enable_formula` (boolean, optional): 是否启用公式识别，默认为 true
+- `enable_table` (boolean, optional): 是否启用表格提取，默认为 true
+- `start_page` (integer, optional): 起始页码（从 0 开始），默认为 0
+- `end_page` (integer, optional): 结束页码（从 0 开始），默认为 -1 表示解析所有页面
+
+**返回值**:
+```json
+{
+  "success": true,
+  "output_path": "/path/to/output",
+  "markdown_content": "转换后的 Markdown 内容...",
+  "images": ["图片路径列表"],
+  "tables": ["表格信息列表"],
+  "formula_count": 10
+}
+```
+
+**示例**:
+```bash
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_markdown", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output"}}'
+
+# 使用特定后端
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_markdown", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output", "backend": "pipeline"}}'
+
+# 解析特定页面
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_markdown", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output", "start_page": 0, "end_page": 5}}'
+```
+
+---
+
+### 2. pdf_to_json
+
+将 PDF 文档转换为 JSON 格式，包含详细的布局和结构信息。
+
+**描述**: 使用 MinerU 解析 PDF 文档，输出为 JSON 格式，包含文本块、图片、表格、公式等结构化信息。
+
+**参数**:
+- `file_path` (string, required): PDF 文件的绝对路径
+- `output_dir` (string, required): 输出目录的绝对路径
+- `backend` (string, optional): 解析后端，可选值：`hybrid-auto-engine`(默认)、`pipeline`、`vlm-auto-engine`
+- `language` (string, optional): OCR 语言代码，如 `en`(英语)、`ch`(中文)、`ja`(日语) 等，默认为自动检测
+- `enable_formula` (boolean, optional): 是否启用公式识别，默认为 true
+- `enable_table` (boolean, optional): 是否启用表格提取，默认为 true
+- `start_page` (integer, optional): 起始页码（从 0 开始），默认为 0
+- `end_page` (integer, optional): 结束页码（从 0 开始），默认为 -1 表示解析所有页面
+
+**返回值**:
+```json
+{
+  "success": true,
+  "output_path": "/path/to/output.json",
+  "pages": [
+    {
+      "page_no": 0,
+      "page_size": [595, 842],
+      "blocks": [
+        {
+          "type": "text",
+          "text": "文本内容",
+          "bbox": [x, y, x, y]
+        }
+      ],
+      "images": [],
+      "tables": [],
+      "formulas": []
+    }
+  ],
+  "metadata": {
+    "total_pages": 10,
+    "author": "作者",
+    "title": "标题"
+  }
+}
+```
+
+**示例**:
+```bash
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_json", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output"}}'
+
+# 使用特定后端和语言
+python "$SKILL_ROOT/script/pdf_parser.py" \
+  '{"name": "pdf_to_json", "arguments": {"file_path": "/path/to/document.pdf", "output_dir": "/path/to/output", "backend": "hybrid-auto-engine", "language": "ch"}}'
+```
+
+---
+
+## 安装说明
+
+### 1. 安装 MinerU
+
+```bash
+# 更新 pip 并安装 uv
+pip install --upgrade pip
+pip install uv
+
+# 安装 MinerU（包含所有功能）
+uv pip install -U "mineru[all]"
+```
+
+### 2. 验证安装
+
+```bash
+# 检查 MinerU 是否安装成功
+mineru --version
+
+# 测试基本功能
+mineru --help
+```
+
+### 3. 系统要求
+
+- **Python 版本**: 3.10-3.13
+- **操作系统**: Linux / Windows / macOS 14.0+
+- **内存**:
+  - 使用 `pipeline` 后端：最少 16GB，推荐 32GB+
+  - 使用 `hybrid/vlm` 后端：最少 16GB，推荐 32GB+
+- **磁盘空间**: 最少 20GB（SSD 推荐）
+- **GPU**（可选）:
+  - `pipeline` 后端：支持纯 CPU
+  - `hybrid/vlm` 后端：需要 NVIDIA GPU（Volta 架构及以上）或 Apple Silicon
+
+## 使用场景
+
+1. **学术论文解析**: 提取公式、表格、图片等结构化内容
+2. **技术文档转换**: 将 PDF 文档转换为 Markdown 以便于版本控制和在线发布
+3. **OCR 处理**: 处理扫描 PDF 和乱码 PDF
+4. **多语言文档**: 支持 109 种语言的 OCR 识别
+5. **批量处理**: 批量转换多个 PDF 文档
+
+## 后端选择建议
+
+- **hybrid-auto-engine** (默认): 平衡准确率和速度，适合大多数场景
+- **pipeline**: 适合纯 CPU 环境，兼容性最好
+- **vlm-auto-engine**: 最高准确率，需要 GPU 加速
+
+## 注意事项
+
+1. **文件路径**: 所有路径必须是绝对路径
+2. **输出目录**: 会自动创建不存在的目录
+3. **性能**: 使用 GPU 可显著提升解析速度
+4. **页码**: 页码从 0 开始计数
+5. **内存**: 处理大型文档时可能占用较多内存
+
+## 故障排除
+
+### 常见问题
+
+1. **安装失败**:
+   - 确保使用 Python 3.10-3.13
+   - Windows 上仅支持 Python 3.10-3.12（ray 不支持 3.13）
+   - 使用 `uv pip install` 可以解决大部分依赖冲突
+
+2. **内存不足**:
+   - 使用 `pipeline` 后端
+   - 限制解析页数：`start_page` 和 `end_page`
+   - 减少虚拟显存分配
+
+3. **解析速度慢**:
+   - 启用 GPU 加速
+   - 使用 `hybrid-auto-engine` 后端
+   - 禁用不需要的功能（公式、表格）
+
+4. **OCR 准确率低**:
+   - 指定正确的文档语言
+   - 确保后端支持 OCR（使用 `pipeline` 或 `hybrid-*`）
+
+## 相关资源
+
+- MinerU 官方文档: https://opendatalab.github.io/MinerU/
+- MinerU GitHub: https://github.com/opendatalab/MinerU
+- 在线体验: https://mineru.net/
 
 
 ---
