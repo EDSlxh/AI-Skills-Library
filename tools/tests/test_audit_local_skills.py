@@ -35,7 +35,7 @@ class PersonalSkillAuditTests(unittest.TestCase):
     def run_audit(self):
         output=StringIO()
         with patch.object(audit_module,'ROOT',self.root),patch.object(audit_module.Path,'home',return_value=self.user),redirect_stdout(output):
-            code=audit_module.audit(self.layout)
+            code=audit_module.audit(self.layout, installed_root=self.root)
         return code,json.loads(output.getvalue())
 
     def test_distinct_linear_is_not_a_duplicate(self):

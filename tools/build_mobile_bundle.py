@@ -9,8 +9,15 @@ from urllib.parse import quote, urlsplit
 
 
 def build(root):
+    def included(path):
+        name = path.name.upper().replace("-", "_")
+        return path.is_file() and (
+            (path.suffix == ".md" and path.name != "README.md")
+            or (path.suffix in ("", ".txt") and name.startswith(("LICENSE", "NOTICE", "THIRD_PARTY_NOTICES")))
+        )
+
     paths = [root / "SKILLS.md"] + sorted(
-        path for path in (root / "skills").rglob("*.md") if path.name != "README.md"
+        path for path in (root / "skills").rglob("*") if included(path)
     )
     anchors = {path.resolve(): "source-" + hashlib.sha256(path.relative_to(root).as_posix().encode("utf-8")).hexdigest()[:16] for path in paths}
     sections = []

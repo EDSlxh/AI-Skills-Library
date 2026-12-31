@@ -9,3 +9,7 @@ node_modules/
 !.env.example
 
 .local/
+
+/backups/
+/backups/2026-12-15-codex-dedup/
+/plugins/agent-reach-companion/

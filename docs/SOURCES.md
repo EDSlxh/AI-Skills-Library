@@ -1,47 +1,59 @@
 # 来源、许可与兼容性
 
-以下是收录时可核对的来源信息，不是对所有内容的统一再授权。未提供固定上游版本的本地包，以 catalog/content-lock.json 的内容哈希定位。
+下表记录公开目录的实际发布边界。固定版本的逐文件来源及修改声明见 [来源清单](../catalog/third-party-sources.json)。历史中已有的其他包按远端父树保留。
 
-| 技能 | 来源 | 许可记录 | 依赖类型 |
+| 技能 | 来源 | 许可与范围 |
 | --- | --- | --- |
-| [agent-reach](../skills/agent-reach/SKILL.md) | [来源](https://github.com/Panniantong/Agent-Reach/tree/v1.6.1) | MIT; skills/agent-reach/LICENSE | cli-dependent |
-| [ai-study-hero](../skills/ai-study-hero/SKILL.md) | 本机独立安装版本；来源记录待补充 | 入口声明 MIT；本地包未附完整许可证文本 | scripts-dependent |
-| [android-app-engineering](../skills/android-app-engineering/SKILL.md) | 本机独立安装版本；来源记录待补充 | 原仓库内容；未统一再许可 | methodology |
-| [archify](../skills/archify/SKILL.md) | [来源](https://github.com/tt-a1i/archify) | MIT and bundled third-party notices | scripts-dependent |
-| [claude-guardian](../skills/claude-guardian/SKILL.md) | 本机独立安装版本；来源记录待补充 | GPL-3.0 text bundled; source materials retain their individual notices | scripts-dependent |
-| [codex-remote-recovery](../skills/codex-remote-recovery/SKILL.md) | 本机独立安装版本；来源记录待补充 | 原仓库内容；未统一再许可 | target-specific |
-| [geo-sleuth](../skills/geo-sleuth/SKILL.md) | [来源](https://github.com/EDSlxh/AI-Skills-Library/blob/main/skills/geo-sleuth/UPSTREAM.md) | MIT; bundled LICENSE and UPSTREAM.md | scripts-dependent |
-| [grilling](../skills/grilling/SKILL.md) | 本机独立安装版本；来源记录待补充 | 原仓库中文适配；未统一再许可 | methodology |
-| [knowledge-maturity](../skills/knowledge-maturity/SKILL.md) | 本机独立安装版本；来源记录待补充 | 随 ai-study-hero 收录；未单独声明 | scripts-dependent |
-| [learn-scientifically](../skills/learn-scientifically/SKILL.md) | 原仓库保留 | 保留远端原内容；未统一再许可 | methodology |
-| [learn-video](../skills/learn-video/SKILL.md) | 原仓库保留 | 保留远端原内容；未统一再许可 | adapter-dependent |
-| [learning-cards](../skills/learning-cards/SKILL.md) | 原仓库保留 | 保留远端原内容；未统一再许可 | adapter-dependent |
-| [ledger-data-sync](../skills/ledger-data-sync/SKILL.md) | 本机独立安装版本；来源记录待补充 | 原仓库内容；未统一再许可 | methodology |
-| [officecli](../skills/officecli/SKILL.md) | [来源](https://officecli.ai) | 本地入口未声明；上游许可另查 | cli-dependent |
-| [orca-cli](../skills/orca-cli/SKILL.md) | [来源](https://orca.dev/docs) | 本地入口未声明 | cli-dependent |
-| [orca-computer-use](../skills/orca-computer-use/SKILL.md) | [来源](https://orca.dev/docs) | 本地入口未声明 | cli-dependent |
-| [orca-linear](../skills/orca-linear/SKILL.md) | [来源](https://orca.dev/docs) | 本地入口未声明 | cli-dependent |
-| [orchestration](../skills/orchestration/SKILL.md) | [来源](https://orca.dev/docs) | 本地入口未声明 | cli-dependent |
-| [reach-research](../skills/reach-research/SKILL.md) | 本机独立安装版本；来源记录待补充 | 原仓库内容；未统一再许可 | adapter-dependent |
-| [requirement-to-plan](../skills/requirement-to-plan/SKILL.md) | 本机独立安装版本；来源记录待补充 | 原仓库内容；未统一再许可 | methodology |
-| [test-debug-review](../skills/test-debug-review/SKILL.md) | 本机独立安装版本；来源记录待补充 | 原仓库内容；未统一再许可 | methodology |
-| [transaction-screenshot-ocr](../skills/transaction-screenshot-ocr/SKILL.md) | 本机独立安装版本；来源记录待补充 | 原仓库内容；未统一再许可 | methodology |
-## 收录说明
+| [agent-reach](../skills/agent-reach/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [anki-card-generator](../skills/anki-card-generator/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [archify](../skills/archify/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [cnki-scholar](../skills/cnki-scholar/SKILL.md) | [1.0.0 · shaopanguo](https://clawhub.ai/shaopanguo/skills/cnki-scholar) | MIT-0 · [LICENSE](../skills/cnki-scholar/LICENSE) |
+| [code-review](../skills/code-review/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/code-review/SKILL.md) | MIT · [LICENSE](../skills/code-review/LICENSE) |
+| [codebase-design](../skills/codebase-design/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/codebase-design/SKILL.md) | MIT · [LICENSE](../skills/codebase-design/LICENSE) |
+| [concise-gemini-coding](../skills/concise-gemini-coding/SKILL.md) | 项目本地原创登记与 Git 记录 | 保留现行入口和随包资源；外部工具依赖由各上游分发 |
+| [diagnosing-bugs](../skills/diagnosing-bugs/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/diagnosing-bugs/SKILL.md) | MIT · [LICENSE](../skills/diagnosing-bugs/LICENSE) |
+| [domain-modeling](../skills/domain-modeling/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/domain-modeling/SKILL.md) | MIT · [LICENSE](../skills/domain-modeling/LICENSE) |
+| [ego-browser](../skills/ego-browser/SKILL.md) | [citrolabs/ego-lite · 98d33c9de9d3](https://raw.githubusercontent.com/citrolabs/ego-lite/98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f/skills/ego-browser/SKILL.md) | MIT · [LICENSE](../skills/ego-browser/LICENSE) |
+| [grill-with-docs](../skills/grill-with-docs/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/grill-with-docs/SKILL.md) | MIT · [LICENSE](../skills/grill-with-docs/LICENSE) |
+| [grilling](../skills/grilling/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [handoff](../skills/handoff/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/handoff/SKILL.md) | MIT · [LICENSE](../skills/handoff/LICENSE) |
+| [impeccable](../skills/impeccable/SKILL.md) | [pbakaus/impeccable · c4cd1924c389](https://raw.githubusercontent.com/pbakaus/impeccable/c4cd1924c389f68d37c687d9c2bbf13f12547c41/.agents/skills/impeccable/SKILL.md) | Apache-2.0 · [LICENSE](../skills/impeccable/LICENSE) · [LICENSE-frontend-design](../skills/impeccable/LICENSE-frontend-design) · [LICENSE-modern-screenshot](../skills/impeccable/LICENSE-modern-screenshot) · [LICENSE-platform-design-skills](../skills/impeccable/LICENSE-platform-design-skills) · [NOTICE.md](../skills/impeccable/NOTICE.md) · [REDISTRIBUTION.md](../skills/impeccable/REDISTRIBUTION.md) |
+| [implement](../skills/implement/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/implement/SKILL.md) | MIT · [LICENSE](../skills/implement/LICENSE) |
+| [implement-spec](../skills/implement-spec/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/implement-spec/SKILL.md) | MIT · [LICENSE](../skills/implement-spec/LICENSE) |
+| [improve-codebase-architecture](../skills/improve-codebase-architecture/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/improve-codebase-architecture/SKILL.md) | MIT · [LICENSE](../skills/improve-codebase-architecture/LICENSE) |
+| [knowledge-maturity](../skills/knowledge-maturity/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [learn-scientifically](../skills/learn-scientifically/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [learn-video](../skills/learn-video/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [learning-cards](../skills/learning-cards/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [officecli](../skills/officecli/SKILL.md) | [iOfficeAI/OfficeCLI · 47dd1fa03207](https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/47dd1fa032077f41f2edc1e138fba265feb18bd9/skills/officecli/SKILL.md) | Apache-2.0 · [LICENSE](../skills/officecli/LICENSE) · [NOTICE](../skills/officecli/NOTICE) · [THIRD-PARTY-NOTICES.txt](../skills/officecli/THIRD-PARTY-NOTICES.txt) |
+| [orca-cli](../skills/orca-cli/SKILL.md) | [stablyai/orca · d402217fce77](https://raw.githubusercontent.com/stablyai/orca/d402217fce77f07de1e8871f1fa0a38eb6c1bc4e/skills/orca-cli/SKILL.md) | MIT · [LICENSE](../skills/orca-cli/LICENSE) |
+| [orca-computer-use](../skills/orca-computer-use/SKILL.md) | [stablyai/orca · d402217fce77](https://raw.githubusercontent.com/stablyai/orca/d402217fce77f07de1e8871f1fa0a38eb6c1bc4e/skills/orca-computer-use/SKILL.md) | MIT · [LICENSE](../skills/orca-computer-use/LICENSE) |
+| [orca-linear](../skills/orca-linear/SKILL.md) | [stablyai/orca · d402217fce77](https://raw.githubusercontent.com/stablyai/orca/d402217fce77f07de1e8871f1fa0a38eb6c1bc4e/skills/orca-linear/SKILL.md) | MIT · [LICENSE](../skills/orca-linear/LICENSE) |
+| [orchestration](../skills/orchestration/SKILL.md) | [stablyai/orca · d402217fce77](https://raw.githubusercontent.com/stablyai/orca/d402217fce77f07de1e8871f1fa0a38eb6c1bc4e/skills/orchestration/SKILL.md) | MIT · [LICENSE](../skills/orchestration/LICENSE) |
+| [pandoc-pdf-generation](../skills/pandoc-pdf-generation/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [pdf-process-mineru](../skills/pdf-process-mineru/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [prototype](../skills/prototype/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/prototype/SKILL.md) | MIT · [LICENSE](../skills/prototype/LICENSE) |
+| [reach-research](../skills/reach-research/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [requirement-to-plan](../skills/requirement-to-plan/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [research](../skills/research/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/research/SKILL.md) | MIT · [LICENSE](../skills/research/LICENSE) |
+| [retro](../skills/retro/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/retro/SKILL.md) | MIT · [LICENSE](../skills/retro/LICENSE) |
+| [setup-matt-pocock-skills](../skills/setup-matt-pocock-skills/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/setup-matt-pocock-skills/SKILL.md) | MIT · [LICENSE](../skills/setup-matt-pocock-skills/LICENSE) |
+| [start-workflow](../skills/start-workflow/SKILL.md) | 项目本地原创登记与 Git 记录 | 保留现行入口和随包资源；外部工具依赖由各上游分发 |
+| [tdd](../skills/tdd/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/tdd/SKILL.md) | MIT · [LICENSE](../skills/tdd/LICENSE) |
+| [teach](../skills/teach/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/teach/SKILL.md) | MIT · [LICENSE](../skills/teach/LICENSE) |
+| [test-debug-review](../skills/test-debug-review/SKILL.md) | 沿用远端父树 | 包文件保持已有字节和声明 |
+| [to-questionnaire](../skills/to-questionnaire/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/to-questionnaire/SKILL.md) | MIT · [LICENSE](../skills/to-questionnaire/LICENSE) |
+| [to-spec](../skills/to-spec/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/to-spec/SKILL.md) | MIT · [LICENSE](../skills/to-spec/LICENSE) |
+| [to-tickets](../skills/to-tickets/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/to-tickets/SKILL.md) | MIT · [LICENSE](../skills/to-tickets/LICENSE) |
+| [triage](../skills/triage/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/triage/SKILL.md) | MIT · [LICENSE](../skills/triage/LICENSE) |
+| [wait-what](../skills/wait-what/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/wait-what/SKILL.md) | MIT · [LICENSE](../skills/wait-what/LICENSE) |
+| [wayfinder](../skills/wayfinder/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/wayfinder/SKILL.md) | MIT · [LICENSE](../skills/wayfinder/LICENSE) |
+| [wizard](../skills/wizard/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/engineering/wizard/SKILL.md) | MIT · [LICENSE](../skills/wizard/LICENSE) |
+| [writing-for-agents](../skills/writing-for-agents/SKILL.md) | [mattpocock/skills · 558baad362af](https://raw.githubusercontent.com/mattpocock/skills/558baad362af1352fb24c7998d758ba15ed8d581/skills/productivity/writing-for-agents/SKILL.md) | MIT · [LICENSE](../skills/writing-for-agents/LICENSE) |
 
-Agent Reach 为 1.6.1 的技能入口与三个引用，附其 v1.6.1 上游 MIT LICENSE；不收录已安装程序、浏览器配置与网站会话。Archify 的 skill-release.json 声明版本 3.2.0，保留 LICENSE、THIRD_PARTY_NOTICES 和资源自带许可。geo-sleuth 保留已有 UPSTREAM.md 和 LICENSE。claude-guardian 保留 GPL-3.0 文本及 sources/manifest.json 中的各资料声明，资料声明不替代第三方条款。
+## 公开包与安装版本
 
-未把 Codex 系统技能、官方商业/服务插件缓存整包收录。它们属于各自安装与分发渠道，原有盘点不能当作可移植技能发布包清单。
-
-knowledge-maturity 原来是 ai-study-hero 内嵌入口，现独立收录且统一了 frontmatter。母技能保留内嵌运行模块，但不再保留嵌套 SKILL.md，避免重复发现；两个包可分别安装，模块来源相同。
-
-reach-research 的个人浏览器名与固定本机路径已改为明确的当前环境配置；独立 MCP 与只读包装器不随库提供。geo-sleuth 的文档资源变量改为 SKILL_ROOT，可由任意宿主解析。除这些包装规范化，不把本地旧版替换成不同的上游新版。
-
-## 本地包缺少的上游附件
-
-ai-study-hero 本地独立包未包含上游 SPEC.md、docs/target-audience.md 与四张家长指南示意插图。已将无效链接改为明确的缺失说明，保留图注；没有生成或冒充这些附件。claude-guardian 的历史资料 S04 内 LICENSE/CONTRIBUTING 相对链接已指回该资料注明的上游仓库，并更新随包来源记录。Archify 文中的 /abs/path/ 是交付链接语法示例，不是本库附件。
-
-## 本次保留的 Qoder CN 独有技能
-
-- **anki-card-generator**：[来源](https://github.com/majiayu000/claude-skill-registry-data/tree/main/data/anki-card-generator-niracler-skill)；保留本地 metadata.json 来源；本地包未附许可证。text reasoning; optional Anki/simple-anki-sync import workflow。
-- **pandoc-pdf-generation**：[来源](https://github.com/terrylica/cc-skills/tree/main/plugins/doc-tools/skills/pandoc-pdf-generation)；保留本地技能及资源；本地包未附独立许可证。Bash, Pandoc, XeLaTeX and needed fonts; bundled shell/LaTeX/Lua assets。
-- **pdf-process-mineru**：[来源](https://github.com/openclaw/skills/commit/4144bd1feecc70741c9e1c619240ba52b7a67777)；保留 _meta.json 中的作者与版本来源；本地包未附独立许可证。Python and installed MinerU/runtime/models; local script/pdf_parser.py。
+- ego-browser 为固定公开 2.3.0。完整安装按 [ego lite 官方入口](https://lite.ego.app/download?auto=1) 获取。公开包未覆盖安装版独有的 MCP 回退文档、Windows 管理员终端说明和签名安装器。
+- Impeccable 为固定 4.9.0 的技能与配套文本。使用启动器按随包校验表获取 [官方引擎 0.1.23](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.23)。适用衍生来源与许可见 [分发说明](../skills/impeccable/REDISTRIBUTION.md)。
+- Matt Pocock 技能采用固定公开版本。14 份入口保留 Claude Code 原生手动调用字段，其中两份保留原版参数提示。仓库仅对固定路径和原始摘要启用格式校验投影。严格只接收 Agent Skills 标准字段的其他宿主可能拒绝这 14 份原件。
+- 已退役的目录和恢复资料移出当前树。历史提交和既有历史披露仍保留。

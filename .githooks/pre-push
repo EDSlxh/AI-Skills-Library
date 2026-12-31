@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+# Preserve Git pre-push stdin for the shared checker to inspect the outgoing refs.
+root=$(git rev-parse --show-toplevel)
+exec sh "$root/.githooks/pre-commit" --pre-push

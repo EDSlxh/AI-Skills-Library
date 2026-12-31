@@ -1,0 +1,2669 @@
+{
+  "schema_version": 1,
+  "coverage": "All files in the newly admitted or updated upstream packages. Existing inherited parent packages are outside this allowlist.",
+  "files": {
+    "skills/cnki-scholar/LICENSE": {
+      "kind": "canonical_license_text",
+      "source": "https://raw.githubusercontent.com/spdx/license-list-data/c4a7237ec8f4654e867546f9f409749300f1bf4c/json/details/MIT-0.json",
+      "revision": "c4a7237ec8f4654e867546f9f409749300f1bf4c",
+      "license": "MIT-0",
+      "byte_check": "SPDX licenseText field, final LF",
+      "sha256": "59746d6285ffa44bfc7ecada352aa5d6a20dc8eab418a60ce091cc739012c135"
+    },
+    "skills/cnki-scholar/SKILL.md": {
+      "kind": "registry_sha256",
+      "registry": "https://clawhub.ai/api/v1/skills/cnki-scholar/versions/1.0.0",
+      "registry_author": "shaopanguo",
+      "upstream_path": "SKILL.md",
+      "sha256": "ffb9a46dff2df4168fbb28d4b4c0570f335dc9019645fe178fe7d68d19e68fef",
+      "license": "MIT-0",
+      "notice_paths": [
+        "LICENSE"
+      ]
+    },
+    "skills/cnki-scholar/references/citation-formats.md": {
+      "kind": "registry_sha256",
+      "registry": "https://clawhub.ai/api/v1/skills/cnki-scholar/versions/1.0.0",
+      "registry_author": "shaopanguo",
+      "upstream_path": "references/citation-formats.md",
+      "sha256": "b313eb626150018423b2d63fe68b7d12787893306d5dafa178ebe6b3d6fff97d",
+      "license": "MIT-0",
+      "notice_paths": [
+        "LICENSE"
+      ]
+    },
+    "skills/cnki-scholar/references/openalex-fields.md": {
+      "kind": "registry_sha256",
+      "registry": "https://clawhub.ai/api/v1/skills/cnki-scholar/versions/1.0.0",
+      "registry_author": "shaopanguo",
+      "upstream_path": "references/openalex-fields.md",
+      "sha256": "e233ff19bbc424a476d67656bf8e39d85e1b4385e8c83dba159c975317850000",
+      "license": "MIT-0",
+      "notice_paths": [
+        "LICENSE"
+      ]
+    },
+    "skills/code-review/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/code-review/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/code-review/SKILL.md",
+      "upstream_blob": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81"
+    },
+    "skills/code-review/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/code-review/agents/openai.yaml",
+      "upstream_blob": "9076774ba327f49068db9273feceda03bfe940fa",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352"
+    },
+    "skills/codebase-design/DEEPENING.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/codebase-design/DEEPENING.md",
+      "upstream_blob": "cd94075cfd754d147555c5d747a16431ed4c7dd8",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "f3dd099ce99289bd213914d8ee3e2429b78309c3957ca4583f7659551b1d53c1"
+    },
+    "skills/codebase-design/DESIGN-IT-TWICE.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/codebase-design/DESIGN-IT-TWICE.md",
+      "upstream_blob": "aebdc9f8c05b40d7832de38e2fd8380e1e5507ac",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a"
+    },
+    "skills/codebase-design/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/codebase-design/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/codebase-design/SKILL.md",
+      "upstream_blob": "3f63c8146dd2604b419c929e9876b90c30d410e9",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2"
+    },
+    "skills/codebase-design/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/codebase-design/agents/openai.yaml",
+      "upstream_blob": "3180715edb37f6e96bec42f92f00169faa8886ef",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
+    },
+    "skills/diagnosing-bugs/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/diagnosing-bugs/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "upstream_blob": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "849198df88cdb65fd0d97236604c1fca7ff2f22d2f705f9724a800d0266b118d"
+    },
+    "skills/diagnosing-bugs/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/diagnosing-bugs/agents/openai.yaml",
+      "upstream_blob": "a13a755a77634ce61a649a3a0d905a66d3865b35",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "3e430dbe4334a87597488c060cb3dc3786bb00c9182877d6f5ec41f62490e90b"
+    },
+    "skills/diagnosing-bugs/scripts/hitl-loop.template.sh": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/diagnosing-bugs/scripts/hitl-loop.template.sh",
+      "upstream_blob": "243198464a8401a7ba1d63b3708fa43c3d067665",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "35103539fc36873eea36074769ad454f9379d6fc8b2dc0e26ce987fd3bfe5503"
+    },
+    "skills/domain-modeling/ADR-FORMAT.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/domain-modeling/ADR-FORMAT.md",
+      "upstream_blob": "274ca5e7f62aea2d3f08be4b10f2e7ebbd2295d6",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4"
+    },
+    "skills/domain-modeling/GLOSSARY-FORMAT.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md",
+      "upstream_blob": "09f5f79d9f625304e51ee93a1940167a582360c1",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6"
+    },
+    "skills/domain-modeling/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/domain-modeling/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/domain-modeling/SKILL.md",
+      "upstream_blob": "bf06c98006c3f43b739b7ae0a16f7a427e789392",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "52fa37ac49e192742ebb8b58fae5cc32d06f6a634b02ea6ea546afbd704778a3"
+    },
+    "skills/domain-modeling/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/domain-modeling/agents/openai.yaml",
+      "upstream_blob": "7f1522d2f11506ee205275ab7c282aa52366ecf6",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b"
+    },
+    "skills/ego-browser/LICENSE": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "ba089d2dbbd7767635cfbbbc876b9a1241bcc6ac",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "325b6f26ca9452fcfb81cc6f52e3889573a7c141e9d07ab35f678b7d95d48e52"
+    },
+    "skills/ego-browser/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/SKILL.md",
+      "upstream_blob": "c9ec48a046a3c6b8940c1c7a362604f298719672",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "d432beeff0dcb9ee21a7bc172c68afe0a4f9ebf9a12d2d4b7a1e4ce8b4f98ccb"
+    },
+    "skills/ego-browser/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/agents/openai.yaml",
+      "upstream_blob": "025d8eb4a62e8d52f6148198074ad001986390d4",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "81a941e83feb556827d72aa98d7bc97a909294e386ff9f6a1817de92e8767b89"
+    },
+    "skills/ego-browser/assets/composer-icon.png": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/assets/composer-icon.png",
+      "upstream_blob": "78dd4f51dda6bf07ef87a60bbeac95a67cbba3fb",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "2822b28752520f2a5506cb0693c8db2fd1ec0345806454b5f92d999b84b5bc1f"
+    },
+    "skills/ego-browser/assets/logo.png": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/assets/logo.png",
+      "upstream_blob": "87f0a2a33bad124aa65af13cdf289a68bd9c3f1c",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "cec732e29ea3b03d8920b28d912306f43651186dc2f4a488800da9db0a50f993"
+    },
+    "skills/ego-browser/references/clearing-state.md": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/references/clearing-state.md",
+      "upstream_blob": "b4794d26c569f09c7625b78b8739f3e2b06d614a",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "f22189d2c7c9c769f7884eb317704de9db4958a5b456690d78a978459767be94"
+    },
+    "skills/ego-browser/references/install-macos.md": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/references/install-macos.md",
+      "upstream_blob": "188b65c14538a7532297779309685a009aba206b",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "59e7103d5a9f4e243f2562a21adb75ba6d1d6109d7b4d7fa3c137258c18a7316"
+    },
+    "skills/ego-browser/references/install-windows.md": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/references/install-windows.md",
+      "upstream_blob": "40efa89b4e1ee88dc187373e82eeed13f27a55f7",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "a58334084fb2c531fd2065a0736a9d96f6d02ad49e4e4bd5d62efc6617dc4def"
+    },
+    "skills/ego-browser/references/install.md": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/references/install.md",
+      "upstream_blob": "947df3bc6f1c6aa4317e95eab9bc571c04b04ba0",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c58027080a75aded7e637353ee19496a7d3ffbe0a0297e75fdec615cbde33c64"
+    },
+    "skills/ego-browser/scripts/install.ps1": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/scripts/install.ps1",
+      "upstream_blob": "901a77334259b64ae2748489801354c0f3f81672",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "79d03afb86802e0cb071d4cd42dddbc8f3cb61e26c529da89fb171ee0b40cd5a"
+    },
+    "skills/ego-browser/scripts/install.sh": {
+      "kind": "git_blob",
+      "repo": "citrolabs/ego-lite",
+      "tree": "98d33c9de9d3a3d5dcfe1fe9cea64c8cf0feb29f",
+      "commit": null,
+      "upstream_path": "skills/ego-browser/scripts/install.sh",
+      "upstream_blob": "110af6cc173125ffb7a53c17c8bcda4befd7d68a",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0dcfb371dc37c61fb61cf31747d9c97f72f5b071147815857734d2096db9d2a3"
+    },
+    "skills/grill-with-docs/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/grill-with-docs/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/grill-with-docs/SKILL.md",
+      "upstream_blob": "62b9efb6f991d1b229adee7506962f13ced0c499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe"
+    },
+    "skills/grill-with-docs/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/grill-with-docs/agents/openai.yaml",
+      "upstream_blob": "5dbe2780a51be3e9b118bd7758a73e54a9384e11",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9"
+    },
+    "skills/handoff/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/handoff/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/handoff/SKILL.md",
+      "upstream_blob": "d71825f2bcfb10e2f60ef00866952c9d28213584",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05"
+    },
+    "skills/handoff/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/handoff/agents/openai.yaml",
+      "upstream_blob": "6e1d8da121beceddc2f9ec7fa8714c1d914dd11a",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "5c479fd562c691851690e8b18c8501045bef0943c10743d636b2fae26add1d28"
+    },
+    "skills/impeccable/LICENSE": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "bb3f6d23b1f8025514a62a12b51b47d73e3c9aa9",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812"
+    },
+    "skills/impeccable/LICENSE-frontend-design": {
+      "kind": "git_blob",
+      "repo": "anthropics/skills",
+      "commit": "ef740771ac901e03fbca3ce4e1c453a96010f30a",
+      "upstream_path": "skills/frontend-design/LICENSE.txt",
+      "upstream_blob": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
+      "license": "Apache-2.0",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    "skills/impeccable/LICENSE-modern-screenshot": {
+      "kind": "npm_license",
+      "source": "https://registry.npmjs.org/modern-screenshot/-/modern-screenshot-4.7.0.tgz",
+      "integrity": "sha512-9YxN+ddPSMMlhylOv25VHzXrl9u67QRxoh7+SEewGtgUw7t6hHTrjptSDJUSne9oG4Xk/h2cwG15nIt4Hc9ujg==",
+      "upstream_path": "package/LICENSE",
+      "license": "MIT",
+      "sha256": "1daae2db27daba18a7e21bb56e12e19b8de6c1197658921f09bbe550f7106579"
+    },
+    "skills/impeccable/LICENSE-platform-design-skills": {
+      "kind": "git_blob",
+      "repo": "ehmo/platform-design-skills",
+      "commit": "571fd52e2d9705253a73b8f919a424ff95ad5bbe",
+      "upstream_path": "LICENSE",
+      "upstream_blob": "14fac913ccf80234b1848540089a3bbcb6e5283d",
+      "license": "MIT",
+      "scope": "reference/ios.md and reference/android.md, as disclosed by Impeccable NOTICE.md",
+      "sha256": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685"
+    },
+    "skills/impeccable/NOTICE.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": "NOTICE.md",
+      "upstream_blob": "0468271c904ae334cfaf27da6f8df3d5f419a1f0",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c60a093c2845fd9fb82f9c6f742ece31f379f8190b535309d32d66c45ccffdcb"
+    },
+    "skills/impeccable/REDISTRIBUTION.md": {
+      "kind": "local_attribution",
+      "license_scope": "distribution note; no vendored code",
+      "sha256": "a1ce4cb235e29323086e05f0a36fe74567e8cd4ab33317314eb6cb3f4ba40203"
+    },
+    "skills/impeccable/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/SKILL.md",
+      "upstream_blob": "6cca2b65b75965f5d4e480fef6befe88d411e7b0",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md",
+        "LICENSE-frontend-design",
+        "REDISTRIBUTION.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "abe4fbda3f5ed6fb45dafb00b8c2c741cdc22e66b7aac821c0386c79ddbf5c64"
+    },
+    "skills/impeccable/agents/impeccable_asset_producer.toml": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/agents/impeccable_asset_producer.toml",
+      "upstream_blob": "91eeca4cce0e62881149b094e758f814510649c3",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "4dbdb0cfdc2466961da6b22d200f3ec7bf8bb47c27448a2e6e3c03cdbf589831"
+    },
+    "skills/impeccable/agents/impeccable_documenter.toml": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/agents/impeccable_documenter.toml",
+      "upstream_blob": "a39f92774a4eb7ff2349de664d4c0123e38d2f08",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "e7778229d8f31433fc11e29dd2caac8e85281e27ea5c9410474703bb0185100f"
+    },
+    "skills/impeccable/agents/impeccable_finish_reviewer.toml": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/agents/impeccable_finish_reviewer.toml",
+      "upstream_blob": "40d58d11818cde624baad91316a637e553f09f67",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "992a2f0308e5c33ec614a34fd50035ba078e43f9e0a018247f62e6b845b321a1"
+    },
+    "skills/impeccable/agents/impeccable_manual_edit_applier.toml": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/agents/impeccable_manual_edit_applier.toml",
+      "upstream_blob": "ae18e0742b1d0a2ca0d950407e53c36294ce2af2",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "4b01f4eb8a49fb00bc88248735c3b5442beb1791ec71d98e6d203f268a24010b"
+    },
+    "skills/impeccable/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/agents/openai.yaml",
+      "upstream_blob": "e86d8a955ee9527dc9acfa70ded41f8c54aea435",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ce9967ad70f99cf04456f3347c266723c2fbbb600267d10a822b7cd20562c321"
+    },
+    "skills/impeccable/reference/adapt.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/adapt.md",
+      "upstream_blob": "d2e5415b70357902a19e5e8f2696970fc067a580",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "f68b42ac3ba8d0953bcf43a93c9fca0d8a603e05230abdbf09096d3a53f7abcc"
+    },
+    "skills/impeccable/reference/adapt.native.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/adapt.native.md",
+      "upstream_blob": "435c40a6f416809d88cef92c09f0331c65fddec8",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "2455a2613e1fa29b986521c73cbad9424ccda70ef6cbe505779dbca5e16272a2"
+    },
+    "skills/impeccable/reference/android.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/android.md",
+      "upstream_blob": "32a5cf7ccfd78afe659f10f80cca6bbb3ef7de69",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md",
+        "LICENSE-platform-design-skills"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "43780abcf10ac12a569d98001ae38af2b337727a0f7ce66268246ac1d54b5d34"
+    },
+    "skills/impeccable/reference/animate.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/animate.md",
+      "upstream_blob": "c8fb9e038bb74a125646b64c49bc39711f63e8f4",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "d658c48ffbe0031e8e3b318996cad6ceafe29e40aa50d5bb25e4bf1d6839dc7c"
+    },
+    "skills/impeccable/reference/audit.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/audit.md",
+      "upstream_blob": "6df698d674d5652c60d9b0885b22e0b40637addc",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c1cc198c61bf4cc32416210f490e9245ecf58d57c17d4a0659f79da0f6ffac2b"
+    },
+    "skills/impeccable/reference/audit.native.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/audit.native.md",
+      "upstream_blob": "9766417d6e6f576a9881fa10f739d241d8731316",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "6cc2f43ba8f8642292b59093c54d53fa5c45cd6813773dc5a08ed527dbd91346"
+    },
+    "skills/impeccable/reference/bolder.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/bolder.md",
+      "upstream_blob": "c11a146b502cb46f6d5ad3f11ba0f6ff75c0e4d7",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "05b78fb0595e4d5afbf5f17470c84e89cf82f205fea3a6e9b6d8d779b7c4aab1"
+    },
+    "skills/impeccable/reference/clarify.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/clarify.md",
+      "upstream_blob": "4506a31c95e02b2ad918367a0ef4461643d51532",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "173dd66abe65633910dcb04a51f40d6ff2a793f87088f022a02fc4cad24dd133"
+    },
+    "skills/impeccable/reference/colorize.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/colorize.md",
+      "upstream_blob": "02fa661efac9229d6e869a20ef8ee928d4b986a0",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "bc5f71f1129d0f2c310d913d07c8dc609a1d25644121bd78c308f42d52a0b9e9"
+    },
+    "skills/impeccable/reference/component-review.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/component-review.md",
+      "upstream_blob": "a3c35c92999ecde66f53c96fb287d8adaa0e17f3",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "10489e5265e49a4ef2737cd0e674c149ed41e1f703efe922e53ea3c91e833427"
+    },
+    "skills/impeccable/reference/craft-floor.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/craft-floor.md",
+      "upstream_blob": "fd7280103f7ef4b009b38ce58f594c44c0f04caa",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "808a50e0e6c74617a07b0eaf7fd80f58d8e48a13f48e47c658c7534b1724e5c2"
+    },
+    "skills/impeccable/reference/craft.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/craft.md",
+      "upstream_blob": "dbbc9402c07cdab21f2b6eb69279b8435fecfd7f",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "9205e222bc6565b37fb504ceec93233c2d2a456802b69d16e6b1c44723907c4c"
+    },
+    "skills/impeccable/reference/critique.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/critique.md",
+      "upstream_blob": "7d5700fe57cabcce78d3a34fa97fd5c666e47f88",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0b1fef797791eb6ef968a5d5b628c0c5b630ddd7926c83d5b942bf9494aee509"
+    },
+    "skills/impeccable/reference/degraded/asset-producer.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/degraded/asset-producer.md",
+      "upstream_blob": "a7c26afe2ceba0cbcfb7c7092e183b26f0b6af81",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "cf726ce0c7dd1005078fbf560745d4114afe363319648cc9de42d1536370d117"
+    },
+    "skills/impeccable/reference/degraded/documenter.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/degraded/documenter.md",
+      "upstream_blob": "d1640cc06f909cd6bda8c44ad70f85351bab7387",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "17b6328d809c86622789dcbe1bb1b12ec8937118ef6aa4b37bfd9130d79a205c"
+    },
+    "skills/impeccable/reference/degraded/finish-reviewer.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/degraded/finish-reviewer.md",
+      "upstream_blob": "b2cc1cceaa3f0692541ea2ac51d4d8a0107a8fac",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "cb47276e5195f65b42c54b693f8f9b2078f93b6aa55a301ada797790df2bf37b"
+    },
+    "skills/impeccable/reference/degraded/manual-edit-applier.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/degraded/manual-edit-applier.md",
+      "upstream_blob": "7f2bdb65d1c708e32c56b6dd3c2695208692a901",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "357b19acc7ef688c337a4f020633a49db23c84620b13636f9ff20d3ab934df1a"
+    },
+    "skills/impeccable/reference/delight.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/delight.md",
+      "upstream_blob": "60a8e83ee48d50901acfa886d3ec4bc72b40ec6f",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "098a891028ce59c212b747d3c70468dd750aff7053a703d1336045ed31e0da7c"
+    },
+    "skills/impeccable/reference/distill.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/distill.md",
+      "upstream_blob": "c667ade7a9b1abc7418d4ee983757a61d5d9317d",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "dcf3b5ccf15d5d048114291129685faf9639d15f4def15ab0a68e4acdc1ef94a"
+    },
+    "skills/impeccable/reference/doctor.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/doctor.md",
+      "upstream_blob": "6d680a49f238e891fb0af054d0d1899104b3528f",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "33aff200de6f76a74b333d7ae4f7d2f4fc2a0da4c1a57264567d88eb8f33b52b"
+    },
+    "skills/impeccable/reference/document.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/document.md",
+      "upstream_blob": "8eb0dcd30a95c1ef3cd648ab3717dbf69fe77aa0",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "4ea8b4e7a1157ff914e80bcc254531fbb605d5b9f3b94fe94a6625554b1f3b4b"
+    },
+    "skills/impeccable/reference/extract.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/extract.md",
+      "upstream_blob": "7c9d009c5a573dd15332b4431f6f0044374d25b7",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "5477ae97189e5c1236cee71a25a5ae50014429a5a2e6da28355c8021a6cdeddd"
+    },
+    "skills/impeccable/reference/generate.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/generate.md",
+      "upstream_blob": "7fe7a49886003677fdecad79a528f368b13d7f0f",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "11385badfb532196cec249e73bac2b7f58ada033ed8c4b02b9f0d64ddb46f0dc"
+    },
+    "skills/impeccable/reference/harden.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/harden.md",
+      "upstream_blob": "894f06127525ae2d802e4d73c345031e6076a68f",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "4167eb7fc456cdfe09ff0ac2dbcb5e59cee57e590137aab6cc8ec08aafb6d775"
+    },
+    "skills/impeccable/reference/hooks.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/hooks.md",
+      "upstream_blob": "3d407938c965f0e228db99a0e422ace2b4e2f737",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "22f99dc8f891dcc620fb6dc670eab09b84585c1810bf7a3c2063a6e6f7f42152"
+    },
+    "skills/impeccable/reference/init.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/init.md",
+      "upstream_blob": "0be86b1c536c32609d5f158c43704bb5d6723c28",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c2826a6369f86a325e84edb324021753fa8331b86f22a23c884b0b36b7a15488"
+    },
+    "skills/impeccable/reference/ios.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/ios.md",
+      "upstream_blob": "c6244dfe32176e5718d86211b7d1eb5601eb0860",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md",
+        "LICENSE-platform-design-skills"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "40c87038b5f75147a5952a96237acf312a327bf70c1bcd8e0a5f064625ae9668"
+    },
+    "skills/impeccable/reference/layout.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/layout.md",
+      "upstream_blob": "aa547c742fc373bc459bdbb7977683441aa48ec0",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0bc7d7971b3edf2acd0580e847458dc6d84129d90715b452799ace3bed815c7c"
+    },
+    "skills/impeccable/reference/live-setup.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/live-setup.md",
+      "upstream_blob": "24620f869c77e14f25015a056f6c439749f8a4bb",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "1b4178820b9ffe559cde6e3d63ac8a0cbab1e8aeb72e9ef4c6ef69e41aab436d"
+    },
+    "skills/impeccable/reference/live.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/live.md",
+      "upstream_blob": "8620eb88a18227078dec8665df1993cb5135d3c1",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c7a35cc5f99a0a99663a2b63cae7014d642bfa7e342c42ccc8a2635517335212"
+    },
+    "skills/impeccable/reference/mode-operate.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/mode-operate.md",
+      "upstream_blob": "833775ba85f03bf65a4c1b23e39192f7653414e6",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "7a52dd7a94ee75f6ae89542c86a1b6e1d306812b16e0d9dbf12d4acad44d148b"
+    },
+    "skills/impeccable/reference/mode-persuade.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/mode-persuade.md",
+      "upstream_blob": "9c152d67064fb8453a7eaa89de20c35fc115b085",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "21e78c8a77badb3f83290cd4577ed3b24bd4dd3b57136d7da75733d4f3ee9ac0"
+    },
+    "skills/impeccable/reference/mode-read.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/mode-read.md",
+      "upstream_blob": "b30c4c9139e3094bd35c60738decb6109326153f",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "a569989e6a3d6453b4c45e9474e162a15cc54e11732ac6baa7990a6e7cccc0b5"
+    },
+    "skills/impeccable/reference/new-work.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/new-work.md",
+      "upstream_blob": "5d90308efabf7092dbbd9b055c59b37db3da023a",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "596b04e0b56a157e49a29d75c9a56b75a622bca196f906fa071e1e811b106f63"
+    },
+    "skills/impeccable/reference/onboard.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/onboard.md",
+      "upstream_blob": "f53ed67d710adf3e8a29f7ac2bb55ede6abe2d45",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "fde093391d5b8ce6a68c99c60be993f14486ec6be0bc12415fdc93b39c56c192"
+    },
+    "skills/impeccable/reference/operate.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/operate.md",
+      "upstream_blob": "524f2c3ae9fa497284e9699f3ca5320cce5d05cf",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "a9d2203acd45ca33a13d5c68b02b23ed512425ac15f0e8438318ed124b43729d"
+    },
+    "skills/impeccable/reference/optimize.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/optimize.md",
+      "upstream_blob": "a4e55099ff738571c1fc46c66f27b015dc05339e",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "092c85e5a644e6e528aaff0f341ee1ed57e012c195162fef0a5fc97605f9bb73"
+    },
+    "skills/impeccable/reference/overdrive.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/overdrive.md",
+      "upstream_blob": "4ac7f17fc7d3a96a08e12d6e915e2108b8fedda5",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ad0465df104431974d2cca39a910c84c72afad3addb1ddd4c8bf418dffdb653c"
+    },
+    "skills/impeccable/reference/polish.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/polish.md",
+      "upstream_blob": "f93170f773cac058f51e289603aed7575d62a6a2",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "81666fc7f783b4e3514db6554e713dc0479bd9cdedb06e93d15f8b579aae869a"
+    },
+    "skills/impeccable/reference/quieter.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/quieter.md",
+      "upstream_blob": "2c22e505657e0d2674e1334a09008d9a106202ac",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "e3bfcb08302cf14347f2a09de6460b1ec8df12dbf2c7d8474bede9a159298c3a"
+    },
+    "skills/impeccable/reference/region-map.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/region-map.md",
+      "upstream_blob": "7b7685cf59a7ee8fa9361d4f0b986ec0ba5b48ad",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "778cedc9199b407d3e23fa1041e38d548b00b1101a33517aa2a2eb299f9d0edc"
+    },
+    "skills/impeccable/reference/routing.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/routing.md",
+      "upstream_blob": "21c12a626e7ef084fa6ed5d03b93b91e3eb122ce",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "77ae09542fbc10aa4e8b119d6fd19359908a47c13c30068d6a150bfdb50e3e10"
+    },
+    "skills/impeccable/reference/shape.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/shape.md",
+      "upstream_blob": "90a74ae813331cbce8fff6beb498ced77970fadf",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "a55f016c046cb6a27c55bd7f346375aeb506a755c4fbca19a5f92dbd42309c23"
+    },
+    "skills/impeccable/reference/typeset.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/typeset.md",
+      "upstream_blob": "683175632928ab5566e517ad6128a07166e095e8",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c26c5b4524f3ccb650ed0680c10c25fd18083f8ebfd00a54c4d983c4747aab70"
+    },
+    "skills/impeccable/reference/visualize.md": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/reference/visualize.md",
+      "upstream_blob": "3c84a93878e6150ef409501552acc83bfb13ceca",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "4a32d4f3eb29db217c210135680896f3e26907b2a9d53cc0126279116520af80"
+    },
+    "skills/impeccable/scripts/VERSION": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/VERSION",
+      "upstream_blob": "001d7528781e49d294602b0509bab9f9be0123c1",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "76f75753f47c5f9a402427e4ee481b463e5a164edabccbfeab33964eea31913e"
+    },
+    "skills/impeccable/scripts/command-metadata.json": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/command-metadata.json",
+      "upstream_blob": "4686bb6deea643493198bff1369bc2958b3909a7",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c6dcbeed7f13152205ca022c8f24d08683770835083f0a7325261c1c2d5f215c"
+    },
+    "skills/impeccable/scripts/data/font-index-failures.json": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/data/font-index-failures.json",
+      "upstream_blob": "1aca67220413ef163570c75405b444d7a27a32be",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "835f19a0a3812f3652dd6979a2ce5597f654fd01f26e1b420b92d5f42b997ce4"
+    },
+    "skills/impeccable/scripts/data/font-index.json": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/data/font-index.json",
+      "upstream_blob": "9d2029971df232a72ff6584d264c104490521742",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "47edbdfaf27073c47033d1ac7dfee881be49e2dcbda7671d1157300481dde6da"
+    },
+    "skills/impeccable/scripts/engine-checksums.txt": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/engine-checksums.txt",
+      "upstream_blob": "e52f69067500a7191357b7c9d9d4dca21ba0e348",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "b752474ca856ee366808f94069da7cfd2a1a18159e608c964d692de41d15166e"
+    },
+    "skills/impeccable/scripts/impeccable": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/impeccable",
+      "upstream_blob": "502652747b67ba10ad79d347553cc64a458b7408",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "9a82c1d8a5fc34b0edb3040cf25098c7c5a662e703118e99f96bacd543ed6d68"
+    },
+    "skills/impeccable/scripts/impeccable.cmd": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/impeccable.cmd",
+      "upstream_blob": "ab90ace70ee4cb60671a3afdb6b9f022cab82da0",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "d779a2f3ad945568f4c9265d9a282578721fa6755fae3b83bb7ffd2752b58eb2"
+    },
+    "skills/impeccable/scripts/live-browser-dom.js": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/live-browser-dom.js",
+      "upstream_blob": "ef1ca8928111080ddb923da14c7827b7396a9e62",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "4b379aff87ce0f485008a2b6a0dc711d00a869f5cf0ec2459279d6364fbf0c9e"
+    },
+    "skills/impeccable/scripts/live-browser-ignores.js": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/live-browser-ignores.js",
+      "upstream_blob": "1a2912e57a3b2b10a0d961b5dfe568253133fe53",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ba8905ab865fde5162e34fc17eb80eba26cc990b319b14a6eed6ca89fd491897"
+    },
+    "skills/impeccable/scripts/live-browser-session.js": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/live-browser-session.js",
+      "upstream_blob": "6871770720d3dd7a284c545e20b97b613635f36f",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "e042339a54d4521fc47555b602013ed5b51410ec9d7d8878d99a526f5f237f68"
+    },
+    "skills/impeccable/scripts/live-browser.js": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/live-browser.js",
+      "upstream_blob": "309ade81f6a98a875516ffbb13364f6dd701aa04",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "144335146f4f5a3a06be4b5daab24cac82653510c0007ad3786dbd3ef1a02f6e"
+    },
+    "skills/impeccable/scripts/modern-screenshot.umd.js": {
+      "kind": "git_blob",
+      "repo": "pbakaus/impeccable",
+      "tree": "c4cd1924c389f68d37c687d9c2bbf13f12547c41",
+      "commit": null,
+      "upstream_path": ".agents/skills/impeccable/scripts/modern-screenshot.umd.js",
+      "upstream_blob": "a9c5208f6b141d3bafdb8eb843d6fcbdcf23e370",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE-modern-screenshot"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "bb36665889124a0b6e15f16045265737449c3bdcf2712cdb08af3cfa01563e2b",
+      "additional_origin": {
+        "kind": "npm_artifact",
+        "source": "https://registry.npmjs.org/modern-screenshot/-/modern-screenshot-4.7.0.tgz",
+        "integrity": "sha512-9YxN+ddPSMMlhylOv25VHzXrl9u67QRxoh7+SEewGtgUw7t6hHTrjptSDJUSne9oG4Xk/h2cwG15nIt4Hc9ujg==",
+        "upstream_path": "package/dist/index.js",
+        "license": "MIT",
+        "bundle_notice": "LICENSE-modern-screenshot"
+      }
+    },
+    "skills/implement-spec/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/implement-spec/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/implement-spec/SKILL.md",
+      "upstream_blob": "df8aaa393c2e704f10fddff348fb4699d3d31887",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0"
+    },
+    "skills/implement-spec/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/implement-spec/agents/openai.yaml",
+      "upstream_blob": "f5e91af21e38eb1a167ea5aa93dfc7da3c4637b4",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "fd41efb42c60c96320d6531be7e4bf15cbf5518cd652d57dff27ccffa46988e9"
+    },
+    "skills/implement/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/implement/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/implement/SKILL.md",
+      "upstream_blob": "ea1acc82d956cbb24b6425ceeb7b11eaf91ffb31",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "0e058861263cb768724e3bbe1a768e10e414268a3a3c617911cd9a8674f6ab69"
+    },
+    "skills/implement/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/implement/agents/openai.yaml",
+      "upstream_blob": "f8794dc153b409052a9167baf10858cf01b36175",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "8970a8596ade0c28ab427f41a4ea242d6bdf6186c59ebf55e1238dbecaab79dc"
+    },
+    "skills/improve-codebase-architecture/HTML-REPORT.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/improve-codebase-architecture/HTML-REPORT.md",
+      "upstream_blob": "0ed6424aca8da4961ecbe0887de1ba9223a1c0d1",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "93f587c336652b10b7b9bcfebec5aa7b41f63230ef0f4ef38cc99e119a8e1a9c"
+    },
+    "skills/improve-codebase-architecture/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/improve-codebase-architecture/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "upstream_blob": "a639f12dd5978f3323f81161df96e80c209dc0fd",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2"
+    },
+    "skills/improve-codebase-architecture/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/improve-codebase-architecture/agents/openai.yaml",
+      "upstream_blob": "706fdca096da5937fe57875a9154017d50668c42",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c8cb20f68ebf0edb4e497bc11ae5fcaa196004e661cd189015b04f4109ced7f1"
+    },
+    "skills/officecli/LICENSE": {
+      "kind": "git_blob",
+      "repo": "iOfficeAI/OfficeCLI",
+      "tree": "47dd1fa032077f41f2edc1e138fba265feb18bd9",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "1155f8a49ca1b8b474b1abd55c259bc7b0411cc4",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE",
+        "THIRD-PARTY-NOTICES.txt"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "7e282402a5a6db33995fe638bb3fe79013f9884d8f7d15a42e481c1e86aadda1"
+    },
+    "skills/officecli/NOTICE": {
+      "kind": "git_blob",
+      "repo": "iOfficeAI/OfficeCLI",
+      "tree": "47dd1fa032077f41f2edc1e138fba265feb18bd9",
+      "commit": null,
+      "upstream_path": "NOTICE",
+      "upstream_blob": "5df81e65d88052382bbf797c444e7d6eb9902e51",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE",
+        "THIRD-PARTY-NOTICES.txt"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "3a4715b268e148a8e9566f5e835f766f5c95c3da4d6e5ddd908806a258a2f07b"
+    },
+    "skills/officecli/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "iOfficeAI/OfficeCLI",
+      "tree": "47dd1fa032077f41f2edc1e138fba265feb18bd9",
+      "commit": null,
+      "upstream_path": "skills/officecli/SKILL.md",
+      "upstream_blob": "2ba64ecc5775fc3b0c0b9e72025f517ef411f3e6",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE",
+        "THIRD-PARTY-NOTICES.txt"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "71e4c5ea143eac36ce363a5bae189b89f321504bee4746ced243619dc3d6e604"
+    },
+    "skills/officecli/THIRD-PARTY-NOTICES.txt": {
+      "kind": "git_blob",
+      "repo": "iOfficeAI/OfficeCLI",
+      "tree": "47dd1fa032077f41f2edc1e138fba265feb18bd9",
+      "commit": null,
+      "upstream_path": "THIRD-PARTY-NOTICES.txt",
+      "upstream_blob": "de9ecaf2c6a5ad35e3441e7c8620dbc3817ef055",
+      "license": "Apache-2.0",
+      "notice_paths": [
+        "LICENSE",
+        "NOTICE",
+        "THIRD-PARTY-NOTICES.txt"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "7e79e54cddf05f25681198429eb42e1401c1c53a3b29bf63744dc09411c029d8"
+    },
+    "skills/orca-cli/LICENSE": {
+      "kind": "git_blob",
+      "repo": "stablyai/orca",
+      "tree": "d402217fce77f07de1e8871f1fa0a38eb6c1bc4e",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "fbf46fc17dacb1f65e03e2b6290eb53ba94b149d",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ff1b611f80580d49f4b97e93a97b24eb050b0671b26b8afe16341fab699112f3"
+    },
+    "skills/orca-cli/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "stablyai/orca",
+      "tree": "d402217fce77f07de1e8871f1fa0a38eb6c1bc4e",
+      "commit": null,
+      "upstream_path": "skills/orca-cli/SKILL.md",
+      "upstream_blob": "cdd70a7215db367958b47cdaa0e549017b7f4914",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "237d240fc132391f2e90f3df1bdfcbc27e35ec5b9fe43646e950c2deb6cb1b22"
+    },
+    "skills/orca-computer-use/LICENSE": {
+      "kind": "git_blob",
+      "repo": "stablyai/orca",
+      "tree": "d402217fce77f07de1e8871f1fa0a38eb6c1bc4e",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "fbf46fc17dacb1f65e03e2b6290eb53ba94b149d",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ff1b611f80580d49f4b97e93a97b24eb050b0671b26b8afe16341fab699112f3"
+    },
+    "skills/orca-computer-use/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "stablyai/orca",
+      "tree": "d402217fce77f07de1e8871f1fa0a38eb6c1bc4e",
+      "commit": null,
+      "upstream_path": "skills/orca-computer-use/SKILL.md",
+      "upstream_blob": "50d159054e84a207009a406feb092c358c103141",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "6e2ca6122692a897b49def88cd5c517ca1b7b1ac30601f63e75ff2a38ca06268"
+    },
+    "skills/orca-linear/LICENSE": {
+      "kind": "git_blob",
+      "repo": "stablyai/orca",
+      "tree": "d402217fce77f07de1e8871f1fa0a38eb6c1bc4e",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "fbf46fc17dacb1f65e03e2b6290eb53ba94b149d",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ff1b611f80580d49f4b97e93a97b24eb050b0671b26b8afe16341fab699112f3"
+    },
+    "skills/orca-linear/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "stablyai/orca",
+      "tree": "d402217fce77f07de1e8871f1fa0a38eb6c1bc4e",
+      "commit": null,
+      "upstream_path": "skills/orca-linear/SKILL.md",
+      "upstream_blob": "c3fca161bfb20401afd407f191d6e85cdf99f3b0",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "674d645b91eb30891e1713f003e34634fbc1973e57db8f1ff275c0a3d833472d"
+    },
+    "skills/orchestration/LICENSE": {
+      "kind": "git_blob",
+      "repo": "stablyai/orca",
+      "tree": "d402217fce77f07de1e8871f1fa0a38eb6c1bc4e",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "fbf46fc17dacb1f65e03e2b6290eb53ba94b149d",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ff1b611f80580d49f4b97e93a97b24eb050b0671b26b8afe16341fab699112f3"
+    },
+    "skills/orchestration/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "stablyai/orca",
+      "tree": "d402217fce77f07de1e8871f1fa0a38eb6c1bc4e",
+      "commit": null,
+      "upstream_path": "skills/orchestration/SKILL.md",
+      "upstream_blob": "6058161dce66f69ba2995f4a4c8a8dff5311512e",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "2bd7ebb2241027b4ec3c1fd94d6dd72e34ce7ee8740f60817d4554ae6a581758"
+    },
+    "skills/prototype/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/prototype/LOGIC.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/prototype/LOGIC.md",
+      "upstream_blob": "32be86a0a5d9928db84b3988e55f9debe476ab40",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "f61c7d249e786a79ef289018901c348271e1798dd0b0bc5607b5c6f4d4a01ab9"
+    },
+    "skills/prototype/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/prototype/SKILL.md",
+      "upstream_blob": "ef68f24204c3062ddf76c6450f7fa0713854f77d",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "04a5df3294f0af9d45607555c356cb80853ae13c6e93cfa5eb7eb8f8e22aff7a"
+    },
+    "skills/prototype/UI.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/prototype/UI.md",
+      "upstream_blob": "3977951663490882c2632b40695d9f59a2fe2408",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "723211e878acbc7b6ff09755263f3295cde724ba902ff0064da41eed51d45ad3"
+    },
+    "skills/prototype/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/prototype/agents/openai.yaml",
+      "upstream_blob": "1618b147965bc729b7bf3e8da5f130132067aadc",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "5af65e43ab41a350436697b81e27b7f848d36782043b73c322bb2c9fa9cc55dc"
+    },
+    "skills/research/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/research/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/research/SKILL.md",
+      "upstream_blob": "ffc9eb89849cc4cf74962ce93d786ffd17c6a5dc",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33"
+    },
+    "skills/research/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/research/agents/openai.yaml",
+      "upstream_blob": "e18b96ca0ccc1003889d5d6991386207c2454bc2",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d"
+    },
+    "skills/retro/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/retro/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/retro/SKILL.md",
+      "upstream_blob": "9b22ff709f52cb435371bf75dfafca6fd4d1220d",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1"
+    },
+    "skills/retro/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/retro/agents/openai.yaml",
+      "upstream_blob": "a2f0bac3f9cebf29beee2e79960cb876e0adc65d",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "cb6fb9d7e6b4be5975f41f6def1dd00a1255bad5d9b02696b124c924a8b8745c"
+    },
+    "skills/setup-matt-pocock-skills/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/setup-matt-pocock-skills/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "upstream_blob": "13895e3e466d750c350a666ed24097c7ffd74bdd",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "f127d9014f637ee69c6544477c81835fa675da82490e06aff6d3e6028092cacd"
+    },
+    "skills/setup-matt-pocock-skills/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/setup-matt-pocock-skills/agents/openai.yaml",
+      "upstream_blob": "65a0da8128c98051183235e490767a8065310868",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939"
+    },
+    "skills/setup-matt-pocock-skills/domain.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/setup-matt-pocock-skills/domain.md",
+      "upstream_blob": "4032de016c1e91119d33d477633e2b8f265f4195",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "593a7042218689f1d24df89df14eaf0a20e19e0d0a7d479a01947ac78f0784b9"
+    },
+    "skills/setup-matt-pocock-skills/issue-tracker-github.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "upstream_blob": "46a25ac868f7d8e645022ac473ddb66cd82ddb77",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ba87daa828db9353ba130f75a5d116a4cac77cffd0b349bf9ab10db72a9e3eb3"
+    },
+    "skills/setup-matt-pocock-skills/issue-tracker-gitlab.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
+      "upstream_blob": "123519a61fd9ad278f899e8837aeb34618364ec1",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "f18c649797b91d0d4e6848de74087c51c7cc332747ab1e4307ac4dcec26deedd"
+    },
+    "skills/setup-matt-pocock-skills/issue-tracker-local.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md",
+      "upstream_blob": "8b26afbb7579a0cb7c63a84b21747b55e240a09b",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "53615e49ad8a9d0bcfc2435274bff8c8e9802b769f2565f729324390b3d67f8d"
+    },
+    "skills/setup-matt-pocock-skills/triage-labels.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/setup-matt-pocock-skills/triage-labels.md",
+      "upstream_blob": "5276464244857a3cc29890ff4a978a197b21f3fc",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ae512af838c78b8750471c42cd2b20fa32319553e61d84c9a23d171b40ce14aa"
+    },
+    "skills/tdd/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/tdd/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/tdd/SKILL.md",
+      "upstream_blob": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de"
+    },
+    "skills/tdd/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/tdd/agents/openai.yaml",
+      "upstream_blob": "651b838a7663e027b1b8884491e867f26bb9a021",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "ea6f01cf1b8c06a4b0f5b649d74b1b8ce8685e72af1b38d70d877693e092af0b"
+    },
+    "skills/tdd/mocking.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/tdd/mocking.md",
+      "upstream_blob": "71cbfee674d93244ce81d1830b930ca9a69200bd",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "3ceb807fdf4a47d6a93d4d9a891e5ba6d362a6247bd08adc451feebfc17361ef"
+    },
+    "skills/tdd/tests.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/tdd/tests.md",
+      "upstream_blob": "7ab86479f925a1f9e8ba680af33cb3b12e015381",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "859f9e592c188fda4fc7277dd180e4ce9c7a2e13f6efe1f6f29eccc9d28c106a"
+    },
+    "skills/teach/LEARNING-RECORD-FORMAT.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/teach/LEARNING-RECORD-FORMAT.md",
+      "upstream_blob": "885e6666a97caface88cba2a77769b7af19fad29",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "30873a44cb8cb5475617b166b0c9dbdc0bdb146289c6f273d9b3338ed5bacddf"
+    },
+    "skills/teach/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/teach/MISSION-FORMAT.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/teach/MISSION-FORMAT.md",
+      "upstream_blob": "45250bb1bad70988bf381625931df64645e10246",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "8cacbb3c0644d3ae0ea4965564797099401a6930a23f7cf462918576587f2418"
+    },
+    "skills/teach/RESOURCES-FORMAT.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/teach/RESOURCES-FORMAT.md",
+      "upstream_blob": "18b588c8b6f96a50ae2352f264928c643d2782e4",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "e9cacf34026e11a8d1c8f9de88abe5bcbf654f4ebdb25cae8c0de0d5f48f44ec"
+    },
+    "skills/teach/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/teach/SKILL.md",
+      "upstream_blob": "f99a4833485b8d9137aa0c85123e65b4aa1c583a",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "daddaa2b6bfad40135e2b422be1b9a6e8b240552d39177264c56ead9b3284add"
+    },
+    "skills/teach/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/teach/agents/openai.yaml",
+      "upstream_blob": "3452a850e3b0c1f0a3d41b2bfd45164d2d38d7f6",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "5856f3ae8aec742f1499c640aecdd5f1d6af5fa210a7c6ec794de8263a6f733f"
+    },
+    "skills/to-questionnaire/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/to-questionnaire/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/to-questionnaire/SKILL.md",
+      "upstream_blob": "dadd0c00d6a350acaa15bb9ca1b96b20ead684ca",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "b5eb929842ee0e93d867c5e906d183d350f2f2d149eaeaa86967d94d8eda1d3b"
+    },
+    "skills/to-questionnaire/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/to-questionnaire/agents/openai.yaml",
+      "upstream_blob": "a58d14765beb4acb4c9708b516310558e1308a22",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2"
+    },
+    "skills/to-spec/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/to-spec/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/to-spec/SKILL.md",
+      "upstream_blob": "3f52599ae2a4347aee5a07432c2707518e691a7f",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088"
+    },
+    "skills/to-spec/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/to-spec/agents/openai.yaml",
+      "upstream_blob": "549e6f76f020a1b9ba65f52ccda336566ee6222a",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "1c5b4d1e3d8e52287ef19cc2742fdbbfae1914ac75d33af3e4c8174f08cc55bb"
+    },
+    "skills/to-tickets/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/to-tickets/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/to-tickets/SKILL.md",
+      "upstream_blob": "a31c1a46a74faf3c423578f8d5edd529f6be36d6",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1"
+    },
+    "skills/to-tickets/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/to-tickets/agents/openai.yaml",
+      "upstream_blob": "24605a5db64e4fc750b999aa94aea126bee814ee",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090"
+    },
+    "skills/triage/AGENT-BRIEF.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/triage/AGENT-BRIEF.md",
+      "upstream_blob": "1462fcd9e8cc21921158c296149dc05d9be39d20",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "7f5f87fed3033df1b06e083c480f3e847b1fbb0647746b8a4c6a50f9f26ef44f"
+    },
+    "skills/triage/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/triage/OUT-OF-SCOPE.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/triage/OUT-OF-SCOPE.md",
+      "upstream_blob": "c9fba2f77ee0619975ec8488c0d4861a0c7e3151",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "1fbf9b432130c6380aa65813b55553cfda150309b27c595e183f8e335b8a190d"
+    },
+    "skills/triage/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/triage/SKILL.md",
+      "upstream_blob": "3fd5617e906cf9b71a6b17424791adb905fc248b",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "917b0baf74be583e74f110857ed45df2766617f75c00baf61fd136d7af515edf"
+    },
+    "skills/triage/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/triage/agents/openai.yaml",
+      "upstream_blob": "acb366cf0f2527e8925ff1223b77610ac0b1be4c",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "2e683717720cf456d165d0bb1a68bb600d0b6a8ccb61841c172e50d26f95351c"
+    },
+    "skills/wait-what/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/wait-what/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/wait-what/SKILL.md",
+      "upstream_blob": "9b15cd1a7dda0854ca093e29e3e0de57e241b2ac",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "d961bb37defd975c539427edb8f450cdbccdcdd552e213c1ece46676a7970905"
+    },
+    "skills/wait-what/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/wait-what/agents/openai.yaml",
+      "upstream_blob": "6f7a9c33f99ec4ba70d986d6fc0de06c8b811bc3",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "b41faadf741d51e4ea184148b2d1854d93f947aaf754c7844f70a00f04194999"
+    },
+    "skills/wayfinder/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/wayfinder/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/wayfinder/SKILL.md",
+      "upstream_blob": "86c3ccac5f012d064e195a169c8d4995c8d8adaf",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "exact pinned upstream blob, including Claude Code native fields",
+      "sha256": "b607096a028c2c22e51d332beca34f31ae03c51a52d2e4c6aed3a2e7561ac514"
+    },
+    "skills/wayfinder/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/wayfinder/agents/openai.yaml",
+      "upstream_blob": "b37544751e0570f9df8de6c02aef238de8c3e1e0",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073"
+    },
+    "skills/wizard/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/wizard/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/wizard/SKILL.md",
+      "upstream_blob": "c4294ad8298b9b95fc727496b1b802b1f7363fba",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1"
+    },
+    "skills/wizard/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/wizard/agents/openai.yaml",
+      "upstream_blob": "b601bdf3a321e7d32d5714681540b811287d3988",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "98f44d682d58e262f160dc59a8befc365e0aa65820dd0261864af26aa8e59d83"
+    },
+    "skills/wizard/template.sh": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/engineering/wizard/template.sh",
+      "upstream_blob": "e24d766d52376d3693a4978a4182a3af305f4e8e",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "50acbae873cab02ded55e61be817275b83fad4e7f562b2aea49719fe2920dd64"
+    },
+    "skills/writing-for-agents/LICENSE": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "LICENSE",
+      "upstream_blob": "f1dd2c09108dde1a5f56097cee8461b3ea834499",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    },
+    "skills/writing-for-agents/SKILL-MECHANICS.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/writing-for-agents/SKILL-MECHANICS.md",
+      "upstream_blob": "9cdbdb22aadc438755392216e75ad9a14cc9832e",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "c768e6307c7c10728c401c213f2c4ba71c542127eeb7ad2956aabd15a0fa0059"
+    },
+    "skills/writing-for-agents/SKILL.md": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/writing-for-agents/SKILL.md",
+      "upstream_blob": "a37608daf6e835e767deecfb498facecaaba82ba",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "551adca942227b44192edba88acd4e8db911f0121ce58ad16944ccf6a896a74a"
+    },
+    "skills/writing-for-agents/agents/openai.yaml": {
+      "kind": "git_blob",
+      "repo": "mattpocock/skills",
+      "tree": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": null,
+      "upstream_path": "skills/productivity/writing-for-agents/agents/openai.yaml",
+      "upstream_blob": "079c933b75743dec18b5d0c01006def20b6aad26",
+      "license": "MIT",
+      "notice_paths": [
+        "LICENSE"
+      ],
+      "byte_check": "verified bytes identical to fixed upstream blob",
+      "sha256": "eacb24b2a618cfb81dacb0416f4fdd75ddf3a8060f8ddb99aae1b1e301907e4b"
+    }
+  }
+}

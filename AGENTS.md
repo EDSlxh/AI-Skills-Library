@@ -3,6 +3,7 @@
 This is a platform-neutral Agent Skills collection. Start with AI-USAGE.md and skills.json; load only task-relevant skills.
 
 - Keep one discoverable `skills/<name>/SKILL.md` per unique name. Use lowercase hyphenated names matching the directory. YAML must follow https://agentskills.io/specification; put custom fields in string-valued metadata.
+- Claude Code exception approved in Item 284 e3855: only the 14 paths and exact original SHA-256s in `tools/validate_library.py`, from Matt Pocock tree `558baad362af1352fb24c7998d758ba15ed8d581`. These files keep native `disable-model-invocation: true` and the two pinned `argument-hint` values. Only strict frontmatter validation uses an ephemeral projection. The two keys remain in the original files used by integrity checks and distribution. Review the exact source and rule again before changing a pin.
 - Classify in skills.json and SKILLS.md; do not duplicate a skill folder to classify it.
 - Preserve complete required scripts/resources and upstream license/attribution. Do not apply a blanket license to third-party material.
 - A merge explicitly requested as local-first replaces the matching remote skill with the selected local package. Preserve remote-only skills and unrelated files. Inspect changes; do not force-push or run old synchronization receipts.

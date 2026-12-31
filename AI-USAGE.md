@@ -17,7 +17,7 @@
 
 用户明确指定时优先选该项；否则依据 description 选最匹配的一项。仅在任务实际存在前后依赖时组合。普通问答不需要强行启动技能工作流。任务中途的状态问题或设置问题不替换原任务，也不算学习题目的答案。
 
-`agent-reach` 负责平台内容获取及它自身的安装/状态管理；`reach-research` 负责证据研究并依赖另一套 Reach MCP。`learn-video` 获取学习材料，`learn-scientifically` 负责用户学习。`ai-study-hero` 制作儿童自学资料，`knowledge-maturity` 管理笔记与理解层级。
+`agent-reach` 负责平台内容获取及它自身的安装/状态管理；`reach-research` 负责证据研究并依赖另一套 Reach MCP。`learn-video` 获取学习材料，`learn-scientifically` 负责用户学习。`knowledge-maturity` 管理笔记与理解层级。
 
 ## 3. 加载：完整入口，按需资源
 

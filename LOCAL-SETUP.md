@@ -4,7 +4,7 @@
 
 ## 当前 Windows 布局
 
-当前主库位于 `D:\AI-Home\Skills\AI-Skills-Library`，真实技能位于它的 `skills/`。这是当前电脑的选择，不是其他用户必须采用的绝对路径。
+以下用 `<skills_library_root>` 表示所选主库目录。真实技能位于该目录下的 `skills/`。
 
 | Agent 或入口 | 用户级目录（相对用户主目录） |
 | --- | --- |
@@ -20,7 +20,7 @@
 | Trae CN | `.trae-cn/skills` |
 | ZCode | `.zcode/skills` |
 
-表中的独立安装入口使用 Windows Junction 指向同一主库的 skills/。新增或修改一个主库技能，各链接立即看到同一份内容。迁移时，原 `.codex/skills` 中的 `codex-remote-recovery`、`reach-research` 两项已纳入共享入口；这不是要求清空整个 `.codex/skills`。系统 `.system` 和插件缓存沿用各自管理器。独立的其他技能可以保留。
+表中的独立安装入口使用 Windows Junction 指向同一主库的 skills/。新增或修改一个主库技能，各链接立即看到同一份内容。共享技能从 `.agents/skills` 发现。系统 `.system` 和插件缓存沿用各自管理器。独立的其他技能可以保留。
 
 Orca 在本机启动的 CLI 读取相应用户目录。WSL、容器、远端账号需要在实际执行环境建立挂载或链接，Windows Junction 不会自动变成远程共享。旧会话若没刷新技能列表，可新开会话；发现技能不等于工具、账号或渲染服务已经具备。
 
@@ -40,15 +40,21 @@ Orca 在本机启动的 CLI 读取相应用户目录。WSL、容器、远端账�
 - `linear`：独立安装在 `~/.codex/skills/linear/`，通过 Linear MCP 管理工单、项目和团队工作流。
 - `orca-linear`：主库中的另一项技能，通过 Orca CLI 完成 Linear 工单流程。
 
-两项的名称、正文和工具依赖不同，均应保留。此次复核时，主库仍是 25 项，另有主库外的 `linear` 1 项，共发现 26 项个人技能；真实重复为 0。这里的 25 是主库清单数量，不是电脑全部技能数量。用户已选择保留 `linear`，本次没有移动、覆盖或删除它。
+两项的名称、正文和工具依赖不同，均应保留。可在本机的 `.local/agent-links.json` 中用 `allowed_personal_skills` 登记已确认保留的独立技能。
 
 `audit_local_skills.py` 的 `library_skills` 表示主库清单数量，`personal_skills` 表示此次扫描发现的个人技能名称数量，`duplicate_real_copies` 才是同名不同实体的集合。`out_of_library_skills` 和对应 warnings 是未纳管提示，不是删除清单；不会单独导致审计失败。
 
 ## 日常编辑
 
-直接编辑主库的 skills/<name>/。不要在 Agent 路径上执行会删除链接并重建实体目录的安装流程；第三方安装器若改变布局，审计工具会报告偏离。系统与插件自带技能不属于这 25 项个人技能的去重范围。
+直接编辑主库的 skills/<name>/。不要在 Agent 路径上执行会删除链接并重建实体目录的安装流程；第三方安装器若改变布局，审计工具会报告偏离。系统与插件自带技能由对应的管理器维护。
 
 当前电脑的精确链接与备份路径保存在被 Git 忽略的 `.local/agent-links.json`。迁移前内容已压缩备份，并校验每个归档文件的 SHA256；备份是历史恢复资料，不参与技能发现。
+
+### ego-browser 的公开目录和本机安装
+
+公开树收录固定上游 ego-browser 2.3.0。Windows 和 macOS 均可从 [官方安装入口](https://lite.ego.app/download?auto=1) 获取 ego lite，安装后运行 `ego-browser skill` 读取随实际安装版本提供的能力。公开包缺少本机 2.3.1 版新增的 MCP 回退文档、管理员终端说明和签名安装器。当前主库用户可继续保有官方安装目录里的完整版本。若需要切换链接，应逐个核对真实目标、备份和回退点。
+
+更新公开包时在隔离 worktree 按已核验的公开版本逐文件更新，保留许可证、确认脚本和资源引用，再重建清单与锁。软件安装目录用于本机运行验收。
 
 ## 验证与同步
 
@@ -75,3 +81,7 @@ sync_github 默认只验证并显示状态；只有 --push 才获取远端基线
 ## 当前 Windows 一步入口
 
 主库根目录的 `Sync-GitHub.ps1` 默认只检查；执行 `./Sync-GitHub.ps1 -Push -Message "Update personal skills"` 才提交并推送。本机验证 Python 的位置保存在被忽略的 `.local/runtime.json`，其他电脑可自行配置，未配置时使用 PATH 中的 python。
+
+## Impeccable 运行依赖
+
+目录提供上游 4.9.0 的技能、启动器和经核验的配套文本。首次运行启动器默认按 `scripts/VERSION` 下载官方引擎 0.1.23，并与同目录 `engine-checksums.txt` 比对。发布目录不附 Windows x64 可执行文件。手动安装可在 [官方固定发布页](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.23) 选择与系统匹配的资产，并用同一清单校验。

@@ -1,0 +1,34 @@
+{
+  "workflow_benchmarks_root": {
+    "source": "workflow-benchmarks Git archive from commit e08ab8e15db2971c439ecfcbde34076ff4477390",
+    "files": {
+      "templates/blueprint3-lite/snapshot-manifest.mjs": "fae9770cba929907c6054942da10ffd7e5b7704be113e71d523f3cc1043f0218",
+      "templates/blueprint3-lite/evidence-checklist.md": "0a03b3e0d3ebf5d2d96461051a2035d035971b58ce518cdfdc12e710b0c95e6b",
+      "scripts/audit_governance_drift.py": "d8b70f13e02dd445232559143d13ff801c88bdb388c21c408e66555f8542bebb",
+      "scripts/gov_primitives.py": "b035bd7605ccae1ff35bb606f6fc0486faabeef613c3ec7f9237ef14448d1bea",
+      "scripts/workflow_gate.py": "6c08a24d0927ab328e9dcef550d527be3dfc34c18f4c84ed7c620b9aea17c555",
+      "governance/ssot-manifest.json": "89d3411f6b79ce37ebd4baeb6413f081b2abd5423ddf262c905c3dceb821612d",
+      "scripts/gate_v06_extensions.py": "69a30e8c0454d78a7eda347bfdf79e008723196fb0aae9ce4dca81fce0661033",
+      "docs/quota-saving-rules.md": "c19d6955b016eb03e4a1f40899b1f65fcc50f90691f4bd82e140351d4276b6de",
+      "GLOSSARY.md": "1aa6e1f8c4dded5a2b366dd7b3a40392a6ccf75fe54237baa276a1c78ddbaaa1",
+      "AGENTS.md": "af4557b233e6b8d6c97a09bedb7d8953ab412532793c68f0bb50934b14a64450",
+      "docs/HANDOFF-竞赛工作流搭建群.md": "6c678a720e689cad83e8ec0417e11bde963b11365830687615bd21d76fa54a52",
+      "scripts/test_audit_governance_drift.py": "9088b76dfce2b5d3d6242ebc2a3e74bc4aba9264e96e7479a3231f51aa654627"
+    },
+    "git_tree": "961ac0828c8c3083b223b2cf7d5c53408ddd97e5"
+  },
+  "context_ledger_root": {
+    "source": "context-ledger v2 deployed release, identified by the file digests below",
+    "files": {
+      "v2/README.md": "c776c11b81eb4eaf09d3f61c9a285a4330114eadd5be5545ede6577165c8077e",
+      "v2/common.mjs": "0c0da86251a581bc75cf0bfd295e7ac40645d30fde45bc1a2cc571ec4aa1a940",
+      "v2/export-v2.mjs": "12562408b310ed71e5187598beb8992f16615774bd7965e52974205fcfc40f68",
+      "v2/ledger-v2.mjs": "525462922afea8a2cc6c62abf0696a940ef2915ddc52c8943daa185682b762f0",
+      "v2/render-brief.mjs": "bed2ccc7ca5844d77c688fc5e489a49377e4621a2631fbf832b53f1205b5ac43",
+      "v2/seal-acceptance.mjs": "f330e26e780a60fa221894f17b2860083caf5ad70da1a8b5224421fa8c977a62",
+      "v2/source-v2.mjs": "2e94aa37f5413b37461d28972622cac5fe13870993c2f326ff9411b5536103f6",
+      "adapters/orca-readonly/paths.mjs": "805a029b258a1640b74420bdbb14a484a23ae4446cf051dd78225adcdb021cf0",
+      "v2/v2.test.mjs": "4a26fad3ea46ceb5819b88a63fb844f87ba0f8e17ec8bdb532463e8a07b66ecc"
+    }
+  }
+}

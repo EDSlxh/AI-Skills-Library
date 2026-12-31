@@ -8,17 +8,25 @@ import sys
 
 ROOT=Path(__file__).resolve().parents[1]
 
-def audit(layout_path):
+def audit(layout_path, installed_root=ROOT):
     layout=json.loads(layout_path.read_text(encoding='utf-8-sig'))
     manifest=json.loads((ROOT/'skills.json').read_text(encoding='utf-8'))
     expected={e['name'] for e in manifest['skills']}
-    canonical=(ROOT/'skills').resolve()
+    snapshot=(ROOT/'skills').resolve()
+    canonical=(installed_root/'skills').resolve()
+    allowed_personal=set(layout.get('allowed_personal_skills', []))
     errors=[]; warnings=[]; aliases=[]; physical=defaultdict(set)
     out_of_library=[]
     # The master is the comparison baseline even if a recorded alias is missing.
     for name in sorted(expected):
         entry=canonical/name/'SKILL.md'
-        if entry.is_file():physical[name].add(str(entry.resolve()))
+        snapshot_entry=snapshot/name/'SKILL.md'
+        if not snapshot_entry.is_file():errors.append(f'Missing snapshot entry: {snapshot_entry}')
+        if entry.is_file():
+            physical[name].add(str(entry.resolve()))
+            if snapshot != canonical and snapshot_entry.is_file():
+                if snapshot_entry.read_text(encoding='utf-8-sig') != entry.read_text(encoding='utf-8-sig'):
+                    errors.append(f'Installed entry differs from snapshot: {entry}')
         else:errors.append(f'Missing master entry: {entry}')
     for forbidden in layout.get('duplicate_discovery_roots',[]):
         p=Path(forbidden)
@@ -49,10 +57,11 @@ def audit(layout_path):
         physical[name].add(str(entry.resolve()))
         if name not in expected:
             out_of_library.append({'name':name,'path':str(entry)})
-            warnings.append(f'Additional personal skill outside the managed library (not a duplicate): {name}: {entry}')
+            if name not in allowed_personal or entry.parent.name != name:
+                warnings.append(f'Additional personal skill outside the managed library (not a duplicate): {name}: {entry}')
         elif entry.resolve()==(canonical/name/'SKILL.md').resolve():
             warnings.append(f'Redundant legacy discovery link to the same real entry: {entry}')
-    real_main_entries=list(canonical.rglob('SKILL.md'))
+    real_main_entries=list(snapshot.rglob('SKILL.md'))
     if len(real_main_entries)!=len(expected):errors.append('Unexpected nested or missing SKILL.md in master')
     duplicates={k:sorted(v) for k,v in physical.items() if len(v)>1}
     if duplicates:errors.append('Multiple physical entries exist for the same personal skill')
@@ -67,6 +76,7 @@ def audit(layout_path):
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--layout',type=Path,default=ROOT/'.local/agent-links.json')
+    parser.add_argument('--installed-root',type=Path,default=ROOT,help='Installed library root when auditing an exported snapshot')
     args=parser.parse_args()
     if not args.layout.is_file():raise SystemExit('No local link layout: establish links for this machine, then provide --layout with their recorded paths.')
-    sys.exit(audit(args.layout))
+    sys.exit(audit(args.layout, args.installed_root))

@@ -1,0 +1,114 @@
+#!/bin/sh
+set -eu
+
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+if ! python_path=$(powershell.exe -NoProfile -NonInteractive -Command '
+    $ErrorActionPreference = "Stop"
+    $runtime = Get-Content -LiteralPath ".local/runtime.json" -Raw | ConvertFrom-Json
+    if (-not $runtime.python) { throw "Missing python in .local/runtime.json" }
+    (Get-Item -LiteralPath $runtime.python).FullName
+' | tr -d '\r') || [ -z "$python_path" ]; then
+    printf '%s\n' 'Hooks require an existing pinned Python in .local/runtime.json.' >&2
+    exit 1
+fi
+python_path=$(cygpath -u "$python_path")
+if [ ! -x "$python_path" ]; then
+    printf '%s\n' 'The pinned Python in .local/runtime.json is not executable.' >&2
+    exit 1
+fi
+
+exec "$python_path" -B -X utf8 -c "$(cat <<'PY'
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tarfile
+
+sys.path.insert(0, str(Path("tools").resolve()))
+import sync_github as sync
+
+def check_index():
+    names = sync.run(
+        ["git", "diff", "--cached", "--name-only", "--no-renames",
+         "--diff-filter=ACMRTUXB", "-z"], capture=True,
+    )
+    root = Path.cwd().resolve()
+    for name in filter(None, names.split("\0")):
+        try:
+            sync.reject_private_paths([name])
+        except SystemExit:
+            raise SystemExit(f"{name}:1: private path is staged") from None
+        index = subprocess.check_output(["git", "--literal-pathspecs", "ls-files", "-s", "-z", "--", name])
+        mode, object_id, _ = index.split(b"\t", 1)[0].split()
+        if mode == b"160000":
+            if name.casefold().startswith("skills/"):
+                raise SystemExit(f"{name}:1: embedded repository in skills")
+            continue
+        blob = subprocess.check_output(["git", "cat-file", "blob", object_id.decode("ascii")])
+        if name.casefold().startswith("skills/"):
+            path = root / name
+            if not path.resolve().is_relative_to(root):
+                raise SystemExit(f"{name}:1: skill path resolves outside the repository")
+            if mode == b"120000":
+                target = path.parent / blob.decode("utf-8")
+                if not target.resolve().is_relative_to(root):
+                    raise SystemExit(f"{name}:1: staged symlink points outside the repository")
+        sync.scan_blob_for_secrets(name if mode != b"120000" else name + ".symlink", blob)
+
+
+def check_push():
+    revisions = []
+    updates = sys.stdin.read().splitlines()
+    for update in updates:
+        _, local_oid, _, remote_oid = update.split()
+        if not all(re.fullmatch(r"[0-9a-f]{40}|[0-9a-f]{64}", oid) for oid in (local_oid, remote_oid)):
+            raise SystemExit("Invalid object ID in pre-push ref update.")
+        if set(local_oid) == {"0"}:
+            continue
+        revisions.append((local_oid, local_oid if set(remote_oid) == {"0"} else f"{remote_oid}..{local_oid}"))
+    if not updates:
+        upstream = subprocess.run(
+            ["git", "rev-parse", "--verify", "@{upstream}"],
+            capture_output=True, text=True, check=False,
+        )
+        base = upstream.stdout.strip() if upstream.returncode == 0 else "origin/main"
+        revisions.append((sync.run(["git", "rev-parse", "HEAD"], capture=True).strip(), f"{base}..HEAD"))
+    checked_tips = set()
+    checked_locks = set()
+    for oid, revision in revisions:
+        sync.reject_private_history(revision)
+        sync.scan_history_blobs(revision)
+        if oid not in checked_tips:
+            sync.validate_push_tree(oid)
+            checked_tips.add(oid)
+        lock_commits = sync.run(
+            ["git", "--no-replace-objects", "rev-list", "--full-history", revision, "--", "catalog/content-lock.json", "skills.json", "skills/"],
+            capture=True,
+        )
+        for commit in lock_commits.splitlines():
+            if commit not in checked_tips and commit not in checked_locks:
+                # Commits before the lock was introduced have no lock contract.
+                lock_history = sync.run(
+                    ["git", "--no-replace-objects", "rev-list", "-1", commit, "--", "catalog/content-lock.json"],
+                    capture=True,
+                )
+                if lock_history.strip():
+                    sync.validate_push_tree(commit, lock_only=True)
+                checked_locks.add(commit)
+    if revisions:
+        # Keep the local regression gate without recursively running its push fixture.
+        sync.run([sys.executable, "-E", "-B", "-X", "utf8", "tools/test_sync_github.py",
+                  "-k", "SyncTests", "-k", "test_staged_path_and_content_checks"])
+
+
+try:
+    if sys.argv[1:] == ["--pre-push"]:
+        check_push()
+    else:
+        check_index()
+except (SystemExit, OSError, ValueError, RuntimeError, tarfile.TarError, subprocess.CalledProcessError) as error:
+    print(error, file=sys.stderr)
+    sys.exit(1)
+PY
+)" "$@"

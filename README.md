@@ -2,18 +2,18 @@
 
 个人维护的通用 Agent Skills 技能库，收集可复用的工作方法、脚本与参考资料。技能入口采用 [Agent Skills 开放规范](https://agentskills.io/specification)，不要求由某一个 AI 平台来调用。具体业务工具、操作系统和服务依赖按技能单独说明。
 
-当前主库收录 **25 项技能，分为 8 类**。这是主库清单数量，不代表电脑全部已安装技能；主库外的独有入口会单独提示，不因位置或用途相近就判为重复。
+当前公开目录收录 **46 项技能，分为 8 类**。本机安装可另有独立入口。
 
-| 分类 | 数量 | 内容 |
-| --- | ---: | --- |
-| 需求与规划 | 2 | 想法压力测试、需求到计划 |
-| 开发与质量 | 4 | Android、账本同步、截图 OCR、测试调试 |
-| 学习与知识管理 | 6 | 自学资料、概念成熟度、科学带学、视频学习、题卡 |
-| 检索与证据研究 | 3 | Agent Reach、多平台研究、照片定位 |
-| 文档与办公 | 3 | officecli、Pandoc PDF、MinerU 解析 |
-| 图解与可视化 | 1 | Archify |
-| 账号环境与运维 | 2 | Claude 环境、Codex 远程连接 |
-| 电脑操作与任务编排 | 4 | Orca CLI、桌面操作、Linear、工作代理 |
+| 分类 | 数量 |
+| --- | ---: |
+| 需求与规划 | 9 |
+| 开发与质量 | 14 |
+| 学习与知识管理 | 7 |
+| 检索与证据研究 | 4 |
+| 文档与办公 | 3 |
+| 图解与可视化 | 1 |
+| 账号环境与运维 | 1 |
+| 电脑操作与任务编排 | 7 |
 
 ## 从哪里开始
 
@@ -21,7 +21,7 @@
 - **其他 AI 读取**：[AI-USAGE.md](AI-USAGE.md) 说明发现、选择、加载、依赖判断与调用方式。
 - **程序读取**：[skills.json](skills.json) 提供名称、用途、分类、入口、依赖、来源与合并状态。
 - **维护仓库**：[AGENTS.md](AGENTS.md) 和 [CONTRIBUTING.md](CONTRIBUTING.md)。
-- **来源与兼容性**：[docs/SOURCES.md](docs/SOURCES.md)；本次合并见 [docs/SYNC-2026-11-15.md](docs/SYNC-2026-11-15.md)。
+- **来源与兼容性**：[docs/SOURCES.md](docs/SOURCES.md)；历史合并记录见 [docs/SYNC-2026-11-15.md](docs/SYNC-2026-11-15.md)。
 
 本机统一主库、Agent 链接与后续同步见 [LOCAL-SETUP.md](LOCAL-SETUP.md)。
 
@@ -57,7 +57,7 @@ mobile/                  # 可选的宿主适配与上传资料包
 examples/                # 保留的学习示例
 ```
 
-分类只存在于索引中，不因分类复制技能。`ai-skills/` 旧目录已迁移至 `skills/`，历史版本可从 Git 历史取回。原有 examples、materials、backups、手机配置等独有内容保留。
+分类只存在于索引中，不因分类复制技能。`ai-skills/` 旧目录已迁移至 `skills/`，历史版本可从 Git 历史取回。示例、面向手机的资料包和公开维护说明通过当前索引读取。
 
 ## 兼容性与边界
 
@@ -79,4 +79,4 @@ python tools/build_function_project.py --check
 
 ## 许可
 
-本库为混合来源集合，不对全部内容统一套用一个许可证。Agent Reach、Archify、geo-sleuth 保留各自 MIT 许可；claude-guardian 保留 GPL 文本与资料署名。其他条目的原始声明、来源和待确认事项见 [来源表](docs/SOURCES.md)。可被 AI 读取、格式合规与允许自由再分发是不同条件，不能相互推定。
+本库收录混合来源的技能。第三方版本按各自许可分发。固定版本、适用 LICENSE、NOTICE 和改动范围见[来源表](docs/SOURCES.md)。获准退役的内容及早期恢复档案已移出当前树，旧 Git 历史仍保留。
